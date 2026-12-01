@@ -1,0 +1,1280 @@
+{
+ "set": 7,
+ "awa": {
+  "prompt": "<p><b>Claim:</b> Major policy decisions should always be left to politicians and other government experts.</p><p><b>Reason:</b> Politicians and other government experts are more informed and thus have better judgment and perspective than do members of the general public.</p>",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "V1",
+  "Q1",
+  "V2",
+  "Q2"
+ ],
+ "stimuli": {
+  "V1-g1": {
+   "html": "<p>In California's Mojave Desert, archaeologists found two fluted projectile points, one on the surface, one buried, both similar to classic Clovis stone points from the American Plains. They obtained <u>a radiocarbon date of 8,470 years</u> from material associated with the buried point, a date far more recent than the known time range for Clovis points. There are three ways of accounting for this date. First, it is possible that fluted points were in use in this region around 8,470 years ago. Second, this point may somehow have been deposited at the California site long after its creation. Third, the 8,470-year date may be wrong; a second date from the same context providing an age of 4,360 years was rejected by archaeologists as incorrect.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>As it was published in 1935, <i>Mules and Men</i>, Zora Neale Hurston's landmark collection of folktales, may not have been the book that its author first had in mind. In this anthropological study, Hurston describes in detail the people who tell the stories, often even inserting herself into the storytelling scene. Evidently, however, Hurston had prepared another version, a manuscript that was recently discovered and published after having been forgotten since 1929. This version differs from <i>Mules and Men</i> in that it simply records stories, with no descriptive or interpretive information.</p><p>While we cannot know for certain why Hurston's original manuscript went unpublished during her lifetime, it may have been because publishers wanted something more than a transcription of tales. Contemporary novelist and critic John Edgar Wideman has described Black literature as the history of a writing that sought to “escape its frame,” in other words, as the effort of Black writers to present the stories of Black people without having to have a mediating voice to explain the stories to a non-Black audience. In this, Hurston may have been ahead of her time.</p>",
+   "sentences": [
+    "As it was published in 1935, Mules and Men, Zora Neale Hurston's landmark collection of folktales, may not have been the book that its author first had in mind.",
+    "In this anthropological study, Hurston describes in detail the people who tell the stories, often even inserting herself into the storytelling scene.",
+    "Evidently, however, Hurston had prepared another version, a manuscript that was recently discovered and published after having been forgotten since 1929.",
+    "This version differs from Mules and Men in that it simply records stories, with no descriptive or interpretive information.",
+    "\nWhile we cannot know for certain why Hurston's original manuscript went unpublished during her lifetime, it may have been because publishers wanted something more than a transcription of tales.",
+    "Contemporary novelist and critic John Edgar Wideman has described Black literature as the history of a writing that sought to “escape its frame,” in other words, as the effort of Black writers to present the stories of Black people without having to have a mediating voice to explain the stories to a non-Black audience.",
+    "In this, Hurston may have been ahead of her time."
+   ],
+   "figure": null
+  },
+  "Q1-g1": {
+   "html": "<p><b>Types of Packaging Material in Municipal Solid Waste in the United States in 2015</b></p><p>Packaging Material Generated (circle graph): Total: 77.9 million tons. Paper and Paperboard 51.2%, Plastic 18.8%, Other 13.1%, Glass 11.7%, Metal 5.2%.</p><p>Packaging Material Landfilled (bar graph, in millions of tons): Glass, Metal, Paper and Paperboard, Plastic, Other.</p>",
+   "sentences": null,
+   "figure": "data/fig/s07/Q1-g1.png"
+  },
+  "V2-g1": {
+   "html": "<p>Eleanor Roosevelt (1884–1962) effectively advocated political causes that were generally liberal. Yet she opposed ensuring women's strict legal equality with men, which was the aim of a proposed equal-rights amendment. Her opposition to an equal-rights amendment was, by her standards, a radical rather than a conservative position. Roosevelt sought fundamental changes to improve conditions for the poor, especially women and children, but saw women as distinct from men in their biological and social roles. She believed that the enactment of special legislation to protect women from exploitation in the workplace, legislation that would be prohibited by an equal-rights amendment, was necessary for women's welfare—and might ultimately pave the way for protection of male workers as well.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>The first phase of English literature can be described as ending with the Protestant Reformation, which radically changed English culture. Though the literature produced before the Reformation varied markedly, a consistency is often apparent: it was grounded in the Latin Christianity that dominated Western Europe from the early Middle Ages to the sixteenth century. The Christian Church, however, had taken form in the midst of the powerful pagan cultures of ancient Greece and Rome, and the later Roman and Irish missionaries to England planted the Church in the midst of still another pagan culture, that of the ancient Germanic peoples who inhabited England. Oddly enough, the new religion scorned neither the literary tradition of Greco-Roman paganism nor that of Germanic paganism. Aldhelm, the first English poet who wrote in Latin, and Caedmon, the first to use English, were contemporaries, and each sang the praises of the Christian God in an artistic medium inherited from paganism.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Growing grapes in greenhouses containing air enriched with carbon dioxide increases crop yields, an effect that is enhanced when the growing temperature is also raised several degrees. Although enclosed cultivation is impractical in vineyards, increases in yields from grape cultivation in the open can be expected because emissions from the burning of fossil fuels will almost certainly lead to an increase in the carbon dioxide content of atmospheric air over the next century.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>It was only in the 1990s that marine scientists became aware of shifting baseline syndrome—the problem of establishing the size of historical populations of marine life in a given species or community. <u>Just what, for example, is a healthy number of red snapper in the Gulf of Mexico?</u> As one fisheries biologist notes, each generation of scientists takes as a baseline “the size and species composition that occurred at the beginning of [that generation's] career.” The result is that, over time, the expectation of the natural number of fish gets smaller and smaller. Eventually, the population is so small that even a modest environmental perturbation, or slightly more fishing, causes it to unexpectedly collapse.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "We often regard natural phenomena like rainfall as mysterious and unpredictable; although for short time spans and particular places they appear so, in fact on a truly global scale nature has been a model of ______.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "reliability",
+     "diversity",
+     "complexity",
+     "plasticity",
+     "discontinuity"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The sentence contrasts apparent unpredictability on small scales with the truth at the global scale, so the blank must be the opposite of unpredictable: reliability.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Seemingly (i)______ her reputation for tediousness, the university president (ii)______ a casual, chatty style in the speech she delivered.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "intrigued by",
+      "embarrassed by",
+      "resigned to"
+     ],
+     [
+      "provoked",
+      "affected",
+      "expected"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Someone with a reputation for being tedious would seem embarrassed by it and so affected (put on) a casual style, which fits both blanks together.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Whatever the level of the museum's past (i)______ American art, it pales beside its current (ii)______. Since opening its renovated and expanded building, the museum has relegated American paintings to hard-to-find corners of the museum. It is as if American art is (iii)______ the overwhelmingly European narrative that dominates the permanent collection galleries.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "advocacy of",
+      "enthusiasm for",
+      "neglect of"
+     ],
+     [
+      "craze",
+      "disdain",
+      "support"
+     ],
+     [
+      "fundamental to",
+      "excluded from",
+      "privileged over"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "The renovated museum hides American paintings, so the current attitude is disdain, which dwarfs any past neglect of American art; American art is then treated as excluded from the European narrative.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "According to the passage, which of the following statements is true about “a radiocarbon date of 8,470 years”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It is unexpected for material associated with classic Clovis points.",
+     "It implies that the buried point and the point on the surface are from the same time period.",
+     "It implies that projectile point technology developed much later than previously thought.",
+     "It suggests that the region around the California site was populated much later than previously thought.",
+     "It will likely prove to be inaccurate."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The passage says the date is far more recent than the known time range for Clovis points, so it is unexpected for material associated with classic Clovis points. The other choices go beyond the passage, which only offers three possible explanations.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "If the second explanation is the only one of the three that is correct, then it can be inferred that",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "the material associated with the buried point and the point itself are not from the same time period",
+     "the buried point and the point found on the surface are not from the same time period",
+     "the material associated with the buried point has been misdated",
+     "at least some classic Clovis points unearthed earlier have been misdated",
+     "archaeologists' understanding of what constitutes a classic Clovis point may need to be revised"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The second explanation says the point was deposited long after its creation, while the date comes from material around it, so the material and the point are from different periods. The other choices contradict the other explanations or go beyond the passage.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The news that compatibility issues with the electronic device had been resolved was received with ______ by analysts and consumers, since they assumed that newer technologies would soon make the device obsolete.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "indifference",
+     "apathy",
+     "eagerness",
+     "consternation",
+     "condemnation",
+     "enthusiasm"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 2,
+    "explanation": "People who expect the device to be obsolete soon would not care that it was fixed, so indifference and apathy are the matching pair.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Though the art of writing was well established in Egypt and Mesopotamia long before the Shang period, the Chinese writing that appeared then seems to have been an entirely ______ development.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "unique",
+     "banal",
+     "homegrown",
+     "practical",
+     "routine",
+     "indigenous"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "“Though” sets up a contrast with the earlier writing elsewhere: Chinese writing seems to have arisen on its own, so homegrown and indigenous mean the same thing.",
+    "keyNote": "Key lists C,A, but unique is not synonymous with homegrown; the pair that yields alike sentences is homegrown (C) and indigenous (F), so the answer is corrected to C,F."
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In a time when so much new concert music failed to speak to listeners, the composer's symphonies expressed with ______ wit and scorching emotional power the tragic history he lived through.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "torpid",
+     "insouciant",
+     "patronizing",
+     "caustic",
+     "phlegmatic",
+     "stinging"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "The wit is paired with scorching emotional power, so the blank needs a sharp, biting word: caustic and stinging are synonyms.",
+    "keyNote": "Key lists D,A, but insouciant (carefree) does not pair with caustic; the synonym pair is caustic (D) and stinging (F), so the answer is corrected to D,F."
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Because it has usually been impossible to eradicate exotic species once they have become established, it is ______ to minimize introductions of species that have substantial probabilities of unwanted impacts.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "prudent",
+     "customary",
+     "provident",
+     "superfluous",
+     "essential",
+     "pointless"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "Since eradication is usually impossible, preventing introductions is wise; prudent and provident both mean showing foresight.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The author of the passage suggests that Wideman's comment is related to Hurston's work in which of the following ways?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "His comment introduces uncertainty into the dating of the two versions of her folktale collection.",
+     "His comment was the inspiration for the method she used to compile her folktale collection.",
+     "His comment is derived from his evaluation of the changes she made in transforming the first version into the second.",
+     "His comment is distant enough in time from her work so as not to apply in precise terms to her work.",
+     "His comment provides a general basis for explaining what might have been her original intent for the folktale collection."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The author uses Wideman's description of Black literature as escaping its frame to explain why Hurston may have originally wanted a plain transcription of tales, so the comment gives a general basis for her possible original intent.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rcs",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "Select the sentence that suggests a possible reason why Hurston wrote the version of <i>Mules and Men</i> that was published in 1935.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": 4,
+    "difficulty": 3,
+    "explanation": "The sentence beginning “While we cannot know for certain” says publishers may have wanted something more than a transcription of tales, which suggests why she wrote the descriptive 1935 version.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage provides information about all of the following EXCEPT",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "how it was established which version of the manuscript was written first",
+     "when <i>Mules and Men</i> was originally published",
+     "what the differences were between <i>Mules and Men</i> and the later-published version",
+     "how a mediating voice was provided in <i>Mules and Men</i>",
+     "what Wideman meant by “escape its frame”"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The passage gives the 1935 date, the differences between the versions, Hurston's insertion of herself as a mediating voice, and Wideman's meaning; it never says how the order of the two manuscripts was established.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>y</i> &gt; 0",
+    "qa": "The average (arithmetic mean) of <i>y</i>, 2<i>y</i>, and 3<i>y</i>",
+    "qb": "The median of <i>y</i>, 2<i>y</i>, and 3<i>y</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 1,
+    "explanation": "The mean of <i>y</i>, 2<i>y</i>, 3<i>y</i> is 6<i>y</i>/3 = 2<i>y</i>, and the median is the middle value 2<i>y</i>, so the quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "<i>x</i> + <i>y</i>",
+    "qb": "√<span class=\"ol\"><i>x</i><sup>2</sup> + <i>y</i><sup>2</sup></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s07/Q1-02.png",
+    "answer": "A",
+    "difficulty": 1,
+    "explanation": "By the triangle inequality (or since (<i>x</i> + <i>y</i>)<sup>2</sup> = <i>x</i><sup>2</sup> + 2<i>xy</i> + <i>y</i><sup>2</sup> &gt; <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> for positive lengths), <i>x</i> + <i>y</i> is greater than the hypotenuse √<span class=\"ol\"><i>x</i><sup>2</sup> + <i>y</i><sup>2</sup></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i> &lt; <i>y</i>",
+    "qa": "2<i>y</i> − <i>x</i>",
+    "qb": "0",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "If <i>x</i> = 1 and <i>y</i> = 2, then 2<i>y</i> − <i>x</i> = 3 &gt; 0, but if <i>x</i> = −10 and <i>y</i> = −6, then 2<i>y</i> − <i>x</i> = −2 &lt; 0, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "1 acre = 4,840 square yards<br>1 yard = 3 feet",
+    "qa": "The number of square feet in 1 acre",
+    "qb": "40,000",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "1 square yard = 9 square feet, so 1 acre = 4,840 × 9 = 43,560 square feet, which exceeds 40,000.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such values.",
+    "stem": "A certain manufacturer determines that the profit <i>P</i>, in dollars, generated by producing <i>x</i> units of a product is given by the formula <i>P</i> = 0.1<i>x</i>(100 − <i>x</i>). Which of the following values of <i>x</i> will result in a profit that is positive?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "60",
+     "75",
+     "90",
+     "105"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "<i>P</i> is positive when 0 &lt; <i>x</i> &lt; 100, so 60, 75 and 90 work, while 105 gives a negative profit.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "For the packaging material landfilled, the combined number of tons for the two types with the greatest numbers of tons landfilled accounted for approximately what fraction of the total number of tons landfilled for the five types?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>3</span><span>10</span></span>",
+     "<span class=\"fr\"><span>2</span><span>5</span></span>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "<span class=\"fr\"><span>4</span><span>7</span></span>",
+     "<span class=\"fr\"><span>7</span><span>10</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "From the bar graph the five types are about 4.9, 1.4, 7.0, 10.1 and 6.0 million tons (total about 29.4). The top two are plastic and paper, about 17.1, and 17.1/29.4 is about 0.58, closest to 4/7.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "The ratio of the number of tons of paper and paperboard landfilled to the number of tons of paper and paperboard generated is closest to which of the following?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1 to 2",
+     "1 to 5",
+     "1 to 6",
+     "1 to 7",
+     "1 to 10"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Paper and paperboard landfilled is about 7 million tons; generated is 51.2% of 77.9, about 39.9 million tons. 7 : 39.9 is about 1 : 5.7, closest to 1 to 6.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "ne",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "In the circle graph shown, the measure of the central angle of the sector representing plastic is how much greater than the measure of the central angle of the sector representing metal?<br><br>Give your answer to the nearest whole degree.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "49",
+    "difficulty": 2,
+    "explanation": "The difference in percentages is 18.8% − 5.2% = 13.6%, and 13.6% of 360° = 48.96°, which rounds to 49 degrees.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "How many integers between 37 and 621 are squares of <u>even</u> integers?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Nine",
+     "Ten",
+     "Fifteen",
+     "Seventeen",
+     "Eighteen"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The squares of even integers in range are 8<sup>2</sup> = 64 through 24<sup>2</sup> = 576 (6<sup>2</sup> = 36 is too small and 26<sup>2</sup> = 676 too large), giving the evens 8, 10, ..., 24: 9 values.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In the rectangular coordinate plane, the set of all points (<i>x</i>, <i>y</i>) such that −3 &lt; <i>x</i> &lt; 3 and −4 &lt; <i>y</i> &lt; 4 is",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a circular region",
+     "two perpendicular line segments",
+     "two congruent line segments",
+     "a square region",
+     "a nonsquare rectangular region"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "The conditions bound a rectangle 6 units wide and 8 units tall, which is a rectangular region that is not a square.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The light from a certain light source shines on a flat floor so that a circular region of the floor is lighted and the rest of the floor is dark. The floor is in the shape of a square with each side of length 15 feet, and the diameter of the lighted circular region is 8 feet. Which of the following is closest to the ratio of the area of the floor that is lighted to the area of the floor that is dark?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2 to 9",
+     "2 to 7",
+     "2 to 5",
+     "8 to 15",
+     "9 to 10"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Lighted area = π(4)<sup>2</sup> = 16π ≈ 50.3; floor area = 225; dark area ≈ 174.7. The ratio is about 0.288, closest to 2/7 ≈ 0.286.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In the figure above, a quadrilateral is inscribed in a circle. Line segment <i>AC</i> (not shown) is a diameter of the circle. What is the value of <i>x</i> + <i>y</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s07/Q1-12.png",
+    "answer": "150",
+    "difficulty": 3,
+    "explanation": "<i>AC</i> is a diameter, so the angles at the other two vertices are inscribed in a semicircle: <i>x</i> = 90. Opposite angles of an inscribed quadrilateral sum to 180°, so 2<i>y</i> + <i>y</i> = 180 and <i>y</i> = 60. Thus <i>x</i> + <i>y</i> = 150.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "It is curious that the same industrialists who are increasingly ______ about the economy's prospects are no cheerier about their own firm's outlook than they were a year ago.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "morose",
+     "laconic",
+     "sanguine",
+     "loquacious",
+     "knowledgeable"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The surprise (“curious”) is that they are no cheerier about their own firm, so they must be increasingly optimistic about the economy: sanguine.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Reports of the destruction of island vegetation by human-introduced herbivores, such as goats and rabbits, are so (i)______ that there can be no reason to (ii)______.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "dire",
+      "prejudicial",
+      "consistent"
+     ],
+     [
+      "trace their provenance",
+      "doubt their veracity",
+      "dispute their ubiquity"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Reports so consistent that there is no reason to doubt their veracity is the natural pairing.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "The philosopher held that art must perform a paradoxical task, simultaneously extricating itself from the (i)______ even while (ii)______ the realities of ordinary experience.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "impersonal",
+      "prescriptive",
+      "quotidian"
+     ],
+     [
+      "largely transcending",
+      "casually dismissing",
+      "forthrightly addressing"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The paradox is that art pulls away from the quotidian (the everyday) while still forthrightly addressing the realities of ordinary experience.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Lebrecht recounts many entertaining scandals. (i)______ himself on some points in deference to the laws of libel. His anecdotes seem (ii)______, but when carefully scrutinized, their accuracy is less than impressive. What rings false is his picture of the impresarios as unerring Machiavellian schemers—villains who never (iii)______ in their efforts to pile up a fortune and ruin the world of music. However, my experience in the concert and recording world suggests that there is more bumbling than sinister plotting.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "restraining",
+      "indulging",
+      "deluding"
+     ],
+     [
+      "banal",
+      "plausible",
+      "capricious"
+     ],
+     [
+      "sympathize",
+      "blunder",
+      "dissemble"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "He holds himself back (restraining) because of libel laws; his anecdotes seem plausible until scrutinized; and the argument that impresarios are not unerring means they never blunder in the author's targeted picture, set against the “bumbling” in reality.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "It can be inferred that Eleanor Roosevelt's opposition to an equal-rights amendment was based in part on",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a belief that legal equality with men would be contrary to women's interests",
+     "a conviction that an equal-rights amendment would not effectively guarantee legal equality for women",
+     "a concern that an equal-rights amendment was too radical a measure to be widely accepted by the public",
+     "an expectation that women would soon achieve equality without a special amendment",
+     "a sense that poverty should be substantially ameliorated before women sought equal rights"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "She believed special protective legislation was necessary for women's welfare and the amendment would prohibit it, so she saw strict legal equality as contrary to women's interests.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "It can be inferred from the passage that supporters of an equal-rights amendment would have disagreed with Eleanor Roosevelt about",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "whether strict legal equality between men and women ought to have been enacted at that time",
+     "whether male workers should ultimately be protected by legislation regulating the workplace",
+     "whether passage of an equal-rights amendment would cause conditions for women in the workplace to deteriorate",
+     "the gravity of the problems experienced by women in the workplace",
+     "the likelihood that an equal-rights amendment would have an impact on working-class women"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The central disagreement is that supporters wanted strict legal equality enacted, whereas Roosevelt opposed it.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "According to the passage, which of the following describes the treatment of Greco-Roman paganism and Germanic paganism by Latin Christianity?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Disdainful rejection of many practices of both",
+     "Careful distinction between the traditions of the two",
+     "Acceptance of the literary traditions of both",
+     "Adaptation of classical literary forms and disinterest in Germanic literary traditions",
+     "Translation of classical literature into an artistic medium inherited from Germanic paganism"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The passage says the new religion scorned neither the literary tradition of Greco-Roman paganism nor that of Germanic paganism, i.e. it accepted both.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "According to the passage, one characteristic of the literature of pre-Reformation England is that it was",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "stylistically consistent",
+     "predominantly poetic",
+     "morally indifferent",
+     "noticeably diverse",
+     "culturally neutral"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage states that the literature produced before the Reformation “varied markedly,” i.e. it was noticeably diverse.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "It can be inferred that the author of the passage considers the relationship between Christianity and paganism in England before the Reformation to have been",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a reciprocally productive one",
+     "a marginally interdependent one",
+     "a mutually proselytizing one",
+     "an unexpected one",
+     "an appropriate one"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The author calls the new religion's acceptance of pagan literary traditions “odd,” signaling that the relationship was unexpected.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Even the cleverest use of time management techniques is powerless to ______ the sum of minutes in a person's life (over 52 million, optimistically assuming a life expectancy of 100 years), so people squeeze as much as they can into each one of them.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "justify",
+     "quantify",
+     "augment",
+     "enrich",
+     "measure",
+     "extend"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Time management cannot increase the total number of minutes, so augment and extend are the matching pair.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Biographies can be ______ contrivances, often too long and too detailed for their own good.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "subtle",
+     "ingenious",
+     "extravagant",
+     "vain",
+     "wearisome",
+     "onerous"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "E",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Being too long and too detailed makes biographies tiresome to read: wearisome and onerous.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The idea that Antarctica's subglacial lakes are ______ has changed radically thanks to repeat-pass satellite altimetry technology, which has found evidence of water transfer between lakes at distances of more than 200 kilometers.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "sterile",
+     "barren",
+     "isolated",
+     "discrete",
+     "uniform",
+     "obscure"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Evidence of water moving between lakes overturns the idea that they are separate from each other: isolated and discrete.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most seriously weakens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "When grapes are grown in greenhouses, it is relatively easy to control the grape pests that thrive in air enriched with carbon dioxide.",
+     "Recent improvements in pest control have increased grape yields in many vineyards.",
+     "Increasing carbon dioxide levels in greenhouses has not been shown to improve the quality of grapes grown in greenhouses.",
+     "Increasing carbon dioxide levels in greenhouses increases the sweetness of raisins made from grapes grown in the greenhouses.",
+     "As the carbon dioxide level in the open air increases, temperatures at the Earth's surface will also increase."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 4,
+    "explanation": "The argument assumes that more carbon dioxide will raise yields in the open. If pests that thrive in carbon-dioxide-enriched air are easy to control only in greenhouses, then in open vineyards those pests could cut yields, weakening the conclusion.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The function of the highlighted sentence is primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "identify a situation that is especially vulnerable",
+     "point to a problem that is unlikely to be solved",
+     "reformulate a problem into concrete terms",
+     "pose a question that has only recently been answered",
+     "introduce a topic for additional consideration"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The highlighted question turns the abstract problem of establishing historical population size into a concrete example (healthy number of red snapper in the Gulf of Mexico).",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "Of the following, which is the most likely outcome of not being aware of shifting baseline syndrome?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Exaggerating the threat that overfishing poses to marine species generally",
+     "Failing to see how a healthy fish population is a function of both the number of fish and the number of species in a community",
+     "Being pessimistic as to whether a short-term decline in certain fish species can be reversed",
+     "Assuming that the declining number of fish species in a community is the result of human activity rather than natural fluctuations",
+     "Treating historical accounts of extremely abundant marine life with skepticism"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Without awareness that baselines shift downward, scientists would take the current smaller populations as normal and so doubt reports of past abundance.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The shorter edges of the thin rectangular metal sheet shown above are to be joined to form a right circular cylinder with diameter <i>d</i> inches.",
+    "qa": "<i>d</i>",
+    "qb": "9",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s07/Q2-01.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Joining the 18-inch edges makes the 42-inch side the circumference, so π<i>d</i> = 42 and <i>d</i> = 42/π ≈ 13.4, which is greater than 9.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i>, <i>y</i>, and <i>z</i> are consecutive odd integers, 0 &lt; <i>x</i> &lt; <i>y</i> &lt; <i>z</i>, and <i>y</i> is a multiple of 5.",
+    "qa": "The remainder when <i>x</i> + <i>z</i> is divided by 10",
+    "qb": "0",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "<i>y</i> is an odd multiple of 5, so it ends in 5. <i>x</i> + <i>z</i> = 2<i>y</i> ends in 0 and is divisible by 10, so the remainder is 0, equal to Quantity B.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i><sup>2</sup> + 2<i>y</i> = 5<br>−2<i>x</i><sup>2</sup> − 3<i>y</i> = −12",
+    "qa": "<i>y</i>",
+    "qb": "−2",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Multiply the first equation by 2 and add: 2<i>x</i><sup>2</sup> + 4<i>y</i> − 2<i>x</i><sup>2</sup> − 3<i>y</i> = 10 − 12, so <i>y</i> = −2, equal to Quantity B.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Each side of square <i>S</i> has length 2. Five different points lie inside <i>S</i>.",
+    "qa": "The distance between the closest two points among the five points",
+    "qb": "√2",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 4,
+    "explanation": "Split <i>S</i> into four 1 by 1 squares. By the pigeonhole principle two of the five points lie in the same small square, so their distance is at most √2, and since the points are inside <i>S</i> (not on its boundary) it is strictly less than √2. So Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>S</i> = {1.2, 0.9, 1.3, 1.5}<br><i>T</i> = {1.2<i>x</i>, 0.9<i>x</i>, 1.3<i>x</i>, 1.5<i>x</i>}<br><br><i>x</i> is a positive number.",
+    "qa": "The standard deviation of the numbers in set <i>S</i>",
+    "qb": "The standard deviation of the numbers in set <i>T</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Multiplying every value by <i>x</i> multiplies the standard deviation by <i>x</i>. If <i>x</i> &gt; 1 Quantity B is greater, if <i>x</i> = 1 they are equal, and if 0 &lt; <i>x</i> &lt; 1 Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "After several expansions, the floor space of a science museum in 2016 was 40 percent greater than that in 2006. If the floor space of the museum in 2016 was 6,300 square meters, what was the floor space of the museum, in square meters, in 2006?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2,520",
+     "3,780",
+     "3,900",
+     "4,500",
+     "5,250"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "2006 space × 1.4 = 6,300, so the 2006 space is 6,300 / 1.4 = 4,500.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If the area of the trapezoidal region above is 45, what is the value of <i>k</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "4",
+     "5",
+     "5<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "6",
+     "7<span class=\"fr\"><span>1</span><span>2</span></span>"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s07/Q2-07.png",
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Area = <span class=\"fr\"><span>1</span><span>2</span></span>(<i>k</i> + 10)(6) = 3(<i>k</i> + 10) = 45, so <i>k</i> + 10 = 15 and <i>k</i> = 5.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Two water faucets are used to fill a tank. Running individually at their respective constant rates, these faucets fill the empty tank in 12 minutes and 20 minutes. How many minutes will it take for both faucets running simultaneously at their respective rates to fill the empty tank?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "16.0",
+     "10.5",
+     "8.0",
+     "7.5",
+     "6.0"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Combined rate = 1/12 + 1/20 = 5/60 + 3/60 = 8/60 = 2/15 tank per minute, so the time is 15/2 = 7.5 minutes.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-plane, line <i>k</i> has <i>x</i>-intercept 2 and <i>y</i>-intercept 3. Line ℓ is obtained by shifting line <i>k</i> to the right by 3 units and then downward by 2 units. What is the <i>y</i>-intercept of line ℓ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−<span class=\"fr\"><span>11</span><span>2</span></span>",
+     "−<span class=\"fr\"><span>7</span><span>2</span></span>",
+     "1",
+     "3",
+     "<span class=\"fr\"><span>11</span><span>2</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Line <i>k</i> is <i>y</i> = 3 − 1.5<i>x</i>. Shifting right 3 and down 2 gives <i>y</i> = 3 − 1.5(<i>x</i> − 3) − 2 = 5.5 − 1.5<i>x</i>, so the <i>y</i>-intercept is 11/2.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>x</i> is an integer, what is the least possible value of 3<sup><i>x</i></sup> + 3<sup>−<i>x</i></sup>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0",
+     "2",
+     "2<span class=\"fr\"><span>2</span><span>3</span></span>",
+     "3",
+     "3<span class=\"fr\"><span>1</span><span>3</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "For integer <i>x</i>, <i>x</i> = 0 gives 1 + 1 = 2, while <i>x</i> = ±1 gives 3 + 1/3 = 3<span class=\"fr\"><span>1</span><span>3</span></span>, and larger |<i>x</i>| gives more. By AM-GM the sum is at least 2, so the minimum is 2.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Data set <i>D</i> consists of <i>n</i> values, and the average (arithmetic mean) of the <i>n</i> values is <i>x</i>. Data set <i>F</i> consists of the values in <i>D</i> and one additional value <i>y</i>. Which of the following represents the average of the values in <i>F</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>x</i> + <span class=\"fr\"><span><i>y</i></span><span><i>n</i></span></span>",
+     "<span class=\"fr\"><span><i>x</i> + <i>y</i></span><span><i>n</i></span></span>",
+     "<i>x</i> + <span class=\"fr\"><span><i>y</i></span><span><i>n</i> + 1</span></span>",
+     "<span class=\"fr\"><span><i>x</i> + <i>y</i></span><span><i>n</i> + 1</span></span>",
+     "<span class=\"fr\"><span><i>nx</i> + <i>y</i></span><span><i>n</i> + 1</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "The sum of the values in <i>D</i> is <i>nx</i>; adding <i>y</i> gives <i>nx</i> + <i>y</i> over <i>n</i> + 1 values.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "An artist will arrange 5 identical plastic apples in 3 wooden bowls—one made of maple, one of oak, and one of pine. How many different arrangements are possible such that each bowl will contain at least one apple?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "6",
+     "9",
+     "10",
+     "15",
+     "60"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Put one apple in each bowl, leaving 2 identical apples to place in 3 distinct bowls: C(2 + 2, 2) = 6.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "nef",
+    "stim": null,
+    "dir": null,
+    "stem": "On a construction map of a college campus, <span class=\"fr\"><span>1</span><span>3</span></span> of the area of the campus is marked for landscaping. Of the part of the campus that is not marked for landscaping, <span class=\"fr\"><span>1</span><span>8</span></span> of the area is marked for gym buildings. What fraction of the area of the campus is <u>not</u> marked for either landscaping or gym buildings?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "7/12",
+    "difficulty": 3,
+    "explanation": "The part not marked for landscaping is 2/3. Gym buildings take 1/8 of it, leaving 7/8 of 2/3 = 7/12 of the campus.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such values.",
+    "stem": "A line in the <i>xy</i>-plane has the equation <i>y</i> = <i>mx</i> + 6, where <i>m</i> is a constant and 3 ≤ <i>m</i> ≤ 4. Which of the following values could be the <i>x</i>-intercept of the line?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−3",
+     "−2",
+     "−<span class=\"fr\"><span>7</span><span>4</span></span>",
+     "−<span class=\"fr\"><span>5</span><span>4</span></span>",
+     "<span class=\"fr\"><span>5</span><span>4</span></span>",
+     "<span class=\"fr\"><span>7</span><span>4</span></span>",
+     "2",
+     "3"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Setting <i>y</i> = 0 gives <i>x</i> = −6/<i>m</i>, which ranges from −6/3 = −2 to −6/4 = −3/2. Of the choices, −2 and −7/4 lie in [−2, −1.5].",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such numbers.",
+    "stem": "Of the 29 students in a class, 15 students study French, fewer than 16 students study Spanish, and 5 students study neither French nor Spanish. Which of the following could be the number of students in the class who study both French and Spanish?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0",
+     "3",
+     "5",
+     "6",
+     "8",
+     "9"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "difficulty": 4,
+    "explanation": "24 students study at least one language, so 15 + <i>S</i> − both = 24 and both = <i>S</i> − 9. With 9 ≤ <i>S</i> ≤ 15, both ranges from 0 to 6, so 0, 3, 5 and 6 are possible but 8 and 9 are not.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Answer key (Section 2, Q7 and Q8) lists C,A and D,A; these do not give alike-in-meaning pairs, so answers were corrected to C,F (homegrown, indigenous) and D,F (caustic, stinging). See keyNotes.",
+  "V1 Q3 key is C,B,B (neglect of / disdain / excluded from); kept as keyed (enthusiasm for would also read plausibly in blank (i)).",
+  "Q1 Q10 shows strict inequalities (-3 < x < 3 and -4 < y < 4) on screen; transcribed as shown.",
+  "V2 Q14 highlighted sentence and V1 Q4 highlighted phrase are shown with underline markup in the stimulus.",
+  "Q1 data set has no printed bar values; bar heights read from the graph (about 4.9, 1.4, 7.0, 10.1, 6.0)."
+ ]
+}

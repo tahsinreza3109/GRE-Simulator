@@ -1,0 +1,1272 @@
+{
+ "set": 10,
+ "awa": {
+  "prompt": "<p><b>Claim:</b> Young people's tendency to make extensive use of portable devices like smartphones and tablets has hurt their development of social skills.</p><p><b>Reason:</b> These devices encourage users to form artificial personalities and relationships online rather than fully and honestly engaging with the people around them.</p>",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "V1-g1": {
+   "html": "<p>Researchers once widely concurred that the typical participant in the Great Migration (approximately 1910-1970), which brought vast numbers of African Americans from the southeastern United States to northern cities, was an illiterate sharecropper fleeing the rural South's distressed agricultural economy. However, researchers are increasingly recognizing that the stream of Black migrants was probably more diverse than previously supposed. Marks argues that many migrants headed north from southern towns and cities rather than from rural areas and had more extensive experience with nonagricultural employment than was typically assumed. Additional research shows that Black migrants had significantly higher levels of education than the nonmigrating southern Black population, although the migrants generally had lower levels of educational attainment than did Black populations already living in the North.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Data are the basic fodder of all science, including hydrology. One important application of information theory is in hydrometric network design, which involves deciding where to best place the gauges used to measure river flows. These gauges use various technologies, but most commonly, the water level of the river, known as its stage, is measured using a pressure transducer that essentially weighs the column of water above the streambed. Stage is then converted to a streamflow measurement using mathematical relationships called rating curves, the initial development of which requires detailed measurement of water velocity for a given gauge location. The consequences of not collecting a sufficient amount of such data&mdash;in terms of both the total number of gauges and how long they're operated&mdash;can be painful and long-lived. Consider the Colorado River Compact. This agreement, signed in 1922, apportioned the Colorado River's flow between seven US states. Allocations were based on the short environmental data sets available at the time. It turns out that the period covered by those records sampled a climate phase called the North American Pluvial, revealed by subsequent paleoclimate reconstructions (using carefully measured variations in the widths of tree rings) to be one of the wettest periods in the region in centuries. The resulting overestimation of available water led to overallocation and overextraction, and in most years, the river no longer flows to its mouth over the border in Mexico.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q1-g1": {
+   "html": "<p>Average Number of Cups of Coffee Consumed Daily per Person Living in City X, 1968-1993</p>",
+   "sentences": null,
+   "figure": "data/fig/s10/Q1-g1.png"
+  },
+  "V2-g1": {
+   "html": "<p>Championing individual expression and recognizing shifting artistic trends, Martha Graham and Doris Humphrey forged a new path for women in modern dance in the 1930s. The period's modernist art prioritized interiority and individuality, which for dancers were grounded in the body. Indeed, many modern dancers believed their art superior to other genres because its source material&mdash;bodies&mdash;was prelinguistic, thus closer to the raw essence of being that modernists sought to expose. Modern dancers made no distinctions between men and women in the process of artistic creation, and women dancers did not claim that being female gave them a unique connection to the body. But in espousing the belief that bodily movement revealed powerful natural instincts, they placed female bodily expression in a new light.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>To assess the impact of severe drought and drought-related fire on rain-forest vegetation, Leighton and Wirawan studied eastern Borneo following the 1982-1983 drought (when rainfall was nearly 70 percent below normal) by comparing postdrought data from various rain-forest plots with 1977-1979 data from the same plots. Some of the plots had been burned; others were only affected by drought. The large, normally evergreen canopy trees had begun shedding their leaves in February 1983 and were leafless when fires began in April 1983. The study revealed that canopy trees suffered more from drought than from fire: there was no difference in mortality between burned and unburned plots. Drought impact was greatest (37 to 71 percent of canopy trees killed) on steep slopes and ridges due to the limited water reserves of the shallow soil in such sites, while drought damage was least (11 percent of canopy trees killed) in a valley-bottom plot, which had deeper soil. Small trees and vines were largely unaffected by drought but were more easily killed by fire than were canopy trees. Thus, areas affected by drought alone witnessed a decline in larger trees' importance, whereas areas affected by drought and fire saw an increase in their relative importance because of their greater survival rate.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Since electric cars release virtually no lead emissions, lead pollution from automobile emissions would greatly decrease if cars that use leaded gasoline were replaced by current models of electric cars worldwide. The decrease would be offset, however, by an increase in lead emissions around smelting and recycling facilities, since large numbers of high-capacity lead-acid batteries would be needed to power these models. Therefore, the replacement would leave human exposure to lead pollution undiminished.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>Having a larger assortment to choose from increases consumers' expectations about matching their preferences. The heightened expectations seem logical, since assortments containing more or more varied items should increase the degree to which preferences can be matched. In practice, however, as assortment size increases, the degree to which consumers realize better preference matches often rises relatively little. Larger assortments may not actually offer more variety; the market may simply not supply an envisioned offering; or in the absence of sophisticated search tools, consumers may miss a better preference match even if it is available. Therefore, larger assortments can increase the likelihood that expectations will not be met, <b>leaving consumers less satisfied with options chosen from larger rather than smaller assortments.</b></p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In seventeenth-century science, we witness the first instance of technological ______: scientific tools, constructed from existing scientific knowledge, led to the acquisition of new knowledge that in turn contributed to improving the tools' design.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "breakthrough",
+     "feedback",
+     "controversy",
+     "cooperation",
+     "malaise"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The colon explains the blank: tools built from knowledge yield new knowledge that in turn improves the tools. That circular loop is feedback.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Scottish writer Mary Brunton's novels <i>Self-control</i> (1811) and <i>Discipline</i> (1814) are undeniably (i)______: her plots, involving virtue rewarded and excess avoided, (ii)______ cautionary tales though the psychological analysis that pervades the books saves them from blandness and sentimentality.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "didactic",
+      "innovative",
+      "ambiguous"
+     ],
+     [
+      "amount to",
+      "avoid becoming",
+      "implicitly mock"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Plots in which virtue is rewarded and excess avoided amount to cautionary tales, which makes the novels didactic (morally instructive). The 'though' clause confirms that the plots alone would be bland.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "When a new scientific model emerges, research studies (i)______ that paradigm tend to dominate in the scientific literature: the process of selecting articles for publication is tilted toward positive results. But once the paradigm (ii)______, the academic incentives shift in the opposite direction: research results are more likely to be considered worthy of publication when they (iii)______ what has become the established view.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "tweaking",
+      "affirming",
+      "controverting"
+     ],
+     [
+      "is initially articulated",
+      "has become entrenched",
+      "is about to be attacked"
+     ],
+     [
+      "bolster",
+      "circumvent",
+      "undermine"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Early on, studies affirming the paradigm are favored. Once it has become entrenched, incentives reverse, so results that undermine the established view are favored.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rcm",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "The passage suggests which of the following about African Americans who migrated north during the Great Migration?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Many of them may have had employment experience that differed from what researchers once supposed was typical of Black migrants.",
+     "Many of them attained higher levels of education once they settled in northern cities.",
+     "Black migrants from southern towns and cities were less motivated by economic conditions than were Black migrants from rural areas of the South."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A"
+    ],
+    "difficulty": 2,
+    "explanation": "Marks argues that many migrants had more extensive nonagricultural employment experience than was assumed, which supports the first choice. The passage says nothing about education gained after settling in the North or about differing economic motivation.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "It can be inferred that if Marks is correct, the interpretation summarized in the first sentence of the passage overlooks important facts about",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "the proportion of the southern Black population that lived in cities and towns",
+     "the number of Black sharecroppers who chose to remain in the South",
+     "the points of origin from which many Black migrants headed north",
+     "the northern destinations where Black migrants settled after leaving the South",
+     "the size of the southern Black population that migrated to northern states"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Marks argues that many migrants headed north from southern towns and cities rather than rural areas. The earlier interpretation therefore overlooked the migrants' points of origin.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Although its director ______ that the movie uses a documentary approach in portraying the famous sit-down strike, in practice its characters are heavily fictionalized and fall into familiar Hollywood types.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "asserts",
+     "concedes",
+     "guarantees",
+     "disputes",
+     "grants",
+     "maintains"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "'Although' sets up a contrast with the film's actual fictionalization, so the director claims the documentary approach. Asserts and maintains both mean claims; concedes and grants would not fit the contrast.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The ______ of native South American textiles at the time of the Spanish conquest should not be surprising: it represented the apogee of one of the world's oldest and most sophisticated weaving and dyeing traditions.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "splendor",
+     "eccentricity",
+     "diversity",
+     "brilliance",
+     "practicality",
+     "popularity"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "A peak (apogee) of a sophisticated tradition would produce textiles of great splendor or brilliance, so those two are alike in meaning.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Fairy shrimp, having evolved to live in one of nature's most ______ environments, are able to capitalize on the highly temporary pools of water found in spring woodlands.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "transient",
+     "challenging",
+     "primitive",
+     "ancient",
+     "unyielding",
+     "ephemeral"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "The environment is defined by highly temporary pools, so it is transient or ephemeral.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "For every ______ reader of Vestiges there were many more who became vocal critics, and the book aroused heated opposition from a broad range of British society.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "outspoken",
+     "meticulous",
+     "sympathetic",
+     "well-disposed",
+     "unenthusiastic",
+     "candid"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "The contrast with 'vocal critics' calls for a favorable reader; sympathetic and well-disposed are alike in meaning.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The author mentions the \"Colorado River Compact\" in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "support an assertion made previously in the passage",
+     "reinterpret a historical controversy mentioned in the passage",
+     "challenge an accepted theory about hydrometric design",
+     "rebut an objection to the passage's main argument",
+     "provide an alternative explanation for certain anomalies"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The preceding sentence says that insufficient data collection has painful, long-lived consequences. The Compact is offered as an example that supports that claim.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage suggests which of the following about the flow information on which the Colorado River Compact was based?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The river depth gauges used to generate it were unreliable.",
+     "Tree ring analyses suggest that it does not correctly reflect the state of the Colorado River at the time the compact was drawn up.",
+     "The equations used for calculating it have been substantially revised since it was generated.",
+     "It was calculated using rating curves that do not correspond to the river's current flow.",
+     "The river depth gauges used to generate it were placed in spots that were not optimal."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Tree-ring reconstructions showed that the short records covered one of the wettest periods in centuries, so the data gave a misleading picture of the river. Nothing in the passage supports the other choices.",
+    "keyNote": "Key lists D, but nothing in the passage says the Compact's flow data came from rating curves that mismatch the current flow. Choice B is the only choice the passage supports (tree-ring evidence shows the records sampled an unusually wet period), so B is given as the answer."
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "According to the passage, hydrologists use rating curves in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "verify the best placement of the gauges used to measure river flows",
+     "estimate the rate of flow in terms of volume per unit time",
+     "determine the water velocity at specific spots along a riverbed",
+     "weigh the amount of water above the riverbed",
+     "smooth out seasonal variability when tracking certain data"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Stage is converted to a streamflow measurement using rating curves, and streamflow is the rate of flow in volume per unit time.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "4<sup><i>t</i></sup> + 4<sup><i>t</i></sup> = 2<sup><i>n</i></sup>",
+    "qa": "2<i>t</i>",
+    "qb": "<i>n</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "4<sup><i>t</i></sup> + 4<sup><i>t</i></sup> = 2 &times; 2<sup>2<i>t</i></sup> = 2<sup>2<i>t</i>+1</sup>, so <i>n</i> = 2<i>t</i> + 1, which is greater than 2<i>t</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>PQ</i> is a diameter of the circle, line <i>ℓ</i> is tangent to the circle at <i>P</i>, line <i>m</i> is tangent to the circle at <i>Q</i>, line <i>n</i> is tangent to the circle, and <i>x</i> &lt; 90.",
+    "qa": "<i>RS</i>",
+    "qb": "<i>PQ</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s10/Q1-02.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Lines <i>ℓ</i> and <i>m</i> are both perpendicular to diameter <i>PQ</i>, so they are parallel and <i>PQ</i> is the distance between them. Segment <i>RS</i> joins the two parallel lines; since <i>x</i> &lt; 90, it is slanted, so it is longer than the perpendicular distance <i>PQ</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "0 &lt; <i>y</i> &lt; <i>x</i>",
+    "qa": "<span class=\"fr\"><span>1</span><span><span class=\"fr\"><span><i>x</i></span><span><i>y</i></span></span> &minus; 1</span></span>",
+    "qb": "<span class=\"fr\"><span><i>x</i></span><span><i>y</i></span></span> &minus; 1",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Let <i>t</i> = <i>x</i>/<i>y</i> &minus; 1 &gt; 0. Quantity A is 1/<i>t</i> and Quantity B is <i>t</i>. If <i>t</i> = 2, A is smaller; if <i>t</i> = 1/2, A is larger. The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In a survey of <i>n</i> families, <i>x</i> families had at least 1 child, and <i>y</i> families had at least 2 children.",
+    "qa": "The number of families in the survey that had exactly 1 child",
+    "qb": "<i>x</i> &minus; <i>y</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Families with at least 1 child minus families with at least 2 children leaves families with exactly 1 child, which is <i>x</i> &minus; <i>y</i>. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A triangular road sign with a horizontal base was redesigned as a smaller triangular road sign with a horizontal base. The base of the smaller sign is <span class=\"fr\"><span>1</span><span>4</span></span> of the base of the original sign. The height corresponding to the base of the smaller sign is <span class=\"fr\"><span>2</span><span>3</span></span> of the height corresponding to the base of the original sign. The area of the smaller sign is what fraction of the area of the original sign?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>3</span><span>4</span></span>",
+     "<span class=\"fr\"><span>2</span><span>3</span></span>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "<span class=\"fr\"><span>1</span><span>3</span></span>",
+     "<span class=\"fr\"><span>1</span><span>6</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 1,
+    "explanation": "Area = (1/2)(base)(height), so the ratio of areas is <span class=\"fr\"><span>1</span><span>4</span></span> &times; <span class=\"fr\"><span>2</span><span>3</span></span> = <span class=\"fr\"><span>1</span><span>6</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "For how many of the years from 1969 through 1993 was the average number of cups of coffee consumed daily per person less than that of the preceding year?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Five",
+     "Seven",
+     "Ten",
+     "Twelve",
+     "Fifteen"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Count the years in which the graph drops from the previous year: 1969 to 1975 (7), 1981 to 1983 (3), 1985 and 1986 (2), and 1989 to 1991 (3). The total is 15.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "For what fraction of the number of years from 1968 through 1993 was the average number of cups of coffee consumed daily per person greater than 2.1?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>2</span><span>13</span></span>",
+     "<span class=\"fr\"><span>3</span><span>13</span></span>",
+     "<span class=\"fr\"><span>5</span><span>13</span></span>",
+     "<span class=\"fr\"><span>9</span><span>13</span></span>",
+     "<span class=\"fr\"><span>10</span><span>13</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "From 1968 through 1993 there are 26 years. The value exceeds 2.1 only in 1968 through 1973 (6 years), so the fraction is 6/26 = 3/13.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "The percent increase in the average number of cups of coffee consumed daily per person from 1975 to 1980 is closest to which of the following?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0.25%",
+     "2%",
+     "20%",
+     "35%",
+     "45%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The value rises from about 1.6 in 1975 to about 1.9 in 1980. The increase is 0.3/1.6, about 19%, which is closest to 20%.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What percent of <span class=\"fr\"><span>1</span><span>2</span></span> is <span class=\"fr\"><span>2</span><span>3</span></span>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "33<span class=\"fr\"><span>1</span><span>3</span></span>%",
+     "66<span class=\"fr\"><span>2</span><span>3</span></span>%",
+     "100%",
+     "133<span class=\"fr\"><span>1</span><span>3</span></span>%",
+     "166<span class=\"fr\"><span>2</span><span>3</span></span>%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "<span class=\"fr\"><span>2</span><span>3</span></span> &divide; <span class=\"fr\"><span>1</span><span>2</span></span> = <span class=\"fr\"><span>4</span><span>3</span></span> = 1<span class=\"fr\"><span>1</span><span>3</span></span>, which is 133<span class=\"fr\"><span>1</span><span>3</span></span>%.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>xz</i> &ne; 0, then <span class=\"fr\"><span>3<i>w</i></span><span>2<i>x</i></span></span> &minus; <span class=\"fr\"><span><i>y</i></span><span>4<i>z</i></span></span> =",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>6<i>wz</i> &minus; <i>xy</i></span><span>4<i>xz</i></span></span>",
+     "<span class=\"fr\"><span>6<i>w</i> &minus; <i>xy</i></span><span>4<i>xz</i></span></span>",
+     "<span class=\"fr\"><span>3<i>w</i> &minus; <i>xy</i></span><span>4<i>xz</i></span></span>",
+     "<span class=\"fr\"><span>12<i>wz</i> &minus; <i>y</i></span><span>8<i>xz</i></span></span>",
+     "<span class=\"fr\"><span>3<i>w</i> &minus; <i>y</i></span><span>8<i>xz</i></span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Use the common denominator 4<i>xz</i>: <span class=\"fr\"><span>6<i>wz</i></span><span>4<i>xz</i></span></span> &minus; <span class=\"fr\"><span><i>xy</i></span><span>4<i>xz</i></span></span> = <span class=\"fr\"><span>6<i>wz</i> &minus; <i>xy</i></span><span>4<i>xz</i></span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "A game involves 52 playing chips, which are either blue, red, or white. The number of blue chips is <span class=\"fr\"><span>1</span><span>2</span></span> the number of red chips, and the number of white chips is <span class=\"fr\"><span>2</span><span>3</span></span> the number of red chips. Which of the following statements are true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The number of blue chips is <span class=\"fr\"><span>3</span><span>4</span></span> the number of white chips.",
+     "The number of white chips is 4 more than the number of blue chips.",
+     "The number of red chips is 36."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Let red = <i>r</i>. Then blue = <i>r</i>/2, white = 2<i>r</i>/3, and <i>r</i>(1/2 + 1 + 2/3) = 13<i>r</i>/6 = 52, so <i>r</i> = 24, blue = 12, white = 16. Blue is 12/16 = 3/4 of white, and white is 4 more than blue; red is 24, not 36.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "The measures of the angles of a quadrilateral are in the ratio of 1 to 2 to 3 to 4. The smallest angle measures <i>x</i>&deg; and the largest angle measures <i>y</i>&deg;. What is the value of <i>y</i> &minus; <i>x</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "108",
+    "difficulty": 2,
+    "explanation": "The angles sum to 360&deg;, so 10 parts = 360 and one part is 36&deg;. Then <i>x</i> = 36, <i>y</i> = 144, and <i>y</i> &minus; <i>x</i> = 108.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "It is a paradox of the Victorians that they were both ______ and, through their empire, cosmopolitan.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "capricious",
+     "insular",
+     "mercenary",
+     "idealistic",
+     "intransigent"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The paradox contrasts cosmopolitan with its opposite, insular (narrow, isolated).",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Although people sometimes conflate them, the Beat poetry scene and the folk-music revival were actually (i)______ and in many ways (ii)______, despite sharing certain ancestral connections in Depression-era left-wing politics.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "distinct",
+      "influential",
+      "marginal"
+     ],
+     [
+      "reactionary",
+      "inspired",
+      "antagonistic"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "'Although people conflate them' and 'despite sharing ancestral connections' point to separate (distinct) movements that were in many ways antagonistic to each other.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "The methods for composting organic waste aim to (i)______ nature's tendency toward decay&mdash;a process unfortunately often (ii)______ in landfills, where organic materials are packed so tightly that they have little access to the oxygen necessary for decomposition.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "obviate",
+      "precipitate",
+      "ameliorate"
+     ],
+     [
+      "impeded",
+      "expedited",
+      "manifested"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A"
+    ],
+    "difficulty": 4,
+    "explanation": "Composting aims to precipitate (hasten) decay, a process that is often impeded in landfills because the materials lack oxygen.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The book's notoriety at the time it was published definitely had as a contributory factor its author's (i)______, which meant that contemporary readers and critics were (ii)______ the author's intellectual pedigree and motives. Hence it was also difficult, if not impossible, for the critics to (iii)______ the book's arguments by engaging in ad hominem attacks. Readers repeatedly sought to discover the book's true provenance.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "affluence",
+      "arrogance",
+      "anonymity"
+     ],
+     [
+      "quick to analyze",
+      "unable to establish",
+      "prone to trust"
+     ],
+     [
+      "trumpet",
+      "embellish",
+      "dismiss"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Readers sought the book's true provenance, so the author was anonymous. Critics were therefore unable to establish the author's background, and could not dismiss the arguments through ad hominem attacks.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The phrase \"women dancers did not claim that being female gave them a unique connection to the body\" serves primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "acknowledge an ambiguity inherent in certain modernist ideas",
+     "differentiate natural instincts from artistic expressiveness",
+     "clarify a claim about individuality made by some modernists",
+     "forestall a possible misconception about certain artists' views",
+     "emphasize the value that modern dancers attributed to nonlinguistic expressiveness"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The next sentence begins with 'But', showing that the phrase heads off the assumption that women dancers claimed a special female tie to the body before the passage explains their actual contribution.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The passage suggests that \"the raw essence of being\"",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "was a particular subject of inquiry for modernists working in a variety of artistic genres in the 1930s",
+     "was understood by modern dancers as a universal concept that supersedes differences among individuals",
+     "was a theme that distinguished the work of Martha Graham and Doris Humphrey from that of many male modern dancers",
+     "cannot be successfully explored by any art form that relies on linguistic representation",
+     "is arguably a subject particularly suited to exploration by female artists"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The passage says modernists in general sought to expose the raw essence of being, and that dancers' belief in their art's superiority came from this goal. This supports the first choice; the others overstate or contradict the passage.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "discuss the causes of the severe drought that struck eastern Borneo in 1982-1983",
+     "assess the validity of data concerning the 1982-1983 drought in eastern Borneo by comparing it with data from 1977-1979",
+     "examine the causal relationship between drought and fire in rain-forest environments",
+     "evaluate the relative effects of drought and fire on plant life in rain-forest environments",
+     "compare the relative importance of soil depth and water reserves to the survival of plant life in rain-forest environments"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage reports a study of how drought and drought-related fire affected rain-forest vegetation and concludes that canopy trees suffered more from drought than from fire.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The passage's description of Leighton and Wirawan's research suggests that which of the following was required for a rain-forest plot to be selected for study?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "A wide variety of plant species and sizes",
+     "A wide range of soil depths and water reserves",
+     "Evidence of impact by both drought and fire",
+     "Ease of access for gathering postdrought data",
+     "Availability of data on predrought conditions"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The researchers compared postdrought data with 1977-1979 data from the same plots, so each plot needed predrought data. The passage notes that some plots were only affected by drought, so both impacts were not required.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "According to the passage, the conclusion that \"canopy trees suffered more from drought than from fire\" is based on data indicating that",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "small trees and vines were largely unaffected by drought but were more easily killed by fire than were canopy trees",
+     "canopy trees had already begun to shed their leaves when fires began in April 1983",
+     "canopy trees that were affected by both drought and fire were no more likely to die than were those that were only affected by drought",
+     "canopy trees that grew on steep slopes and ridges were more likely to die than were those that grew at the bottom of a valley",
+     "canopy trees were more likely to be found growing in shallow soil with limited water reserves than in deep soil"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The passage gives the reason directly after the conclusion: there was no difference in mortality between burned and unburned plots.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The traditional Japanese tea ceremony remains ______ practice in the country, even though the number of people performing it has been falling since the 1980s.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a salient",
+     "a demanding",
+     "an ambiguous",
+     "an ornate",
+     "a prominent",
+     "an abstruse"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "'Even though the number of people performing it has been falling' implies the ceremony is still conspicuous, so salient and prominent are alike.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "A key characteristic in the author's presentation of his character's dreary life is ______: paragraphs are short, sentences are laconic, patterns of repetition and circularity are evoked by means of symbolic shorthand.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "redundancy",
+     "economy",
+     "hyperbole",
+     "concision",
+     "exaggeration",
+     "restraint"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Short paragraphs, laconic sentences, and symbolic shorthand describe economy of expression, so economy and concision are alike.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "As modern organizations amass more and more digital information, they need guidance on how to deal with the information surplus in a way that is more ______ than simply increasing their storage capacity.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "sustainable",
+     "onerous",
+     "judicious",
+     "discriminating",
+     "parsimonious",
+     "prohibitive"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 4,
+    "explanation": "The better approach is a wiser, more selective one than simply adding storage, so judicious and discriminating are alike.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most seriously weakens the argument given?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "A substantial proportion of gasoline-powered cars currently use unleaded gasoline.",
+     "Most automobile driving occurs in densely populated urban areas, whereas lead-smelting and recycling facilities are located primarily in sparsely populated areas.",
+     "Only a relatively small number of electric cars that have been manufactured to date have performed satisfactorily.",
+     "Lead pollutants in the soil can persist for several decades.",
+     "Lead pollution is not the most significant risk that cars using leaded gasoline pose to human health."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The argument concludes that human exposure would be unchanged because the drop near roads is offset by a rise near smelters. If roads are in populated areas and smelters in sparsely populated areas, human exposure would fall.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "In the highlighted portion of the passage, the author assumes that",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "consumers' attitude toward the assortment of choices they are presented with depends almost exclusively on the size of the range",
+     "consumers who have clear preferences make their choices more quickly than those whose preferences are relatively vague",
+     "consumers' anticipation of meeting specific expectations directly affects their satisfaction with a selected option",
+     "consumers presented with an assortment of choices often adjust the preferences they had beforehand",
+     "consumers presented with a larger assortment of choices often make their decisions too quickly"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The highlighted claim is that unmet expectations leave consumers less satisfied. This requires the assumption that expectations about meeting preferences affect satisfaction with the option chosen.",
+    "keyNote": "Key lists A, but A (attitude depends almost exclusively on range size) is an extreme claim the argument does not need. The highlighted conclusion depends on expectations affecting satisfaction, which is choice C, so C is given as the answer."
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "Which of the following best describes the function of the first sentence in the author's argument as a whole?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It states a premise on which the author's conclusion is based.",
+     "It provides information to support the inference made in the following sentence.",
+     "It introduces a concept that the author proves is illogical.",
+     "It summarizes a position that the author proceeds to dispute.",
+     "It presents the phenomenon the argument is intended to explain."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The first sentence (larger assortments raise expectations) is accepted by the author and is used in the conclusion that expectations are more likely to go unmet, so it is a premise.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<table class=\"dt\"><tr><th>Number of Defective Lightbulbs</th><th>0</th><th>1</th><th>2</th><th>3 or more</th></tr><tr><th>Frequency</th><td>22</td><td>17</td><td>6</td><td>5</td></tr></table><p>Fifty boxes of lightbulbs were examined during a quality-control check. The number of defective lightbulbs per box and the corresponding frequencies are summarized in the table.</p>",
+    "qa": "The median number of defective lightbulbs per box for the fifty boxes",
+    "qb": "1",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "With 50 boxes the median is the average of the 25th and 26th values. 22 boxes have 0 defects, and the next 17 (positions 23 to 39) have 1, so both middle values are 1 and the median is 1.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "When the positive integer <i>N</i> is divided by 7, the remainder is 4.",
+    "qa": "The remainder when <i>N</i><sup>2</sup> + 5 is divided by 7",
+    "qb": "4",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "<i>N</i> &equiv; 4 (mod 7), so <i>N</i><sup>2</sup> + 5 &equiv; 16 + 5 = 21 &equiv; 0 (mod 7). Quantity A is 0, which is less than 4.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the figure, a &ldquo;plus sign&rdquo; is inscribed in a circle. The plus sign consists of five squares, each with perimeter 24.",
+    "qa": "The radius of the circle",
+    "qb": "9",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s10/Q2-03.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Each square has side 6, so the plus sign spans 18 in each direction. Its outer corners are at (&plusmn;3, &plusmn;9) from the center, so the radius is &radic;(9 + 81) = &radic;90, which is greater than 9.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The functions <i>f</i> and <i>g</i> are defined by<br><i>f</i>(<i>x</i>) = (<i>x</i> &minus; 1)(<i>x</i> &minus; 2)<br><i>g</i>(<i>x</i>) = &minus;(<i>x</i> &minus; 1)<sup>2</sup> + 3<br>for all numbers <i>x</i>.",
+    "qa": "The number of times the graph of <i>f</i>(<i>x</i>) in the <i>xy</i>-plane intersects the <i>x</i>-axis",
+    "qb": "The number of times the graph of <i>g</i>(<i>x</i>) in the <i>xy</i>-plane intersects the <i>x</i>-axis",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "<i>f</i> has two zeros (<i>x</i> = 1 and 2). <i>g</i> opens downward with maximum 3 at <i>x</i> = 1, so it crosses the axis twice (<i>x</i> = 1 &plusmn; &radic;3). Both are 2.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Two of the three sides of a right triangle have lengths 2 and &radic;<span class=\"ol\">3</span>, respectively.",
+    "qa": "The length of the third side of the triangle",
+    "qb": "<span class=\"fr\"><span>3</span><span>2</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "If 2 is the hypotenuse, the third side is &radic;(4 &minus; 3) = 1, which is less than 3/2. If 2 and &radic;3 are the legs, the hypotenuse is &radic;7 &approx; 2.65, which is greater than 3/2. The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "For what value of <i>y</i> is <span class=\"fr\"><span>1</span><span>13</span></span><i>y</i> equal to <i>y</i> &minus; 13?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "&minus;<span class=\"fr\"><span>13</span><span>14</span></span>",
+     "<span class=\"fr\"><span>13</span><span>14</span></span>",
+     "<span class=\"fr\"><span>13</span><span>12</span></span>",
+     "<span class=\"fr\"><span>169</span><span>14</span></span>",
+     "<span class=\"fr\"><span>169</span><span>12</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "<i>y</i>/13 = <i>y</i> &minus; 13 gives <i>y</i> = 13<i>y</i> &minus; 169, so 12<i>y</i> = 169 and <i>y</i> = <span class=\"fr\"><span>169</span><span>12</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A certain bag contains red balls, green balls, and blue balls and no other balls. The ratio of the number of red balls to the number of blue balls is 2:3, and the ratio of the number of blue balls to the number of green balls is 4:3. The number of blue balls in the bag is what fraction of the total number of balls in the bag?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>3</span><span>8</span></span>",
+     "<span class=\"fr\"><span>12</span><span>29</span></span>",
+     "<span class=\"fr\"><span>7</span><span>13</span></span>",
+     "<span class=\"fr\"><span>15</span><span>23</span></span>",
+     "<span class=\"fr\"><span>12</span><span>17</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Rewrite red:blue as 8:12 and blue:green as 12:9. Then red:blue:green = 8:12:9, total 29, and blue is 12/29.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What percent of the integers between 101 and 550, inclusive, begin with the digit 1, 2, or 3 and end with the digit 4, 5, or 6?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2%",
+     "5%",
+     "10%",
+     "15%",
+     "20%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "There are 550 &minus; 101 + 1 = 450 integers. Those beginning with 1, 2, or 3 lie in 101 to 399; in each hundred block, 3 of every 10 numbers end in 4, 5, or 6, giving 30 per block and 90 in all. 90/450 = 20%.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "From a group of 100 people including Alice and Bob, 40 people are to be randomly selected at the same time to win movie tickets. What is the probability that both Alice and Bob will be selected to win movie tickets?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1,560</span><span>10,000</span></span>",
+     "<span class=\"fr\"><span>1,560</span><span>9,900</span></span>",
+     "<span class=\"fr\"><span>2,400</span><span>10,000</span></span>",
+     "<span class=\"fr\"><span>2,400</span><span>9,900</span></span>",
+     "<span class=\"fr\"><span>3,540</span><span>9,900</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "P = (40/100)(39/99) = 1,560/9,900.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the ratio of the area of a square region with diagonal 10 to the area of a square region with diagonal 20?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1:4",
+     "1:2",
+     "1:&radic;<span class=\"ol\">2</span>",
+     "2:1",
+     "4:1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "A square's area is (diagonal)<sup>2</sup>/2, so areas scale with the square of the diagonal: 10<sup>2</sup>:20<sup>2</sup> = 100:400 = 1:4.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such integers.",
+    "stem": "<i>k</i>, <i>m</i>, and <i>p</i> are integers. If <i>k</i> and <i>m</i> are negative integers, which of the following must be negative integers?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>m</i> &minus; <i>p</i><sup>2</sup>",
+     "(<i>k</i> &minus; 1)(<i>p</i> + 1)",
+     "<i>kmp</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "<i>m</i> &minus; <i>p</i><sup>2</sup> is a negative number minus a nonnegative number, so it is always negative. (<i>k</i> &minus; 1)(<i>p</i> + 1) is 0 when <i>p</i> = &minus;1. <i>kmp</i> is 0 when <i>p</i> = 0 and positive when <i>p</i> is negative. Only the first must be negative.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "An investor invested <i>x</i> dollars into each of two certificates of deposit. One certificate of deposit earned 3 percent interest compounded annually for <i>k</i> years. The other certificate of deposit earned 2.4 percent interest compounded annually for <i>n</i> years. Which of the following expressions represents the total amount of interest, in dollars, earned by the two certificates of deposit?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "(0.03<i>k</i> + 0.024<i>n</i>)<i>x</i>",
+     "(1.03<i>k</i> + 1.024<i>n</i> &minus; 2)<i>x</i>",
+     "(0.03<sup><i>k</i></sup> + 0.024<sup><i>n</i></sup>)<i>x</i>",
+     "(1.03<sup><i>k</i></sup> + 1.024<sup><i>n</i></sup> &minus; 2)<i>x</i>",
+     "[(1.03 + 1.024)<span class=\"fr\"><span><i>k</i> + <i>n</i></span><span>2</span></span> &minus; 2]<i>x</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Interest on each deposit is final amount minus principal: <i>x</i>(1.03<sup><i>k</i></sup> &minus; 1) + <i>x</i>(1.024<sup><i>n</i></sup> &minus; 1) = (1.03<sup><i>k</i></sup> + 1.024<sup><i>n</i></sup> &minus; 2)<i>x</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In a chocolate factory, two pumps, <i>A</i> and <i>B</i>, can be used to fill a mixing tank with liquid chocolate. Working simultaneously at their respective constant rates, pumps <i>A</i> and <i>B</i> take 12 minutes to fill the tank. Working alone at its constant rate, pump <i>A</i> takes 18 minutes to fill the tank. If pump <i>B</i> works alone at its constant rate, how many minutes will pump <i>B</i> take to fill the tank?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "36",
+    "difficulty": 3,
+    "explanation": "Rate of B = 1/12 &minus; 1/18 = 3/36 &minus; 2/36 = 1/36 tank per minute, so B alone takes 36 minutes.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "2<sup>&minus;9</sup> &minus; 2<sup>&minus;10</sup> =",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2<sup>1</sup>",
+     "2<sup>&minus;1</sup>",
+     "2<sup>&minus;9</sup>",
+     "2<sup>&minus;10</sup>",
+     "2<sup>&minus;19</sup>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Factor out 2<sup>&minus;10</sup>: 2<sup>&minus;10</sup>(2 &minus; 1) = 2<sup>&minus;10</sup>.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such numbers.",
+    "stem": "A demographer studied the ages, at childbirth, of 14,000 first-time mothers in a certain region during 2012. The mothers' ages were reported to the nearest 0.1 year. The first quartile and the median of the reported ages were 23.5 years and 25.6 years, respectively. If the interquartile range of the reported ages was between 8.0 years and 9.0 years, which of the following could be the number of reported ages that were less than 30.0 years?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5,000",
+     "6,500",
+     "8,000",
+     "9,500",
+     "11,000"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 5,
+    "explanation": "The third quartile is between 31.5 and 32.5, so 30.0 lies below it, and 30.0 is above the median 25.6. Thus the count of ages below 30.0 is more than about half (7,000) and less than about three quarters (10,500) of 14,000. Only 8,000 and 9,500 fit.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Key for V1 Q11 (D) and V2 Q14 (A) disagree with the content; corrected to B and C with keyNote.",
+  "Section order in PDF: Section 2 = Q1, 3 = V1, 4 = Q2, 5 = V2.",
+  "Q1 Q1 exponents rendered as small primes on screen; read as 4^t + 4^t = 2^n.",
+  "Q1-g1 graph values read from image; keyed answers for Q6-Q8 verified against them."
+ ]
+}

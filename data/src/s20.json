@@ -1,0 +1,1297 @@
+{
+ "set": 20,
+ "awa": {
+  "prompt": "The best way to solve environmental problems caused by consumer-generated waste is for towns and cities to impose strict limits on the amount of trash they will accept from each household.",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim. In developing and supporting your position, be sure to address the most compelling reasons and/or examples that could challenge your position."
+ },
+ "sectionOrder": [
+  "V1",
+  "Q1",
+  "V2",
+  "Q2"
+ ],
+ "stimuli": {
+  "V1-g1": {
+   "html": "<p>It’s hard to envision jazz flourishing without Thomas Edison’s roughly contemporaneous invention of sound recording technology, which enabled the preservation and dissemination of the genre’s hallmark musical improvisations for the first time in history. But the same technology also significantly altered jazz’s evolution. Before the rise of jazz, African American composers worked extensively with more complex forms. Most of Scott Joplin’s ragtime pieces included four sections, each with a distinctive melody and chords, and many early jazz musicians continued in this vein. <mark>But early recordings, which limited songs to three minutes, could rarely accommodate such structures and still leave time for improvised solos.</mark> With a few exceptions, such as Duke Ellington, most jazz musicians embraced simpler tunes once they began recording their work.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>It’s hard to envision jazz flourishing without Thomas Edison’s roughly contemporaneous invention of sound recording technology, which enabled the preservation and dissemination of the genre’s hallmark musical improvisations for the first time in history. But the same technology also significantly altered jazz’s evolution. Before the rise of jazz, African American composers worked extensively with more complex forms. Most of Scott Joplin’s ragtime pieces included four sections, each with a distinctive melody and chords, and many early jazz musicians continued in this vein. But early recordings, which limited songs to three minutes, could rarely accommodate such structures and still leave time for improvised solos. With a few exceptions, such as Duke Ellington, most jazz musicians embraced simpler tunes once they began recording their work.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g3": {
+   "html": "<p>Geologists can determine the ages of rocks and fossils by using natural clocks, including the natural decay of unstable, radioactive atoms into stable forms. The element uranium occurs in minute concentrations in seawater, and certain types of organisms, particularly corals, absorb it as they grow. One isotope of uranium, <sup>238</sup>U, decays through a series of steps to <sup>230</sup>Th, an isotope of thorium. As a coral grows, it adds tiny amounts of <sup>238</sup>U to its skeleton. Over time, this <sup>238</sup>U steadily transforms into <sup>230</sup>Th. The proportion of the two isotopes changes in a predictable way over time, allowing us to calculate the ages of fossil corals in marine terraces back as far as five hundred thousand years.</p><p>A drawback of uranium–thorium dating is that it doesn’t work on most fossils. Shells of molluscs like clams and snails are common in marine terrace deposits, but molluscs don’t take up uranium from seawater. Here, though, we have another trick: amino acid racemization. The proteins of living creatures contain amino acids in a specific molecular shape known as the <i>L</i>-configuration. Upon death, some of these amino acids begin shape-shifting to a new arrangement called the <i>D</i>-configuration—a process called <i>racemization</i>. Molluscs are particularly useful for amino acid dating because they live practically everywhere in shallow ocean habitats and because their shells are bound together with matrixes of amino acid–rich proteins. By measuring the ratio of the two types of amino acids in mollusc shell proteins, we can estimate the time since death.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g4": {
+   "html": "<p>Geologists can determine the ages of rocks and fossils by using natural clocks, including the natural decay of unstable, radioactive atoms into stable forms. The element uranium occurs in minute concentrations in seawater, and certain types of organisms, particularly corals, absorb it as they grow. One isotope of uranium, <sup>238</sup>U, decays through a series of steps to <sup>230</sup>Th, an isotope of thorium. As a coral grows, it adds tiny amounts of <sup>238</sup>U to its skeleton. Over time, this <sup>238</sup>U steadily transforms into <sup>230</sup>Th. The proportion of the two isotopes changes in a predictable way over time, allowing us to calculate the ages of fossil corals in marine terraces back as far as five hundred thousand years.</p><p>A drawback of uranium–thorium dating is that it doesn’t work on most fossils. Shells of molluscs like clams and snails are common in marine terrace deposits, but molluscs don’t take up uranium from seawater. Here, though, we have another trick: amino acid racemization. The proteins of living creatures contain amino acids in a specific molecular shape known as the <i>L</i>-configuration. <mark>Upon death, some of these amino acids begin shape-shifting to a new arrangement called the <i>D</i>-configuration—a process called <i>racemization</i>.</mark> Molluscs are particularly useful for amino acid dating because they live practically everywhere in shallow ocean habitats and because their shells are bound together with matrixes of amino acid–rich proteins. By measuring the ratio of the two types of amino acids in mollusc shell proteins, we can estimate the time since death.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q1-g1": {
+   "html": "<p><b>Cost per Pound, in Dollars, of Five Compounds over Six Years</b></p><table class=\"dt\"><tr><th></th><th>1993</th><th>1994</th><th>1995</th><th>1996</th><th>1997</th><th>1998</th></tr><tr><th>Compound <i>A</i></th><td>0.25</td><td>0.26</td><td>0.28</td><td>0.27</td><td>0.27</td><td>0.25</td></tr><tr><th>Compound <i>B</i></th><td>1.11</td><td>1.11</td><td>1.16</td><td>1.16</td><td>1.09</td><td>1.10</td></tr><tr><th>Compound <i>C</i></th><td>0.64</td><td>0.68</td><td>0.76</td><td>0.81</td><td>0.80</td><td>0.81</td></tr><tr><th>Compound <i>D</i></th><td>2.05</td><td>2.05</td><td>2.07</td><td>2.07</td><td>2.07</td><td>2.12</td></tr><tr><th>Compound <i>E</i></th><td>1.80</td><td>1.80</td><td>1.80</td><td>1.95</td><td>2.10</td><td>2.05</td></tr></table>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>An Irish newspaper editorial encouraging women to participate in the nonimportation movement launched in Ireland in 1779 appears consistent with a perception that the political use of the consumer boycott originated in North America and spread eastwards across the Atlantic to Ireland. This is a view that most historians have concurred with. For example, T. H. Breen argued that the consumer boycott was a “brilliantly original American invention.” <mark>Breen did acknowledge that “a few isolated boycotts may have taken place in other countries.”</mark> However, Mary O’Dowd argues that from the late seventeenth century, Irish political discourse advocated for the nonconsumption of imported goods and support for home manufactures by women in ways that were strikingly similar to those used later in North America.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>An Irish newspaper editorial encouraging women to participate in the nonimportation movement launched in Ireland in 1779 appears consistent with a perception that the political use of the consumer boycott originated in North America and spread eastwards across the Atlantic to Ireland. This is a view that most historians have concurred with. For example, T. H. Breen argued that the consumer boycott was a “brilliantly original American invention.” Breen did acknowledge that “a few isolated boycotts may have taken place in other countries.” However, Mary O’Dowd argues that from the late seventeenth century, Irish political discourse advocated for the nonconsumption of imported goods and support for home manufactures by women in ways that were strikingly similar to those used later in North America.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>To assess the impact of severe drought and drought-related fire on rain-forest vegetation, Leighton and Wirawan studied eastern Borneo following the 1982–1983 drought (when rainfall was nearly 70 percent below normal) by comparing postdrought data from various rain-forest plots with 1977–1979 data from the same plots. Some of the plots had been burned; others were only affected by drought. The large, normally evergreen canopy trees had begun shedding their leaves in February 1983 and were leafless when fires began in April 1983. The study revealed that canopy trees suffered more from drought than from fire: there was no difference in mortality between burned and unburned plots. Drought impact was greatest (37 to 71 percent of canopy trees killed) on steep slopes and ridges due to the limited water reserves of the shallow soil in such sites, while drought damage was least (11 percent of canopy trees killed) in a valley-bottom plot, which had deeper soil. Small trees and vines were largely unaffected by drought but were more easily killed by fire than were canopy trees. Thus, areas affected by drought alone witnessed a decline in larger trees’ importance, whereas areas affected by drought and fire saw an increase in their relative importance because of their greater survival rate.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>To assess the impact of severe drought and drought-related fire on rain-forest vegetation, Leighton and Wirawan studied eastern Borneo following the 1982–1983 drought (when rainfall was nearly 70 percent below normal) by comparing postdrought data from various rain-forest plots with 1977–1979 data from the same plots. Some of the plots had been burned; others were only affected by drought. The large, normally evergreen canopy trees had begun shedding their leaves in February 1983 and were leafless when fires began in April 1983. The study revealed that <mark>canopy trees suffered more from drought than from fire:</mark> there was no difference in mortality between burned and unburned plots. Drought impact was greatest (37 to 71 percent of canopy trees killed) on steep slopes and ridges due to the limited water reserves of the shallow soil in such sites, while drought damage was least (11 percent of canopy trees killed) in a valley-bottom plot, which had deeper soil. Small trees and vines were largely unaffected by drought but were more easily killed by fire than were canopy trees. Thus, areas affected by drought alone witnessed a decline in larger trees’ importance, whereas areas affected by drought and fire saw an increase in their relative importance because of their greater survival rate.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g5": {
+   "html": "<p>To reduce traffic congestion on Lochley city streets, a new road will be built to bypass the city. The road will offer a faster commute to nearly all people who live in suburbs and now commute via Lochley’s streets to their jobs in other suburbs. Those cars constitute one-quarter of the cars now using Lochley’s streets each weekday. Thus after the bypass road has been built, weekday traffic congestion on Lochley’s streets will be substantially reduced.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g6": {
+   "html": "<p>The fact that certain musical qualities were shared by African American and White jazz musicians in the mid-1950s was sometimes explained by claiming that jazz was “color-blind.” Yet a look at how the discourse of color blindness was deployed in 1950s jazz periodicals helps explain why many African American jazz musicians began to emphasize differences, rather than similarities, between the aesthetic styles of Black and White musicians. The discourse of “color blindness” tended to exaggerate the permeability of racial boundaries by failing to address the power relationships involved in a social climate where evasiveness about race was often used to silence African American perspectives on the meaning of jazz. While the expression of color-blind sentiments was not necessarily disingenuous, structural racial stratification remained powerful beyond the bandstand.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g7": {
+   "html": "<p>The fact that certain musical qualities were shared by African American and White jazz musicians in the mid-1950s was sometimes explained by claiming that jazz was “color-blind.” Yet a look at how the discourse of color blindness was deployed in 1950s jazz periodicals helps explain why many African American jazz musicians began to emphasize differences, rather than similarities, between the aesthetic styles of Black and White musicians. The discourse of “color blindness” tended to exaggerate the permeability of racial boundaries by failing to address the <mark>power relationships</mark> involved in a social climate where evasiveness about race was often used to silence African American perspectives on the meaning of jazz. While the expression of color-blind sentiments was not necessarily disingenuous, structural racial stratification remained powerful beyond the bandstand.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Mathematical knowledge has long been regarded as being essentially stable and hence rooted in a world of ideas only superficially ______ to historical forces.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "indifferent",
+     "superior",
+     "susceptible",
+     "extraneous",
+     "oblivious"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "“Only superficially ______ to historical forces” contrasts with the idea of a stable world of ideas: the realm is regarded as touched by history only slightly, so susceptible (open to influence) fits.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Gutiérrez is the only one who seems to be (i)______ the controversy sparked by his article: his appetite for scientific (ii)______ seems, if anything, to be increasing with age.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "relishing",
+      "quelling",
+      "whitewashing"
+     ],
+     [
+      "altercations",
+      "conundrums",
+      "breakthroughs"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "He is the only one who enjoys the controversy (relishing), and his appetite for scientific altercations is growing; the colon says the second clause explains the first.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Kennedy’s novels have a baffling way of engaging us as readers and then (i)______ our involvement. It is not that she gives us wooden characters or poor writing or foolish plots. Rather, her books seem so adroitly written and carefully conceived, they strike us as so (ii)______ as we read them, that it comes as a surprise to reach the end and find them ultimately so (iii)______.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "intensifying",
+      "exploring",
+      "squandering"
+     ],
+     [
+      "technically accomplished",
+      "redundantly detailed",
+      "off-puttingly genteel"
+     ],
+     [
+      "trivial",
+      "deliberate",
+      "eloquent"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "A"
+    ],
+    "difficulty": 4,
+    "explanation": "The books engage us and then squander our involvement; they seem technically accomplished while we read, yet surprise us by being ultimately trivial, which fits “baffling.”",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Question 4 and 5 are based on this passage.",
+    "stem": "The function of the highlighted sentence is primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "identify a common criticism of early recording technology",
+     "suggest a way in which early recording technology influenced the development of jazz",
+     "explain why early jazz recordings were not especially popular with the public",
+     "point to a difficulty in early recording technology that Edison struggled to overcome",
+     "explain why musicians such as Ellington were slow to embrace recording technology"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The sentence shows that three-minute limits left little room for complex forms and solos, illustrating how the technology altered jazz’s evolution.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 4 and 5 are based on this passage.",
+    "stem": "The passage suggests that Duke Ellington’s early recorded jazz works",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "were significantly influenced by the simpler tunes of his era",
+     "tended to feature more solos than did the recorded works of other jazz musicians",
+     "borrowed certain melodic features from the work of Scott Joplin",
+     "were more similar in structure to earlier jazz works than to most works of his own time",
+     "often incorporated material written by African American composers of earlier eras"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Most musicians embraced simpler tunes once recording began, with exceptions such as Ellington, so his works kept the more complex structure of earlier jazz.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In spite of her fascination with chance, coincidence, and contingency, Stanning’s novels are ______ constructed, written from the head rather than the heart.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "hastily",
+     "extravagantly",
+     "painstakingly",
+     "meticulously",
+     "evocatively",
+     "impulsively"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "Despite her fascination with chance, her novels are carefully planned: painstakingly and meticulously are the synonymous pair.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Despite the ______ of medical information available through e-mail, the Internet, and mobile devices, not many patients are taking advantage of the potential of electronic communications for health-related needs.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "wealth",
+     "complexity",
+     "intricacy",
+     "profusion",
+     "resurgence",
+     "overload"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "“Despite” signals an abundance of information that goes unused: wealth and profusion both mean a great quantity.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Because archaeology explores the most profound changes in human history by means of a grossly incomplete record, it has invited the sort of bold, imaginative interpretation in which speculation too easily becomes ______ evidence.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "replaced by",
+     "constrained by",
+     "untethered from",
+     "divorced from",
+     "substituted for",
+     "constricted by"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 4,
+    "explanation": "With an incomplete record, speculation drifts away from the evidence: untethered from and divorced from are alike in meaning.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "While there is no evidence that Bigfoot is real, several well-known species were once thought to be ______; the okapi, for instance, was known as the “African unicorn” until explorers obtained proof of its existence.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "threatened",
+     "fabulous",
+     "extinct",
+     "defunct",
+     "legendary",
+     "secretive"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "The okapi was thought to be mythical like a unicorn: fabulous (of the nature of legend) and legendary match.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g3",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The author of the passage would most likely agree with which of the following statements about <sup>238</sup>U?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Prior to five hundred thousand years ago, its concentrations in seawater were probably less than they are today.",
+     "It is absorbed in different amounts by corals in different ocean habitats.",
+     "Its rate of decay prior to five hundred thousand years ago cannot be determined.",
+     "It is useful in dating corals that lived more than five hundred thousand years ago.",
+     "It is not useful in dating shells of clams or snails."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "Molluscs such as clams and snails do not take up uranium from seawater, so uranium-based dating does not work on their shells.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g4",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The highlighted sentence serves primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "provide a rationale for a procedure frequently used by geologists",
+     "distinguish one biological process from another, closely related process",
+     "explain why the ages of some marine terrace deposits are difficult to pin down",
+     "cite a natural development that can be exploited for a scientific purpose",
+     "identify a factor that complicates efforts to estimate the ages of mollusc shells"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The sentence describes racemization, a natural change in amino acids after death, which the next sentences show can be used to estimate time since death.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g3",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage implies which of the following about differences between fossil molluscs and fossil corals?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Fossil corals can be dated to a greater age than fossil molluscs can.",
+     "Fossil molluscs are more commonly found to have absorbed <sup>230</sup>Th directly from seawater.",
+     "Fossil corals undergo racemization at a less predictable rate than fossil molluscs do.",
+     "Fossil molluscs are found in some marine terrace deposits that do not contain fossil corals.",
+     "Fossil corals contain amino acids that are not found in fossil molluscs."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Uranium–thorium dating works only on corals, yet molluscs are common in marine terrace deposits, which implies some deposits contain molluscs but no corals.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The perimeter of square <i>S</i> is 28, and the perimeter of equilateral triangle <i>T</i> is 30.",
+    "qa": "The area of the region enclosed by <i>S</i>",
+    "qb": "The area of the region enclosed by <i>T</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The square has side 7 and area 49. The triangle has side 10 and area 25√3 ≈ 43.3, so Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The range of 10 consecutive integers",
+    "qb": "10",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Ten consecutive integers span from <i>n</i> to <i>n</i> + 9, so the range is 9, which is less than 10.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>r</i> is a positive integer.",
+    "qa": "The remainder when the product (<i>r</i> + 1)(<i>r</i> + 2)(<i>r</i> + 3) is divided by 5",
+    "qb": "1",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "For <i>r</i> = 1 the product is 24, remainder 4; for <i>r</i> = 2 it is 60, remainder 0. The remainder varies, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The rate <i>x</i> kilometers per hour is equal to the rate 10 centimeters per second.",
+    "qa": "<i>x</i>",
+    "qb": "0.36",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "10 cm/s = 0.1 m/s = 360 m per hour = 0.36 km per hour, so <i>x</i> = 0.36 and the quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A flat rectangular garden has a diagonal that measures 10 feet. If the length of the garden is 3 times the width of the garden, which of the following is closest to the width of the garden, in feet?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "With width <i>w</i> and length 3<i>w</i>, <i>w</i><sup>2</sup> + 9<i>w</i><sup>2</sup> = 100, so <i>w</i> = √<span class=\"ol\">10</span> ≈ 3.16, closest to 3.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "What was the median cost per pound, in dollars, of compound <i>C</i> for the six years shown?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0.72",
+     "0.74",
+     "0.75",
+     "0.78",
+     "0.81"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "In order the six values are 0.64, 0.68, 0.76, 0.80, 0.81, 0.81; the median is (0.76 + 0.80)/2 = 0.78.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "A manufacturer bought 500 pounds of compound <i>C</i> in 1997 and, through a process costing a total of $50, produced from it 450 pounds of compound <i>B</i>, which was then sold in 1998. If the compounds were bought and sold at the rates shown in the table and if the only costs to the manufacturer were the cost of the compound <i>C</i> and the processing, what was the manufacturer’s total profit from this transaction?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "$35",
+     "$40",
+     "$45",
+     "$50",
+     "$55"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Cost: 500 × 0.80 = $400 plus $50 processing = $450. Revenue: 450 × 1.10 = $495. Profit = $45.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "Compounds <i>A</i>, <i>B</i>, and <i>E</i> are the only materials used to make a certain product. In this product, compounds <i>A</i>, <i>B</i>, and <i>E</i> are used in the ratio of 3 to 2 to 5, respectively, by weight. In 1998, what was the cost of the materials used to make one pound of this product?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "$1.13",
+     "$1.32",
+     "$1.45",
+     "$1.50",
+     "$1.57"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Per pound: 0.3(0.25) + 0.2(1.10) + 0.5(2.05) = 0.075 + 0.22 + 1.025 = $1.32.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Which of the following is a value of <i>x</i> for which <i>x</i><sup>12</sup> − <i>x</i><sup>10</sup> + <i>x</i><sup>8</sup> − <i>x</i><sup>6</sup> &gt; 0?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−2",
+     "−1",
+     "−<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 4,
+    "explanation": "Factor: <i>x</i><sup>6</sup>(<i>x</i><sup>2</sup> − 1)(<i>x</i><sup>4</sup> + 1). This is positive only when |<i>x</i>| &gt; 1, so −2 works; the other choices give 0 or a negative value.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Consider the numbers <i>q</i>, <i>r</i>, and <i>s</i>, where 0 &lt; <i>q</i> &lt; <i>r</i> &lt; 1 &lt; <i>s</i>. Which of the following shows the five numbers <i>r</i> − <i>q</i>, √<span class=\"ol\"><i>r</i> − <i>q</i></span>, √<span class=\"ol\"><i>s</i> + <i>q</i></span>, (<i>r</i> − <i>q</i>)<sup>2</sup>, and (<i>s</i> + <i>r</i>)<sup>2</sup> listed in order from least to greatest?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "√<span class=\"ol\"><i>r</i> − <i>q</i></span>, (<i>r</i> − <i>q</i>)<sup>2</sup>, <i>r</i> − <i>q</i>, √<span class=\"ol\"><i>s</i> + <i>q</i></span>, (<i>s</i> + <i>r</i>)<sup>2</sup>",
+     "<i>r</i> − <i>q</i>, (<i>r</i> − <i>q</i>)<sup>2</sup>, √<span class=\"ol\"><i>r</i> − <i>q</i></span>, (<i>s</i> + <i>r</i>)<sup>2</sup>, √<span class=\"ol\"><i>s</i> + <i>q</i></span>",
+     "<i>r</i> − <i>q</i>, √<span class=\"ol\"><i>r</i> − <i>q</i></span>, (<i>r</i> − <i>q</i>)<sup>2</sup>, √<span class=\"ol\"><i>s</i> + <i>q</i></span>, (<i>s</i> + <i>r</i>)<sup>2</sup>",
+     "(<i>r</i> − <i>q</i>)<sup>2</sup>, <i>r</i> − <i>q</i>, √<span class=\"ol\"><i>r</i> − <i>q</i></span>, (<i>s</i> + <i>r</i>)<sup>2</sup>, √<span class=\"ol\"><i>s</i> + <i>q</i></span>",
+     "(<i>r</i> − <i>q</i>)<sup>2</sup>, <i>r</i> − <i>q</i>, √<span class=\"ol\"><i>r</i> − <i>q</i></span>, √<span class=\"ol\"><i>s</i> + <i>q</i></span>, (<i>s</i> + <i>r</i>)<sup>2</sup>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "Since 0 &lt; <i>r</i> − <i>q</i> &lt; 1, (<i>r</i> − <i>q</i>)<sup>2</sup> &lt; <i>r</i> − <i>q</i> &lt; √<span class=\"ol\"><i>r</i> − <i>q</i></span> &lt; 1. Also √<span class=\"ol\"><i>s</i> + <i>q</i></span> &gt; 1, and (<i>s</i> + <i>r</i>)<sup>2</sup> &gt; <i>s</i> + <i>r</i> &gt; <i>s</i> + <i>q</i> &gt; √<span class=\"ol\"><i>s</i> + <i>q</i></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the perimeter of triangle <i>ABC</i> in the figure above?<br>Give your answer to the nearest integer.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s20/Q1-11.png",
+    "answer": "19",
+    "difficulty": 2,
+    "explanation": "<i>AC</i> = 6 and <i>BC</i> = 5, so <i>AB</i> = √<span class=\"ol\">36 + 25</span> = √<span class=\"ol\">61</span> ≈ 7.81. The perimeter ≈ 6 + 5 + 7.81 = 18.81, which rounds to 19.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "Carlos owns twice as many books as Surya and one-third as many books as Ian. Ian owns 10 more books than Emma.<br><br>Which of the following statements individually provide(s) sufficient additional information to determine how many books Carlos owns?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Emma owns 5 times as many books as Surya.",
+     "Emma owns 50 books.",
+     "Emma owns 30 more books than Carlos."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Let Carlos = <i>C</i>; then Surya = <i>C</i>/2, Ian = 3<i>C</i>, Emma = 3<i>C</i> − 10. Statement 1: 3<i>C</i> − 10 = 5(<i>C</i>/2) gives <i>C</i> = 20. Statement 2: 3<i>C</i> − 10 = 50 gives <i>C</i> = 20. Statement 3: 3<i>C</i> − 10 = <i>C</i> + 30 gives <i>C</i> = 20. All three suffice.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The mountain pine beetle is not ______ like other major pests ravaging much of the American landscape: it is native to the western pine forests.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an interloper",
+     "a nuisance",
+     "an anomaly",
+     "a mystery",
+     "a predator"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The colon explains the contrast: unlike other pests, the beetle is native, so it is not an interloper (an intruder).",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Few consumers think of food as having a production history. Rather, our food seems (i)______ those who grow, process, and serve it. Our food supply system encourages us to ignore connections between what we eat and its past, and, until recently, such (ii)______ on our part scarcely impacted consumer health.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "disconnected from",
+      "reflective of",
+      "overwhelming to"
+     ],
+     [
+      "insistence",
+      "unawareness",
+      "ambivalence"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Food seems disconnected from its producers, and our ignoring of its past is unawareness on our part.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Experience suggests that (i)______ and market (ii)______ are by no means (iii)______ for corporations: executives at well-performing companies possess a keen business sense, but also tend to have oversized personalities.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "internal conflicts",
+      "logistical challenges",
+      "financial irregularities"
+     ],
+     [
+      "success",
+      "volatility",
+      "decline"
+     ],
+     [
+      "challenging",
+      "incompatible",
+      "irreversible"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Executives with oversized personalities (internal conflicts) still deliver market success, so the two are by no means incompatible.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "His new role gives the normally clownish actor a chance to impress audiences with his (i)______. He is among the most uninhibited comic performers around, but here he buttons his lip and stares straight ahead. Perhaps without quite knowing it, the audience waits for a wink, a hint that some of the (ii)______ spirit that animated his previous movies might be lurking inside the (iii)______ manner he presents in this film.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "raillery",
+      "effusiveness",
+      "forbearance"
+     ],
+     [
+      "madcap",
+      "lugubrious",
+      "edifying"
+     ],
+     [
+      "facetious",
+      "reserved",
+      "beguiling"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "He impresses with restraint (forbearance); the audience waits for the madcap spirit of his earlier films to show inside the reserved manner of this one.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Question 5 and 6 are based on this passage.",
+    "stem": "The passage is primarily concerned with",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "resolving a dispute",
+     "advocating a course of action",
+     "tracing the evolution of a practice",
+     "citing competing views of an issue",
+     "chronicling a series of events"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage sets out the common view (Breen) and a competing view (O’Dowd) on where the consumer boycott originated.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Question 5 and 6 are based on this passage.",
+    "stem": "In the context of the passage, the highlighted sentence serves to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "qualify a point made in the preceding sentence",
+     "correct an erroneous assumption",
+     "provide evidence in support of a perception cited in the opening sentence",
+     "provide a rationale for the view expressed in the following sentence",
+     "establish the popularity of a point of view"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Breen’s claim of a uniquely American invention is softened by his acknowledgment of a few isolated boycotts elsewhere.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "discuss the causes of the severe drought that struck eastern Borneo in 1982–1983",
+     "assess the validity of data concerning the 1982–1983 drought in eastern Borneo by comparing it with data from 1977–1979",
+     "examine the causal relationship between drought and fire in rain-forest environments",
+     "evaluate the relative effects of drought and fire on plant life in rain-forest environments",
+     "compare the relative importance of soil depth and water reserves to the survival of plant life in rain-forest environments"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage reports a study of how drought and fire each affected rain-forest trees and vines.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "The passage’s description of Leighton and Wirawan’s research suggests that which of the following was required for a rain-forest plot to be selected for study?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "A wide variety of plant species and sizes",
+     "A wide range of soil depths and water reserves",
+     "Evidence of impact by both drought and fire",
+     "Ease of access for gathering postdrought data",
+     "Availability of data on predrought conditions"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The researchers compared postdrought data with 1977–1979 data from the same plots, so each plot needed earlier data.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "According to the passage, the conclusion that “canopy trees suffered more from drought than from fire” is based on data indicating that",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "small trees and vines were largely unaffected by drought but were more easily killed by fire than were canopy trees",
+     "canopy trees had already begun to shed their leaves when fires began in April 1983",
+     "canopy trees that were affected by both drought and fire were no more likely to die than were those that were only affected by drought",
+     "canopy trees that grew on steep slopes and ridges were more likely to die than were those that grew at the bottom of a valley",
+     "canopy trees were more likely to be found growing in shallow soil with limited water reserves than in deep soil"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The passage gives the basis right after the colon: there was no difference in mortality between burned and unburned plots.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In a field of egotists, Bloomfield is ______, often praising her competitors and punctuating her correspondence with self-deprecating remarks.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "unassuming",
+     "complimentary",
+     "acerbic",
+     "ingenuous",
+     "cutting",
+     "modest"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "Praising rivals and self-deprecating remarks show she is unassuming and modest.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The apparent simplicity of a savanna or a prairie landscape is illusory, but the illusion takes real effort to ______ because much of what actually occurs in these places takes place underground.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "dispel",
+     "acknowledge",
+     "confirm",
+     "disavow",
+     "dismiss",
+     "perceive"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "The illusion is hard to get rid of because the activity is hidden underground: dispel and dismiss both mean to put aside.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Williams argues that philosophy has become ______ occupation these days, and that it should rather be “part of a more general attempt to make the best sense of our life.”",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a recondite",
+     "a challenging",
+     "an esoteric",
+     "an exacting",
+     "a salacious",
+     "an altruistic"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Philosophy should be part of a general attempt to make sense of life, in contrast to a narrow, obscure occupation: recondite and esoteric.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g5",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most strengthens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Only a relatively small reduction in traffic congestion could be achieved by widening existing streets in Lochley.",
+     "Most of the suburban commuters now using city streets in traveling to jobs in other suburbs travel one person to a car.",
+     "Commuters who travel from homes in Lochley to jobs in the suburbs account for a small proportion of Lochley’s traffic.",
+     "Few of the people who currently commute through Lochley stop there for shopping or other activities.",
+     "After the bypass road is built, Lochley will perform more of its maintenance work on city streets on weekdays."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "If few through-commuters stop in Lochley, removing them takes their cars off city streets entirely, so congestion falls; the other choices do not support that.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g6",
+    "dir": "Question 14 and 15 are based on this passage.",
+    "stem": "The passage suggests that some authors writing in 1950s jazz periodicals",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "promoted a view of jazz that would remain influential well beyond the 1950s",
+     "failed to grasp the full extent of the similarities between Black and White jazz musicians",
+     "were sincere in their belief that race played no role in shaping the aesthetic aspects of jazz",
+     "criticized the general public’s obliviousness to the reality of racial boundaries within jazz",
+     "claimed that the differences between Black and White musicians had been underestimated"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The final sentence says color-blind sentiments were not necessarily disingenuous, implying some authors sincerely held them.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g7",
+    "dir": "Question 14 and 15 are based on this passage.",
+    "stem": "The author mentions “power relationships” primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "help summarize an argument that the author wishes to refute",
+     "account for the inadequacy of a particular idea about jazz",
+     "demonstrate a link between social and aesthetic factors affecting jazz musicians",
+     "emphasize the commitment of some jazz musicians to a particular view of jazz",
+     "cite evidence to support a claim about stylistic developments within jazz in the 1950s"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Color blindness failed to address power relationships, which explains why that idea about jazz was inadequate.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A piece of rope <i>x</i> feet long is cut into 2 pieces. One piece is 3 feet longer than the other.",
+    "qa": "The length of the longer piece",
+    "qb": "<span class=\"fr\"><span><i>x</i> + 3</span><span>2</span></span> feet",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "If the shorter piece is <i>s</i>, then 2<i>s</i> + 3 = <i>x</i>, so the longer piece is <i>s</i> + 3 = (<i>x</i> + 3)/2. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>RSUV</i> is a rectangle.",
+    "qa": "<span class=\"fr\"><span>The length of <i>ST</i></span><span>The length of <i>TU</i></span></span>",
+    "qb": "<span class=\"fr\"><span>The area of △<i>RST</i></span><span>The area of △<i>TUV</i></span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s20/Q2-02.png",
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Both triangles have height equal to the rectangle’s width, so their areas are in the ratio of their bases <i>ST</i> to <i>TU</i>. The two ratios are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i> and <i>y</i> are each negative integers.",
+    "qa": "<i>x</i><sup><i>y</i></sup>",
+    "qb": "0",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "If <i>y</i> is even, <i>x</i><sup><i>y</i></sup> is positive; if <i>y</i> is odd, it is negative. The sign varies, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Set <i>S</i> has twice as many members as set <i>R</i>, and the two sets have some members in common.",
+    "qa": "The number of members that are in <i>S</i> and not in <i>R</i>",
+    "qb": "Twice the number of members that are in <i>R</i> and not in <i>S</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 4,
+    "explanation": "Let <i>R</i> have <i>r</i> members and <i>c</i> be common. Then A = 2<i>r</i> − <i>c</i> and B = 2(<i>r</i> − <i>c</i>) = 2<i>r</i> − 2<i>c</i>. A − B = <i>c</i> &gt; 0, so Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-coordinate system, the distance between the points (−3, 2) and (5, <i>t</i>) is 10.",
+    "qa": "<i>t</i>",
+    "qb": "4",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The horizontal distance is 8, so (<i>t</i> − 2)<sup>2</sup> = 100 − 64 = 36 and <i>t</i> = 8 or −4. Either can occur, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The average (arithmetic mean) of 12 numbers is −15. If the sum of 4 of the numbers is −120, what is the average of the other 8 numbers?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−7.5",
+     "−5.0",
+     "−2.5",
+     "2.5",
+     "7.5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Total = 12(−15) = −180. The other 8 sum to −180 − (−120) = −60, so their average is −60/8 = −7.5.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <span class=\"fr\"><span><i>m</i></span><span><i>n</i></span></span> = <span class=\"fr\"><span>1</span><span>2</span></span>, which of the following must also have a value of <span class=\"fr\"><span>1</span><span>2</span></span>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span><i>m</i> − <i>n</i></span><span>2</span></span>",
+     "<span class=\"fr\"><span><i>n</i> − <i>m</i></span><span>2</span></span>",
+     "<span class=\"fr\"><span><i>m</i> + <i>n</i></span><span>2</span></span>",
+     "<span class=\"fr\"><span><i>n</i> − <i>m</i></span><span><i>n</i></span></span>",
+     "<span class=\"fr\"><span><i>m</i> − <i>n</i></span><span><i>m</i></span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "<i>n</i> = 2<i>m</i>, so (<i>n</i> − <i>m</i>)/<i>n</i> = <i>m</i>/(2<i>m</i>) = 1/2.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the measure of an interior angle of a regular polygon with 5 sides?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "36°",
+     "60°",
+     "72°",
+     "108°",
+     "144°"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 1,
+    "explanation": "The interior angle sum is (5 − 2)(180°) = 540°, so each angle is 540°/5 = 108°.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The price of <i>p</i> pencils is <i>d</i> dollars. At this rate, what is the price of (<i>p</i> + 2,000) pencils, in dollars?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>2,000<i>p</i> + <i>p</i><sup>2</sup></span><span><i>d</i></span></span>",
+     "<span class=\"fr\"><span><i>pd</i> + <i>d</i></span><span>2,000<i>p</i></span></span>",
+     "<span class=\"fr\"><span>2,000<i>d</i> + <i>pd</i></span><span><i>p</i></span></span>",
+     "<span class=\"fr\"><span>2,000<i>pd</i> + <i>d</i></span><span><i>p</i></span></span>",
+     "<span class=\"fr\"><span>2,000<i>d</i> + <i>p</i></span><span><i>d</i></span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Each pencil costs <i>d</i>/<i>p</i>, so (<i>p</i> + 2,000) pencils cost (<i>p</i> + 2,000)<i>d</i>/<i>p</i> = (2,000<i>d</i> + <i>pd</i>)/<i>p</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>x</i>, <i>y</i>, and <i>z</i> are integers greater than 1 and <i>xyz</i> = 231, what is the value of <i>x</i> + <i>y</i> + <i>z</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "15",
+     "19",
+     "21",
+     "23",
+     "It cannot be determined from the information given."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "231 = 3 × 7 × 11, and these are the only three prime factors, so the integers are 3, 7, 11 and the sum is 21.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The closing price of a stock on a certain day was <i>P</i> dollars. For the next 8 consecutive trading days, the closing price changed as follows. For the 1st, 3rd, 5th, and 7th days, the closing price of the stock was 10 percent less than its closing price on the preceding day. For the 2nd, 4th, 6th, and 8th days, the closing price of the stock was 10 percent greater than its closing price on the preceding day. Which of the following represents the closing price, in dollars, of the stock on the 8th day?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "4(0.99)<i>P</i>",
+     "8(0.99)<i>P</i>",
+     "(0.99<sup>4</sup>)<i>P</i>",
+     "(0.99<sup>8</sup>)<i>P</i>",
+     "<i>P</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Each pair of days multiplies the price by (0.9)(1.1) = 0.99. Four pairs give (0.99)<sup>4</sup><i>P</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In a local election there are 2 candidates for mayor, 4 candidates for sheriff, and 5 candidates for dogcatcher on the ballot. In each of the three categories a voter may vote for exactly one candidate or none. How many different ways can a voter fill out the ballot?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "11",
+     "14",
+     "40",
+     "80",
+     "90"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Each category has one extra option (no vote): (2 + 1)(4 + 1)(5 + 1) = 3 × 5 × 6 = 90.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "At a certain company, employees who earn $20.00 per hour will be given an increase of $1.00 per hour. For each of the other employees, either the employee will be given an increase of $1.00 per hour or the employee will be given a percent increase equal to the percent increase that will be given to the employees who earn $20.00 per hour, whichever results in a larger increase for that employee. Which of the following statements are true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "An employee who earns less than $20.00 per hour will be given a percent increase that is greater than the percent increase that will be given to the employees who earn $20.00 per hour.",
+     "An employee who earns $22.00 per hour will be given an increase of $1.10 per hour.",
+     "An employee who earns $24.00 per hour will earn $25.20 per hour after the increase."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The $20 earners get 5%. Below $20, 5% is under $1, so the $1 raise applies, which is more than 5% of the wage: true. At $22, 5% = $1.10 &gt; $1: true. At $24, 5% = $1.20, giving $25.20: true.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "nef",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>t</i> &gt; 0 and (2<i>t</i>)<sup>2</sup> − 5(2<i>t</i>) − 14 = 0, what is the value of <i>t</i>?<br>Give your answer as a fraction.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "7/2",
+    "difficulty": 3,
+    "explanation": "Let <i>u</i> = 2<i>t</i>: <i>u</i><sup>2</sup> − 5<i>u</i> − 14 = (<i>u</i> − 7)(<i>u</i> + 2) = 0, so <i>u</i> = 7 (since <i>t</i> &gt; 0) and <i>t</i> = 7/2.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "The probability that each toss of a certain coin will result in heads is 0.5. If the probability that <i>n</i> tosses of the coin will each result in heads is greater than 0.0002, what is the greatest possible value of <i>n</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "12",
+    "difficulty": 3,
+    "explanation": "We need (0.5)<sup>n</sup> &gt; 0.0002, i.e. 2<sup>n</sup> &lt; 5,000. Since 2<sup>12</sup> = 4,096 &lt; 5,000 and 2<sup>13</sup> = 8,192 &gt; 5,000, the greatest <i>n</i> is 12.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "AWA instruction on screen reads 'that could be challenge your position' (typo in source); transcribed as 'could challenge'.",
+  "Q2 question 3: exponent of x is partly illegible (a small dot before y); transcribed as x^y. Keyed answer D holds whether the exponent is y or -y.",
+  "All keys checked against own solutions for quant and for plausibility in verbal; no disagreements found.",
+  "Highlighted-sentence questions use separate stimuli with <mark> (V1-g1/g4, V2-g1/g4/g7); same passages without highlight in V1-g2/g3, V2-g2/g3/g6."
+ ]
+}

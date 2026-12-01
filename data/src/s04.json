@@ -1,0 +1,1272 @@
+{
+ "set": 4,
+ "awa": {
+  "prompt": "Some people believe that traveling to and living in numerous places increases one’s ability to relate and connect to other people. Others believe that this ability is better cultivated by living in one place and developing a deep understanding of that community.",
+  "instruction": "Write a response in which you discuss which view more closely aligns with your own position and explain your reasoning for the position you take. In developing and supporting your position, you should address both of the views presented."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "Q1-g1": {
+   "html": "<table class=\"dt\"><caption>Number of Tourists Who Visited Country <i>X</i> in 2004, by Region of Origin</caption><tr><th>Region of Origin</th><th>Number of Tourists in 2004 (in thousands)</th><th>Percent Change from 2003 to 2004</th><th>Percent Change from 2000 to 2004</th></tr><tr><td>Africa</td><td>1,000</td><td>−20%</td><td>20%</td></tr><tr><td>Asia</td><td>60</td><td>50%</td><td>200%</td></tr><tr><td>Australia</td><td>30</td><td>−25%</td><td>−25%</td></tr><tr><td>Europe</td><td>110</td><td>−25%</td><td>−45%</td></tr><tr><td>North and South America</td><td>50</td><td>25%</td><td>−50%</td></tr></table>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g1": {
+   "html": "<p>Was resource intensification—an increase in labor and time devoted to subsistence activities in order to increase food yields—by Dorset Paleo-Eskimos and Recent Indians on the island of Newfoundland simply a response to population pressure? Not exactly: on Newfoundland, population pressure did not result from a steadily growing resident population but, rather, from the arrival and lingering presence of new and significantly different populations. Newfoundland’s hunter-gatherer populations—both resident and newcomer—adjusted to the presence of other populations through niche differentiation. Building on a tradition that emphasized marine resources, Dorset Paleo-Eskimos intensified their harvest of seals in response to the arrival of Recent Indians in the first few centuries A.D. Recent Indians, who were more familiar with broad-based, interior-maritime adaptation, intensified this strategy to cope with the Dorset.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Was resource intensification—an increase in labor and time devoted to subsistence activities in order to increase food yields—by Dorset Paleo-Eskimos and Recent Indians on the island of Newfoundland simply a response to population pressure? Not exactly: on Newfoundland, population pressure did not result from a steadily growing resident population but, rather, from the arrival and lingering presence of new and significantly different populations. Newfoundland’s hunter-gatherer populations—both resident and newcomer—adjusted to the presence of other populations through niche differentiation. Building on a tradition that emphasized marine resources, Dorset Paleo-Eskimos intensified their harvest of seals in response to the arrival of Recent Indians in the first few centuries A.D. <u>Recent Indians, who were more familiar with broad-based, interior-maritime adaptation, intensified this strategy to cope with the Dorset.</u></p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g3": {
+   "html": "<p>French painter Édouard Manet’s 1863 painting <i>Le Bain</i> sparked controversy in part for its depiction of figures in contemporary dress. Though as long ago as 1824 the novelist Stendhal had urged artists to depict “the men of today and not those who probably never existed,” serious paintings of modern-day Parisians were still relatively rare; the foremost painter of Manet’s era, Ernest Meissonier, was celebrated for his idyllic scenes of the past. Manet’s teacher Thomas Couture had achieved renown for his historical tableau of Roman times, <i>The Romans of the Decadence</i>, and he required his students to copy the works of old masters. However, he also urged his students to take as the subjects of their own paintings contemporary sights such as workmen, public holidays, and examples of modern technology. Manet may have seemed an unlikely convert to the cause, with the inspiration for his early paintings coming mostly from old masters he had sketched in the Louvre and the Uffizi. Still, Manet had begun paying heed to the advice of his teacher with canvases such as <i>The Absinthe Drinker</i> (1858) and <i>The Old Musician</i> (1862). He continued this trend in <i>Le Bain</i>, even if he appropriated his figures’ poses directly from a 1518 Raphael drawing.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>Toward the end of the nineteenth century, the advent of realism changed the rules for all theater in ways that had a particular impact on puppetry. Given society’s new understanding of humans as products of heredity and environment, it seemed important to portray characters and their surroundings with as little distortion as possible. Some puppeteers accepted the new aesthetic and tried to make their work as lifelike as possible. However, realism is one theatrical ground where puppets cannot compete with live actors. The alternative seemed to be accepting society’s verdict that a nonrealistic form such as puppetry was fit only for children. Since children had usually been a part of the target audience anyway, most puppet artists settled into this truncated role.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>The archaeological evidence of the use of waterpower in Great Britain is even more substantial for Britain’s Roman period than for the subsequent medieval period, when historians know that water mills were common. This kind of evidence casts doubt on the widely held theory that the introduction of powered milling (using waterpower to grind grain into flour) stimulated economic growth during the Middle Ages and encouraged a new attitude to the possibilities of exploiting the natural world. On the contrary, medieval people inherited a world in which water mills were already commonplace. And, furthermore, the excavated remains of Roman and medieval water mills prove that the design first described by the Roman engineer Vitruvius 2,000 years ago was scarcely modified until the eighteenth century. While a second type of water mill was introduced during the Middle Ages, it did not represent a technological advance, but was a simpler, less powerful mill that was cheaper to build than the more complex Vitruvian mill.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>In a street-sanitation study in Metroville this year, 75 percent of residential city blocks were rated “clean” or “very clean,” whereas in a similar study a decade ago only 40 percent were rated “clean” or better. Therefore a resident of Metroville today is more likely to live on a clean or very clean city block than a resident a decade ago.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>The discovery of subsurface life on Earth, surviving independently from surface life, refuted the belief that biological processes require not only liquid water but sunlight as well, thus greatly enhancing the possibility of life beyond Earth. Take Jupiter’s moon Europa. Space probes show a body covered with a thick layer of ice. As Europa orbits its planet, however, it flexes due to the gravitational tug-of-war between it, its sister moons, and Jupiter. Through friction, this flexing produces heat in the moon’s interior capable of melting ice. Indeed, observations suggest liquid water exists beneath Europa’s icy crust. Photosynthetic life is impossible there because sunlight is completely absent, but life such as the microbes that flourish deep within Earth may still be possible.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g5": {
+   "html": "<p>The discovery of subsurface life on Earth, surviving independently from surface life, refuted the belief that biological processes require not only liquid water but sunlight as well, thus greatly enhancing the possibility of life beyond Earth. <u>Take Jupiter’s moon Europa.</u> Space probes show a body covered with a thick layer of ice. As Europa orbits its planet, however, it flexes due to the gravitational tug-of-war between it, its sister moons, and Jupiter. Through friction, this flexing produces heat in the moon’s interior capable of melting ice. Indeed, observations suggest liquid water exists beneath Europa’s icy crust. Photosynthetic life is impossible there because sunlight is completely absent, but life such as the microbes that flourish deep within Earth may still be possible.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A fundamental ______ in human affairs—that construction is slow and generally painstaking, whereas destruction can be staggeringly quick—is evident in many domains of life.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "leniency",
+     "prejudice",
+     "asymmetry",
+     "coincidence",
+     "triviality"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The dash clause contrasts slow construction with quick destruction, an imbalance between two things, so asymmetry.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Popular belief suggests that new discoveries in science are invariably (i)______ accepted wisdom. In fact, most often the opposite is true: old ideas not only survive but almost always (ii)______.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "based upon",
+      "inimical to",
+      "saddled with"
+     ],
+     [
+      "become otiose",
+      "generate controversy",
+      "remain seminal"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "The popular belief is that new discoveries oppose (are inimical to) accepted wisdom. The opposite is that old ideas survive and stay influential, so remain seminal.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "In the (i)______ world of the pioneering Walker Art Center, artful provocation is (ii)______ blockbuster entertainment, the (iii)______ is privileged over the tried-and-true, and willful insouciance is cultivated about the market forces that rein in the creativity of most big museum establishments.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "contrarian",
+      "somber",
+      "hidebound"
+     ],
+     [
+      "overshadowed by",
+      "preferred to",
+      "supported by"
+     ],
+     [
+      "predictable",
+      "experimental",
+      "popular"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "The Center is pioneering and provocative, so its world is contrarian. Provocation is preferred to blockbuster entertainment, and the experimental is privileged over the tried-and-true.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "According to the passage, which of the following resulted from the arrival of the Recent Indians?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The Dorset Paleo-Eskimos were forced to compete with the Recent Indians for a limited supply of seals.",
+     "The Dorset Paleo-Eskimos spent more time harvesting seals than they had in the past.",
+     "The Dorset Paleo-Eskimos increased the amount of labor and time devoted to defending their territory.",
+     "The Dorset Paleo-Eskimos began to adopt new subsistence strategies they learned from the Recent Indians.",
+     "The previously steady growth of the Dorset Paleo-Eskimo population came to a halt."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The passage says the Dorset intensified their harvest of seals in response to the Recent Indians’ arrival, and intensification means more labor and time devoted to food yields.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "Which of the following best describes the function of the highlighted sentence in the context of the passage as a whole?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It points out a flaw in a theory discussed earlier in the passage.",
+     "It demonstrates the need for additional research on a phenomenon mentioned earlier in the passage.",
+     "It underscores the importance of a trait mentioned earlier in the passage.",
+     "It supports an assertion made earlier in the passage.",
+     "It questions the evidence for a tradition mentioned earlier in the passage."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The passage asserts that populations adjusted to one another through niche differentiation. The highlighted sentence gives the Recent Indians’ adjustment as a second example, supporting that assertion.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Her problem with postmodernist architecture is not that it is hedonistic but that it is ______: she reproaches postmodernists for making ironic references in their designs that only other architects can fathom.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "insipid",
+     "abstruse",
+     "bland",
+     "parsimonious",
+     "esoteric",
+     "limpid"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "E"
+    ],
+    "difficulty": 2,
+    "explanation": "References only insiders can fathom make the architecture hard to understand: abstruse and esoteric.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Yang Hong’s studies of ancient Chinese tombs transcribe the tombs’ epitaphs and inscriptions, noting whether these texts corroborate available information about the deceased’s life or ancestry or ______ it by presenting biographical material not found elsewhere.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "disseminate",
+     "contradict",
+     "supplement",
+     "obviate",
+     "augment",
+     "promulgate"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Texts that present biographical material not found elsewhere add to the available information, so supplement and augment.",
+    "keyNote": "The key lists C,F (supplement, promulgate). Promulgate (announce publicly) does not match supplement in meaning; supplement and augment are synonyms, so the correct answer is C,E."
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The photocopier, widely adopted in the 1960s, became not merely a vehicle for copying but one for publishing in ______ manner, so that ideas could be circulated without interference from potential censors.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an incendiary",
+     "a clandestine",
+     "an expeditious",
+     "a collaborative",
+     "a cooperative",
+     "a surreptitious"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Circulating ideas without interference from censors implies secrecy: clandestine and surreptitious.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The newly discovered silk could have practical value: its lightness, flexibility, and strength make it ______ as an industrial material.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "impeccable",
+     "lucrative",
+     "exploitable",
+     "revolutionary",
+     "essential",
+     "useful"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "The colon points to practical value, so exploitable and useful, which are alike in meaning.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g3",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "argue that Manet was relatively slow to adopt the newest approaches to painting",
+     "illustrate the authority that Manet’s example had with the artists of his time",
+     "situate Manet’s choice of subject within the context of contemporary trends",
+     "compare the poses used in Manet’s <i>Le Bain</i> with those found in two of his earlier paintings",
+     "emphasize the influence of Manet’s teacher on nineteenth-century painting"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The passage explains Manet’s modern subject in light of Stendhal’s urging, Meissonier’s popularity, and Couture’s advice, placing his choice within contemporary trends.",
+    "keyNote": "The key lists D (compare poses with two earlier paintings), but the passage never makes that comparison. The correct answer is C."
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g3",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The “advice” referred to in the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "avoid idealized subjects",
+     "develop one’s technique by copying approved works",
+     "draw inspiration from works of old masters",
+     "choose subjects contemporary with the artist",
+     "use one’s artistic imagination"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Couture “urged his students to take as the subjects of their own paintings contemporary sights,” which is the advice Manet began to heed.",
+    "keyNote": "The key lists C (draw inspiration from old masters), but the advice is to choose contemporary subjects. The correct answer is D."
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g3",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage implies which of the following about Thomas Couture’s painting <i>The Romans of the Decadence</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Its renown had faded by the time Manet began to study with Couture.",
+     "It was admired less than some of Meissonier’s paintings, probably because the scene it presented was not idyllic.",
+     "Its subject probably would not have been recommended by Stendhal.",
+     "It was studied by Couture’s students as a required part of their instruction.",
+     "It was a work that Couture rejected in later life."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Stendhal urged artists to depict “the men of today,” while the painting shows Roman times, so he probably would not have recommended its subject.",
+    "keyNote": "The key lists D, but the passage says students were required to copy old masters, not Couture’s own painting. The correct answer is C."
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In triangle <i>ABC</i>, <i>AB</i> = <i>AC</i>, and <i>BC</i> is a diameter of a circular region <i>R</i>.",
+    "qa": "The fraction of the area of <i>R</i> that lies inside triangle <i>ABC</i>",
+    "qb": "<span class=\"fr\"><span>1</span><span>2</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Triangle <i>ABC</i> is an isosceles right triangle inscribed in the circle. With radius <i>r</i>, its area is (1/2)(2<i>r</i>)(<i>r</i>) = <i>r</i><sup>2</sup>, so the fraction is <i>r</i><sup>2</sup>/(π<i>r</i><sup>2</sup>) = 1/π ≈ 0.32, which is less than 1/2.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i> &lt; <i>y</i><br><i>x</i> and <i>y</i> are integers.",
+    "qa": "The number of integers between <i>x</i> and <i>y</i>, inclusive",
+    "qb": "<i>y</i> − <i>x</i> + 1",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Counting integers from <i>x</i> to <i>y</i> inclusive gives <i>y</i> − <i>x</i> + 1, so the quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>a</i> and <i>b</i> are negative, and (<i>a</i> + <i>b</i>)<sup>3</sup>(<i>a</i> − <i>b</i>) &lt; 0.",
+    "qa": "<i>a</i>",
+    "qb": "<i>b</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Since <i>a</i> and <i>b</i> are negative, <i>a</i> + <i>b</i> is negative and so is its odd power. For the product to be negative, <i>a</i> − <i>b</i> must be positive, so <i>a</i> &gt; <i>b</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A total of 500 tickets to a play were sold at prices ranging from $20 to $100 each. The average (arithmetic mean) price per ticket was $60.",
+    "qa": "The number of tickets sold for at most $60 each",
+    "qb": "The number of tickets sold for at least $60 each",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The mean being $60 does not fix how many tickets are on each side of $60. All 500 at $60 makes the quantities equal, while many at $20 and a few at $100 makes A greater, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>x</i> = 1 + <i>n</i> = 1 + <i>n</i><sup>3</sup> and <i>y</i> = 1 + <i>n</i><sup>2</sup> = 1 + <i>n</i><sup>4</sup>, where <i>x</i> ≠ <i>y</i>, what is the value of <i>n</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2",
+     "1",
+     "0",
+     "−1",
+     "−2"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "<i>n</i> = <i>n</i><sup>3</sup> gives <i>n</i> = 0, 1, or −1. For 0 and 1, <i>x</i> = <i>y</i>. For <i>n</i> = −1, <i>x</i> = 0 and <i>y</i> = 2, so <i>x</i> ≠ <i>y</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "In 2004 what was the ratio of the number of tourists from Africa to the total number of tourists from the other regions combined?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "10 to 1",
+     "4 to 1",
+     "2 to 1",
+     "5 to 4",
+     "4 to 5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Africa had 1,000 thousand. The other regions total 60 + 30 + 110 + 50 = 250 thousand. The ratio is 1,000 to 250 = 4 to 1.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "In 2004, if <span class=\"fr\"><span>1</span><span>5</span></span> of the tourists from Europe were from Germany, approximately what percent of all tourists who visited Country <i>X</i> were from Germany?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2%",
+     "8%",
+     "20%",
+     "25%",
+     "33%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "German tourists: (1/5)(110) = 22 thousand. All tourists: 1,000 + 60 + 30 + 110 + 50 = 1,250 thousand. 22/1,250 ≈ 1.8%, which is about 2%.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "If for each region the percent change in the number of tourists from that region was the same from 2004 to 2005 as it was from 2003 to 2004, for how many of the regions was the number of tourists who visited Country <i>X</i> in 2005 greater than 100,000?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "One",
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "2005 values (in thousands): Africa 1,000(0.8) = 800; Asia 60(1.5) = 90; Australia 30(0.75) = 22.5; Europe 110(0.75) = 82.5; North and South America 50(1.25) = 62.5. Only Africa exceeds 100.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The line in the <i>xy</i>-plane shown is the graph of <i>y</i> = −2<i>x</i> + 6. What is the value of <i>a</i> + <i>b</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "4",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s04/Q1-09.png",
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "<i>a</i> is the <i>y</i>-intercept: <i>a</i> = 6. <i>b</i> is the <i>x</i>-intercept: 0 = −2<i>b</i> + 6, so <i>b</i> = 3. Then <i>a</i> + <i>b</i> = 9.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The law in a certain township specifies that a room for an indoor public event must have at least 40 square feet of floor space for each 5 people attending the event. If a certain public event is to be held in a rectangular room whose floor measures 40 feet by 50 feet, then according to township law, what is the maximum number of people permitted to attend?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "50",
+     "160",
+     "200",
+     "250",
+     "400"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The floor is 40 × 50 = 2,000 square feet. Each group of 5 people needs 40 square feet, so there are 2,000/40 = 50 groups, or 50 × 5 = 250 people.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "Vladimir invested $10,000 for one year. He invested some of the amount at 4 percent simple annual interest and the rest of the amount at 6 percent simple annual interest. If the total interest earned for the year was between $450 and $550, which of the following statements must be true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The amount invested at 6 percent simple annual interest was greater than $2,000.",
+     "The amount invested at 6 percent simple annual interest was less than $8,000.",
+     "The amount invested at 6 percent simple annual interest was more than 3 times the amount invested at 4 percent simple annual interest."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Let <i>x</i> be the amount at 6 percent. Interest = 0.04(10,000 − <i>x</i>) + 0.06<i>x</i> = 400 + 0.02<i>x</i>. Between 450 and 550 means 2,500 &lt; <i>x</i> &lt; 7,500. So <i>x</i> &gt; 2,000 and <i>x</i> &lt; 8,000 must hold, but <i>x</i> &gt; 3(10,000 − <i>x</i>) needs <i>x</i> &gt; 7,500, which fails.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the perimeter of triangle <i>ABC</i> in the figure above?<br>Give your answer to the nearest integer.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s04/Q1-12.png",
+    "answer": "19",
+    "difficulty": 3,
+    "explanation": "<i>AC</i> = 6 and <i>BC</i> = 5, so <i>AB</i> = √<span class=\"ol\">6<sup>2</sup> + 5<sup>2</sup></span> = √<span class=\"ol\">61</span> ≈ 7.81. Perimeter ≈ 6 + 5 + 7.81 = 18.81, which rounds to 19.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Because we participate in the dynamics of ecosystems as we restore them, restoration practice is in essence antithetical to the idea of ______ wilderness.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "improved",
+     "protected",
+     "remote",
+     "pristine",
+     "degraded"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Because restoration involves human participation, it conflicts with the idea of untouched, pristine wilderness.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In interviews, it is easy to mistake the novelist’s silences for aloofness, especially since in the court of public opinion all writers are guilty of being ______ until proven innocent.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "snobs",
+     "equivocators",
+     "pessimists",
+     "subversives",
+     "wastrels"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Aloofness ties to snobbery; the public presumes writers are snobs until proven otherwise.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "High self-esteem has recently assumed a somewhat (i)______ status in social psychology. On the one hand, high self-esteem is believed to confer a wide variety of adaptive and affective benefits; on the other, positive self-views have been linked to a number of intrapersonal and interpersonal strategies than can reasonably be described as (ii)______.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "esoteric",
+      "elevated",
+      "paradoxical"
+     ],
+     [
+      "antisocial",
+      "efficacious",
+      "transparent"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "“On the one hand… on the other” signals a conflict, so paradoxical status. The negative side must be harmful strategies, so antisocial.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "It is true that with too much exposure, one can weary of visionary poems; their rhetoric can become (i)______. And yet, there are few among us who are completely (ii)______ visionary rhetoric for the obvious reason that we do, on rare occasions, have an experience that (iii)______ and leaves us baffled, deeply moved, and ready to believe things we hadn’t dreamed of.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "engaging",
+      "insufferable",
+      "prescient"
+     ],
+     [
+      "immune to",
+      "immersed in",
+      "comfortable with"
+     ],
+     [
+      "passes by unnoticed",
+      "lifts us out of the ordinary",
+      "fits all expectations"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Wearying exposure makes the rhetoric insufferable. Few are completely immune to it because some experiences lift us out of the ordinary and leave us moved.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The author of the passage implies that the advent of realism encouraged the majority of puppet artists to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "target their performances more exclusively toward children",
+     "give up puppet work for more realistic genres",
+     "revise traditional works of puppet theater to be more accessible to children",
+     "use child actors instead of puppets to play traditional roles",
+     "adapt to the new aesthetic with more lifelike puppets"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Most puppet artists accepted the verdict that puppetry was fit only for children and “settled into this truncated role,” targeting children more exclusively.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rcm",
+    "stim": "V2-g1",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "According to the passage, realism’s emergence during the late nineteenth century was fueled by",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a growing consensus that certain aesthetic forms were not appropriate for children",
+     "new beliefs about the forces that shape human identity and behavior",
+     "frustration with the overabundance of artistic forms presenting distorted views of reality"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B"
+    ],
+    "difficulty": 2,
+    "explanation": "The passage cites society’s new understanding of humans as products of heredity and environment. The other two are not stated.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 and 9 are based on this passage.",
+    "stem": "Which of the following, if true, would most weaken the author’s argument concerning the economic impact of powered milling in medieval Great Britain?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "During the Middle Ages, mills powered by wind were used for the first time to mill grain in Great Britain.",
+     "The ownership of water mills in Great Britain was limited to a relatively small segment of the total population during both Britain’s Roman period and the Middle Ages.",
+     "The average climatic conditions in Great Britain at the beginning of the Middle Ages were unusually temperate and, as a result, grain harvests were unusually large.",
+     "The less expensive costs of building the type of water mill introduced during the Middle Ages made mills more readily available and encouraged landowners to plant larger grain crops.",
+     "The excavated remains of Roman water mills have been found primarily in the western part of Great Britain, whereas the remains of water mills from the Middle Ages are scattered more widely."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The author argues powered milling did not stimulate medieval economic growth. Choice D says the cheaper medieval mill spread mills and led to larger grain crops, a direct economic stimulus.",
+    "keyNote": "The key lists E (distribution of remains), which does not bear on economic impact. Choice D directly weakens the argument, so the correct answer is D."
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 and 9 are based on this passage.",
+    "stem": "The passage supports which of the following inferences about water mills in Great Britain?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "A greater number of water mills were built during Britain’s Roman period than during the Middle Ages.",
+     "More remains have been discovered of water mills that were built during Britain’s Roman period than of those that were built during the Middle Ages.",
+     "Water mills did not have a significant effect on economic growth in Great Britain until the eighteenth century.",
+     "The first water mill in Great Britain was built by the Romans approximately 2,000 years ago.",
+     "The Vitruvian water mill was the model for the type of water mill introduced in Great Britain during the eighteenth century."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The passage says the archaeological evidence is more substantial for the Roman period than for the medieval period, so more remains have been found for Roman mills.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 and 9 are based on this passage.",
+    "stem": "The passage suggests which of the following about the historical documentation of water mills in Great Britain?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Historians have had to depend on archaeological evidence to prove that water mills were used in medieval Great Britain.",
+     "Historians have had difficulty documenting when changes in the design of the water mill used in Great Britain took place.",
+     "The best historical documentation of the use of water mills in Great Britain has been provided by records kept by the Romans.",
+     "Historical records document the widespread use of water mills in medieval Great Britain.",
+     "Historical records discredit the theory that powered milling stimulated economic growth in Great Britain."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The passage says historians know water mills were common in the medieval period, implying historical records document their widespread use.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Compared to some asteroids, for which water makes up 20 percent of total mass, Earth is ______: although 70 percent of its surface is blanketed with water, that water accounts for less than one percent of Earth’s mass.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "massive",
+     "desiccated",
+     "parched",
+     "formidable",
+     "unusual",
+     "hospitable"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "Relative to the asteroids, Earth has little water by mass: desiccated and parched.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "What differentiates this book from more traditional works on grammar is that it reserves its ______ not for students of writing, but for teachers who harbor unduly restrictive views.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "mockery",
+     "skepticism",
+     "scolding",
+     "approbation",
+     "admonishment",
+     "commendation"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Traditional grammar books scold students; this one directs its criticism at overly restrictive teachers, so scolding and admonishment.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Self-driving cars appear in countless science-fiction movies; indeed, in that context they are so ______ that they do not get noticed.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "unobtrusive",
+     "predictable",
+     "normal",
+     "utilitarian",
+     "unexceptional",
+     "hackneyed"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Cars that appear in countless movies and go unnoticed are ordinary: normal and unexceptional.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most seriously weakens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Industrial pollution in Metroville has increased dramatically in the past decade.",
+     "Metroville now spends 30 percent less money than it did a decade ago to clean residential streets.",
+     "Very few of the people who have moved to Metroville in the last decade report the cleanliness of residential streets as a factor in their decision.",
+     "The percentage of Metroville’s residential blocks that were rated “unacceptably dirty” was just as high this year as it was a decade ago.",
+     "This year, unlike a decade ago, the majority of blocks rated “clean” or better consisted mainly of single-family houses rather than apartment buildings."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "The argument moves from the share of blocks to the share of residents. If clean blocks are now mostly single-family housing, they hold fewer residents per block, so a smaller share of residents may live on clean blocks.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rcm",
+    "stim": "V2-g4",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "Regarding life beyond Earth, the author of the passage implies that",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "life could be dependent on a source of energy other than light from the nearest star",
+     "life might exist in an environment that did not provide everything that is needed for life on Earth to exist",
+     "life might take a form radically different from that of any life that is found on Earth"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Europa’s heat comes from flexing, not sunlight, so life could depend on a non-stellar energy source. The passage says microbes like Earth’s may exist there, not radically different forms, and nothing implies a missing requirement.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g5",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The highlighted sentence serves to introduce",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an instance that allows a hypothesis to be tested",
+     "speculation grounded in empirical discovery",
+     "a deduction from a newly advanced hypothesis",
+     "a large-scale effect of an apparently insignificant contingency",
+     "the derivation of a contradiction to refute a claim"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 4,
+    "explanation": "The sentence introduces Europa as a case where the empirical discovery of subsurface life on Earth supports speculation about life elsewhere.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The following figure represents a flat circular garden with a diameter of 6 feet.<br>A circular border around the garden is 1 foot wide and is represented by the shaded region.",
+    "qa": "The area of the circular border around the garden",
+    "qb": "20 square feet",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s04/Q2-01.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The garden has radius 3 and the outer circle has radius 4. Border area = π(16) − π(9) = 7π ≈ 22.0, which is more than 20.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The median of the five numbers 50, 52, 52, 49, and <i>x</i> is 50.",
+    "qa": "The greatest possible value of <i>x</i>",
+    "qb": "50",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The known numbers in order are 49, 50, 52, 52. For the median to be 50, <i>x</i> must be at most 50 (if <i>x</i> &gt; 50 the median becomes <i>x</i> or 52). So the greatest possible value is 50.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The remainder when 754,975,376 is divided by 4",
+    "qb": "The remainder when 701,864,294 is divided by 4",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Divisibility by 4 depends on the last two digits. 76 is divisible by 4, so the remainder is 0. 94 = 92 + 2, so the remainder is 2. Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "|<i>x</i>| ≥ <span class=\"fr\"><span>1</span><span>2</span></span>",
+    "qa": "<i>x</i><sup>−2</sup>",
+    "qb": "<i>x</i><sup>−4</sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "<i>x</i><sup>−2</sup> = 1/<i>x</i><sup>2</sup> and <i>x</i><sup>−4</sup> = 1/<i>x</i><sup>4</sup>. For |<i>x</i>| = 1/2: 4 versus 16, so B is greater. For |<i>x</i>| = 2: 1/4 versus 1/16, so A is greater. The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-coordinate system, the distance between the points (−3, 2) and (5, <i>t</i>)",
+    "qa": "<i>t</i>",
+    "qb": "4",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "As shown, no condition on the distance or on <i>t</i> is given (the problem statement appears cut off), so <i>t</i> can be greater than, less than, or equal to 4. The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A certain car company manufactured 10,000 cars on Monday and manufactured 20,000 cars on each of Tuesday, Wednesday, Thursday, and Friday. If <span class=\"fr\"><span>1</span><span>100</span></span> of the cars manufactured on Monday were defective and if <span class=\"fr\"><span>1</span><span>200</span></span> of the cars manufactured on each of the other four days were defective, what fraction of the total number of cars manufactured during the five-day workweek were defective?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>140</span></span>",
+     "<span class=\"fr\"><span>1</span><span>150</span></span>",
+     "<span class=\"fr\"><span>1</span><span>160</span></span>",
+     "<span class=\"fr\"><span>1</span><span>170</span></span>",
+     "<span class=\"fr\"><span>1</span><span>180</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Total cars: 10,000 + 4(20,000) = 90,000. Defective: 10,000/100 + 4(20,000/200) = 100 + 400 = 500. The fraction is 500/90,000 = 1/180.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A 4-digit integer of the form 7<i>k</i>6<i>k</i> will be formed by randomly selecting the digit <i>k</i> from the digits 0 to 9, inclusive. What is the probability that the 4-digit number will be divisible by 4?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>2</span><span>9</span></span>",
+     "<span class=\"fr\"><span>3</span><span>10</span></span>",
+     "<span class=\"fr\"><span>1</span><span>3</span></span>",
+     "<span class=\"fr\"><span>2</span><span>5</span></span>",
+     "<span class=\"fr\"><span>4</span><span>9</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Divisibility by 4 depends on the last two digits, 6<i>k</i>. 60, 64, and 68 are divisible by 4, so <i>k</i> = 0, 4, or 8. The probability is 3/10.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Angle <i>A</i> measures <i>r</i> degrees. The complement of angle <i>A</i> measures 90 − <i>r</i> degrees, and the supplement of angle <i>A</i> measures 180 − <i>r</i> degrees. If the measure of angle <i>A</i> is greater than the measure of its complement and less than one-half the measure of its supplement, which of the following gives all possible values of <i>r</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0 &lt; <i>r</i> &lt; 45",
+     "45 &lt; <i>r</i> &lt; 60",
+     "60 &lt; <i>r</i> &lt; 90",
+     "90 &lt; <i>r</i> &lt; 180",
+     "180 &lt; <i>r</i> &lt; 270"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "<i>r</i> &gt; 90 − <i>r</i> gives <i>r</i> &gt; 45. <i>r</i> &lt; (180 − <i>r</i>)/2 gives 3<i>r</i> &lt; 180, so <i>r</i> &lt; 60. Thus 45 &lt; <i>r</i> &lt; 60.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A certain personal identification number (PIN) for opening garage doors is a sequence of 4 digits, where each digit is selected from the digits 0 to 9. How many such PINs have at least two different digits and are palindromes? (Note: A palindrome is a sequence of characters that reads the same backward and forward. For example, 1221 is a palindrome.)",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "50",
+     "90",
+     "100",
+     "180",
+     "200"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "A 4-digit palindrome is determined by its first two digits: 10 × 10 = 100 palindromes. Remove the 10 with all four digits the same (0000 to 9999): 100 − 10 = 90.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "Three different television models—K, N, and P—are for sale at a local store. The cost of model K is 20 percent greater than the cost of model N, and the cost of model N is 25 percent greater than the cost of model P. The cost of model K is what percent greater than the cost of model P?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "50",
+    "difficulty": 3,
+    "explanation": "Let P cost 100. Then N = 125 and K = 1.2(125) = 150, which is 50 percent greater than P.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>n</i> acres of land can be irrigated with <i>g</i> gallons of water, how many acres of land can be irrigated at this rate with 1,000 gallons of water?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span><i>gn</i></span><span>1,000</span></span>",
+     "<span class=\"fr\"><span><i>g</i></span><span>1,000<i>n</i></span></span>",
+     "<span class=\"fr\"><span><i>n</i></span><span>1,000<i>g</i></span></span>",
+     "<span class=\"fr\"><span>1,000<i>g</i></span><span><i>n</i></span></span>",
+     "<span class=\"fr\"><span>1,000<i>n</i></span><span><i>g</i></span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "The rate is <i>n</i>/<i>g</i> acres per gallon. For 1,000 gallons: 1,000 × <i>n</i>/<i>g</i> = 1,000<i>n</i>/<i>g</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "1 + 2 + 3 + … + <i>n</i> = <span class=\"fr\"><span><i>n</i>(<i>n</i> + 1)</span><span>2</span></span><br>For each integer <i>n</i> greater than 1, the sum of the first <i>n</i> positive integers is given by the formula shown.<br>If the average (arithmetic mean) of the first <i>n</i> positive integers is <i>k</i>, what is the sum of the first <i>n</i> positive integers in terms of <i>k</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>k</i><sup>2</sup> − <i>k</i>",
+     "<span class=\"fr\"><span><i>k</i><sup>2</sup> − <i>k</i></span><span>2</span></span>",
+     "<span class=\"fr\"><span><i>k</i><sup>2</sup> + <i>k</i></span><span>2</span></span>",
+     "2<i>k</i><sup>2</sup> − <i>k</i>",
+     "4<i>k</i><sup>2</sup> + 2<i>k</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "The average is <i>k</i> = (<i>n</i> + 1)/2, so <i>n</i> = 2<i>k</i> − 1. The sum = <i>n</i><i>k</i> = (2<i>k</i> − 1)<i>k</i> = 2<i>k</i><sup>2</sup> − <i>k</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In a set consisting of both odd and even integers, <span class=\"fr\"><span>1</span><span>4</span></span> of the number of odd integers in the set is <span class=\"fr\"><span>1</span><span>20</span></span> of the total number of integers in the set. What is the ratio of the number of odd integers in the set to the number of even integers in the set?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1 to 4",
+     "1 to 5",
+     "4 to 1",
+     "4 to 5",
+     "5 to 1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Let O be the odd count and T the total. O/4 = T/20 gives O = T/5, so evens are 4T/5. The ratio is 1 to 4.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such values.",
+    "stem": "A scientist conducted an experiment and collected three measurements. Each measurement was an integer. The range of the three measurements was 2 and the least value was 1. Which of the following values could be the average (arithmetic mean) of the measurements collected for the experiment?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>4</span><span>3</span></span>",
+     "<span class=\"fr\"><span>5</span><span>3</span></span>",
+     "2",
+     "<span class=\"fr\"><span>7</span><span>3</span></span>",
+     "3"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "The measurements are 1, 3, and a middle integer from {1, 2, 3}. The sum is 5, 6, or 7, so the average is 5/3, 2, or 7/3.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "nef",
+    "stim": null,
+    "dir": null,
+    "stem": "<span class=\"fr\"><span>3</span><span><i>a</i></span></span> − <span class=\"fr\"><span><i>b</i></span><span>14</span></span> = <span class=\"fr\"><span>1</span><span>7</span></span> and <span class=\"fr\"><span><i>a</i></span><span>15</span></span> = <span class=\"fr\"><span>2</span><span><i>b</i></span></span><br>If <i>a</i> and <i>b</i> satisfy the equations above, what is the value of <span class=\"fr\"><span><i>a</i></span><span><i>b</i></span></span>?<br>Give your answer as a fraction.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "6/5",
+    "difficulty": 4,
+    "explanation": "The second equation gives <i>a</i><i>b</i> = 30. Multiply the first equation by 14<i>a</i>: 42 − <i>a</i><i>b</i> = 2<i>a</i>, so 12 = 2<i>a</i>, <i>a</i> = 6 and <i>b</i> = 5. Then <i>a</i>/<i>b</i> = 6/5.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Key disagreements corrected: V1 Q7 (key C,F -> C,E), V1 Q10 (key D -> C), V1 Q11 (key C -> D), V1 Q12 (key D -> C), V2 Q7 (key E -> D). See keyNote on each.",
+  "Q1 Q3: the exponent on (a + b) is garbled in the screenshot; transcribed as 3 (odd power), consistent with key A.",
+  "Q1 Q12: the y-coordinate of B is partly hidden by the cursor; read as 5, consistent with key 19. Q1 Q8: the Europe 2003-04 percent change is partly covered by the cursor; read as -25%.",
+  "Q2 Q5: the stem appears truncated on screen (no statement of the distance); transcribed as shown, key D.",
+  "Q2 Q7: the number is shown as 7,k6k with a stray comma; transcribed as 7k6k.",
+  "V1 Q5 and V2 Q15 (highlighted sentence) use separate stimuli (V1-g1/V1-g2, V2-g4/V2-g5) so the highlight shows only on the relevant question.",
+  "V2 Q7-9 direction line reads 'Questions 7 and 9 are based on this passage' on screen (Q8 also uses it); V2 Q13 reads 'Questions 13 is based', corrected to 'Question 13'."
+ ]
+}

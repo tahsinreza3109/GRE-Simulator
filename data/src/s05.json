@@ -1,0 +1,1281 @@
+{
+ "set": 5,
+ "awa": {
+  "prompt": "<p>Claim: When one is making a decision, it is better to have a limited number of options.</p><p>Reason: The more options a person has, the more difficult it is to make a rational decision.</p>",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "V1",
+  "Q1",
+  "V2",
+  "Q2"
+ ],
+ "stimuli": {
+  "V1-g1": {
+   "html": "<p>As originally formulated, the selfish-herd theory of prey species aggregation assumed that predatory attacks were equally likely to be launched from any position within the environment. In some circumstances (e.g., avian predators attacking prey from above), such an approach is appropriate. However, as James et al. argue, in many predator-prey associations, attacks are unlikely to occur from positions within the group. For example, it is likely that an ambushing predator waiting in the path of a group would be detected before the group moves over its position. Hence, in many ecological situations, predatory attacks on grouped prey will occur exclusively from outside the group. In such circumstances, there is a strong premium to a group member in being in the interior of the group.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Although American jazz musician John Coltrane reportedly wrote other poems, the fact that to date only “A Love Supreme” has been made available to the public assures its literary significance: cast in relief as an accompaniment to his best-selling and most celebrated recording, the poem represents the sole authorized and generally accessible discursive component of what would otherwise be a wholly abstract body of creative output. This has had the effect of heightening its perceived significance for interpreting Coltrane’s artistic motivations and his larger spiritual and intellectual interests. The effect seems to have been at least partly by design: by this point in his career, Coltrane was suspicious of any kind of verbal framing for his music, saying he preferred to put out his albums without liner notes and let the music “speak for itself.” He declined, for instance, to be profiled in what became Spellman’s widely discussed 1966 volume of jazz biography as social critique, <i>Four Lives in the Bebop Business</i>. In this respect he contrasted with, for instance, his contemporaries and labelmates Charles Mingus and Archie Shepp, older and younger representatives of the jazz avant-garde, respectively, who were much more apt to frame their music with expository text, and even to integrate the latter into the former. So the inclusion of the poem in the liner notes to <i>A Love Supreme</i>, a suite in four parts for Coltrane’s working quartet, represented a deliberate and conspicuous gesture of artistic self-definition.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q1-g1": {
+   "html": "<p><b>Selected Data for Men and Women over Age 65<br>Living in the United States, 1995</b></p><table class=\"dt\"><tr><th>Category</th><th>Men</th><th>Women</th></tr><tr><td colspan=\"3\"><b>Marital Status:</b></td></tr><tr><td>Single (never married)</td><td>4.2%</td><td>4.2%</td></tr><tr><td>Married</td><td>77.1%</td><td>42.5%</td></tr><tr><td>Widowed</td><td>13.5%</td><td>47.3%</td></tr><tr><td>Divorced</td><td>5.2%</td><td>6.0%</td></tr><tr><td colspan=\"3\"><b>Household Status:</b></td></tr><tr><td>Living alone</td><td>17.3%</td><td>41.8%</td></tr><tr><td>Living with family members</td><td>74.6%</td><td>40.6%</td></tr><tr><td>Living with nonfamily members</td><td>8.1%</td><td>17.6%</td></tr><tr><td>Below poverty level</td><td>7.2%</td><td>14.9%</td></tr><tr><td>In the labor force</td><td>16.8%</td><td>8.8%</td></tr></table><p>Note: In 1995 there were 13.0 million men and 18.3 million women over age 65 in the United States.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>The discovery of subsurface life on Earth, surviving independently from surface life, refuted the belief that biological processes require not only liquid water but sunlight as well, thus greatly enhancing the possibility of life beyond Earth. <mark class=\"hl\">Take Jupiter’s moon Europa.</mark> Space probes show a body covered with a thick layer of ice. As Europa orbits its planet, however, it flexes due to the gravitational tug-of-war between it, its sister moons, and Jupiter. Through friction, this flexing produces heat in the moon’s interior capable of melting ice. Indeed, observations suggest liquid water exists beneath Europa’s icy crust. Photosynthetic life is impossible there because sunlight is completely absent, but life such as the microbes that flourish deep within Earth may still be possible.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>The large merchants who dominated long-distance trade in the Spanish empire for the better part of three centuries have been traditionally depicted by historians as a privileged group that used its political and financial clout to protect its interests while engaging in uncompetitive economic practices, largely to the detriment of Spain and its colonies. This image suggested specifically that the colonial commercial system was irrationally organized, choked Spain’s economic progress, and generated unwarranted monopoly rents [profits], all for the benefit of the privileged traders of the merchant guilds.</p><p>None of these conclusions are wholly incorrect, but they largely fail to appreciate the unpredictable environment in which these traders engaged. Without having adequately reflected on the role of risk in oceanic commerce, historians have tended to paint an overly one-dimensional portrait of the large merchants and their commercial practices. Long-distance traders responded to conditions of poor information, tremendous uncertainty, and endemic risk by adopting defensive strategies and embracing risk-reducing institutions. Avoiding risk, however, neither meant that the Spanish merchants lacked entrepreneurial spirit nor that they were somehow the precapitalist rentiers that historians sometimes imply. To the contrary, no merchant could operate in the highly risky Atlantic world trade without constantly anticipating and taking active measures to avoid catastrophe. Being successful in early modern, long-distance trade required that merchants act defensively to prevent economic misfortune. Fortune came gradually to patient and shrewd traders, but financial ruin could happen overnight.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Stress is a contributing factor in many illnesses, and for many people much of the stress in their lives is job-related. Purposeful leisure-time activities, as distinct from leisure time spent idly, are a good way of taking one’s mind off one’s job. Clearly, therefore, people who are under much job-related stress can get some measure of protection from stress-induced illness if they engage in purposeful leisure-time activities.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>Robert Philip argues that the advent of recorded music has directed performance style into a search for greater precision and perfection, with a consequent loss of spontaneity and warmth. Various expressive devices once common in classical music have been almost outlawed, including portamento (sliding from one note to another on a stringed instrument), playing the piano with the hands not quite synchronized, and flexibility of tempo. Philip fully documents these changes. However, other forces independent of recording were also at work. For example, the freedom of tempo so valued by Philip was, in its time, both a necessary expedient and disastrously abused. Recording alone did not cause the reaction against it, although hearing a particularly unintelligent use of it on disc may have reinforced the prejudice.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Gravity is the ______ of the four fundamental forces existing in nature, the others being the electromagnetic force, and the strong and weak nuclear forces; yet over large distances it is gravity that dominates.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "most stable",
+     "least enigmatic",
+     "most pervasive",
+     "least potent",
+     "least understood"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The “yet” contrast signals that gravity, though dominant over large distances, is weak among the four forces (it is by far the feeblest), so “least potent” fits.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Testing alternate versions of web pages in real time can make Internet-based companies (i)______ some user preferences, but that does not necessarily make those companies (ii)______, as 10,000 ongoing tweaks to the company web site do not add up to a fundamental change of direction when one is needed.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "severely constrained by",
+      "rapidly responsive to",
+      "surprisingly indifferent to"
+     ],
+     [
+      "irresolute",
+      "transparent",
+      "agile"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Small tweaks make companies rapidly responsive to some preferences, but that does not make them agile, since many tweaks do not amount to a change of direction.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Taruskin’s history of Western music, (i)______ its remarkable length, makes no claims to comprehensiveness. Taruskin is punctilious, and justifiably proud, in emphasizing that his book is a work of history, not a survey of the repertory. In fact, he (ii)______ criticism on grounds of omission by cheerfully admitting he has (iii)______ such side-branch composers as Vaughan Williams, who maintained the British symphonic tradition into the mid-twentieth century.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "owing to",
+      "despite",
+      "reflecting"
+     ],
+     [
+      "disarms",
+      "attacks",
+      "obscures"
+     ],
+     [
+      "extolled",
+      "refuted",
+      "ignored"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Despite its length the book claims no comprehensiveness; admitting openly that he ignored minor composers disarms criticism of omission.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "James would most likely describe the original formulation of the selfish-herd theory as",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "completely untenable in its explanation of predator-prey associations",
+     "ill-equipped to explain exceptions to standard predator-prey associations",
+     "insufficiently attentive to the diversity of predator-prey associations",
+     "excessively concerned with the outcomes of predator-prey associations",
+     "problematically neglectful of the cooperative elements of predator-prey associations"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The original theory assumed attacks come equally from any position, while James argues that in many associations attacks come only from outside the group, so the original is insufficiently attentive to the diversity of predator-prey associations.",
+    "keyNote": "Key lists B for Q4 and C for Q5, which looks like the two entries swapped. Q4 is best answered C (the original assumed a uniform attack position and ignored the diversity of predator-prey situations; the passage calls the approach appropriate in some circumstances, so “ill-equipped to explain exceptions” and “completely untenable” do not fit). Corrected to C."
+   },
+   {
+    "n": 5,
+    "type": "rcm",
+    "stim": "V1-g1",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "The passage suggests that compared to members of the prey groups in “some circumstances,” certain members of the prey groups in “many ecological situations” are likely to be less",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "skilled at detecting ambushing predators",
+     "vulnerable to predator attacks",
+     "able to reach escape routes to avoid predators"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B"
+    ],
+    "difficulty": 2,
+    "explanation": "In many situations attacks come only from outside the group, so interior members are less vulnerable to attack. Nothing in the passage supports lesser detection skill or escape-route access.",
+    "keyNote": "Key lists C (able to reach escape routes), which has no support in the passage; the interior-member inference supports only B (vulnerable to predator attacks). This looks like a swap with the Q4 key. Corrected to B."
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "While dehydration during pregnancy does not affect aspic vipers’ litter size, pregnant females lost 89 percent more mass than non-reproductive females did when water-deprived, suggesting that female snakes may ______ their own water balance to benefit their offspring.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "compromise",
+     "restore",
+     "regulate",
+     "sacrifice",
+     "preserve",
+     "stabilize"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Pregnant females lost more water, so they give up (compromise, sacrifice) their own water balance for the offspring.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The Harlem Renaissance has been studied extensively as a literary and visual arts movement, but recent scholars have described the role of music as more than ______, in fact, as having made the Harlem Renaissance possible.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "necessary",
+     "mundane",
+     "essential",
+     "emotional",
+     "incidental",
+     "peripheral"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "E",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "“More than” a minor role: the scholars reject describing music as incidental or peripheral.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The campaign official argued that the large swings in the candidate’s approval ratings were a result not of the ______ of the electorate but rather of the polls’ margins of error and divergent methodologies.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "exactitude",
+     "resurgence",
+     "capriciousness",
+     "volatility",
+     "partisanship",
+     "scrupulousness"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "The official denies that the electorate itself is erratic: capriciousness and volatility are synonyms.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Motorcycle riders in London have discovered an ingenious, albeit ______, way of parking illegally without getting a ticket.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "inventive",
+     "unscrupulous",
+     "astute",
+     "dishonest",
+     "impractical",
+     "shrewd"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "“Albeit” contrasts with ingenious; the illegal way is unscrupulous or dishonest.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "discuss the motivation for one of Coltrane’s creative choices",
+     "point to a source of inspiration behind Coltrane’s music",
+     "question the originality of Coltrane’s artistic expression",
+     "compare Coltrane’s literary legacy to that of other artists",
+     "describe an unusual period in Coltrane’s musical career"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The passage explains why Coltrane included the poem in the liner notes, a deliberate act of self-definition despite his general reluctance toward verbal framing.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage suggests that Charles Mingus and Archie Shepp differed from Coltrane in that they",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "collaborated freely with other avant-garde musicians",
+     "did not view literary accompaniment as distracting from the music",
+     "viewed cooperating with Spellman as essential to their careers",
+     "possessed creative talents not only in music but also poetry",
+     "composed music in a style that was very different from Coltrane’s in style"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "They were much more apt to frame their music with expository text, so they did not see literary accompaniment as detracting from the music.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage suggests that the inclusion of the “A Love Supreme” poem with the recording of the same name was intended to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "counter the statements made about Coltrane in Spellman’s book",
+     "demonstrate that Coltrane was a gifted poet as well as a musician",
+     "show Coltrane’s solidarity with other jazz musicians of his time",
+     "hint that Coltrane was not sure about his future artistic direction",
+     "steer listeners toward a particular interpretation of the recording"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The poem is the only accessible discursive component and heightens its perceived significance for interpreting his motivations, by design; so it steers listeners toward an interpretation.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "List <i>L</i> and list <i>N</i> each consist of five positive integers, and no integer is in both lists. The median of the integers in <i>L</i> is less than the median of the integers in <i>N</i>.",
+    "qa": "The arithmetic mean of the integers in <i>L</i>",
+    "qb": "The arithmetic mean of the integers in <i>N</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Medians do not fix means. For L = 1, 2, 3, 4, 100 (median 3, mean 22) and N = 5, 6, 7, 8, 9 (median 7, mean 7), A is greater; with L = 1, 2, 3, 4, 5 and N = 6, 7, 8, 9, 10, B is greater. So it cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In an appliance store, the ratio of the number of radios in stock to the number of television sets in stock is 0.4. Exactly 10 radios and <i>x</i> television sets are added to the appliances in stock, and the ratio of radios to television sets in stock remains at 0.4.",
+    "qa": "<i>x</i>",
+    "qb": "30",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Let radios = 0.4<i>t</i>. Then (0.4<i>t</i> + 10)/(<i>t</i> + <i>x</i>) = 0.4 gives 0.4<i>t</i> + 10 = 0.4<i>t</i> + 0.4<i>x</i>, so <i>x</i> = 25 &lt; 30.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i> is 140 percent of <i>y</i>.<br><i>x</i> is 70 percent of <i>z</i>.",
+    "qa": "<i>z</i>",
+    "qb": "2<i>y</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "1.4<i>y</i> = 0.7<i>z</i>, so <i>z</i> = 2<i>y</i>. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The least possible number of right angles of a quadrilateral",
+    "qb": "1",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "A quadrilateral such as a non-rectangular parallelogram has no right angles, so the least possible number is 0, which is less than 1.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "<table class=\"dt\"><tr><th><i>y</i></th><th>13 − 5<i>y</i></th></tr><tr><td>1</td><td>8</td></tr><tr><td>2</td><td>3</td></tr><tr><td>5</td><td>−12</td></tr><tr><td><i>k</i></td><td>−27</td></tr></table><p>What is the value of <i>k</i> in the table shown?</p>",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "8",
+    "difficulty": 1,
+    "explanation": "13 − 5<i>k</i> = −27, so 5<i>k</i> = 40 and <i>k</i> = 8.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on this data.",
+    "stem": "How many of the four marital-status categories contain between 1.3 million and 6.5 million men over age 65?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "None",
+     "One",
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Men: 13.0 million. Single 4.2% = 0.546 million; married 77.1% = 10.02 million; widowed 13.5% = 1.755 million; divorced 5.2% = 0.676 million. Only widowed falls in the range.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mcm",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on this data. Indicate all such statements.",
+    "stem": "Based on the information given, which of the following statements are true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "There were more single women over age 65 than single men over age 65.",
+     "The fraction of the number of men over age 65 who were living with family members was less than <span class=\"fr\"><span>3</span><span>4</span></span>.",
+     "The number of women over age 65 living alone exceeded the number of men over age 65 living alone by more than 2 million."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Single women 4.2% of 18.3 = 0.77 million exceeds single men 0.55 million; men living with family 74.6% &lt; 75%; women alone 41.8% of 18.3 ≈ 7.65 million vs men 17.3% of 13.0 ≈ 2.25 million, a gap of about 5.4 million, more than 2 million. All three are true.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on this data.",
+    "stem": "If 3.5 percent of the women over age 65 in the labor force were unemployed, which of the following is closest to the percent of all women over age 65 who were employed?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5.3%",
+     "6.5%",
+     "7.8%",
+     "8.2%",
+     "8.5%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Employed women = 8.8% × (1 − 0.035) = 8.8% × 0.965 ≈ 8.49%, closest to 8.5%.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If even integer <i>x</i> is divisible by positive odd integer <i>y</i>, then <i>x</i><sup>2</sup> must be divisible by",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>y</i> + 4",
+     "3<i>y</i>",
+     "4<i>y</i>",
+     "4<i>y</i> + 1",
+     "4(<i>y</i> + 1)"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Since <i>y</i> is odd and <i>x</i> is even, <i>x</i> is divisible by 2<i>y</i>, so <i>x</i><sup>2</sup> is divisible by 4<i>y</i><sup>2</sup>, hence by 4<i>y</i>. Other choices fail: for <i>x</i> = 2, <i>y</i> = 1, <i>x</i><sup>2</sup> = 4 is not divisible by 5, 3 or 8.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>r</i> and <i>s</i> are integers such that 2 ≤ <i>r</i> &lt; <i>s</i> ≤ 7, what is the greatest possible value of <span class=\"fr\"><span><i>r</i> + <i>s</i></span><span><i>rs</i></span></span>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>14</span><span>49</span></span>",
+     "<span class=\"fr\"><span>13</span><span>42</span></span>",
+     "<span class=\"fr\"><span>9</span><span>14</span></span>",
+     "<span class=\"fr\"><span>5</span><span>6</span></span>",
+     "1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "(<i>r</i> + <i>s</i>)/<i>rs</i> = 1/<i>r</i> + 1/<i>s</i>, largest for the smallest values <i>r</i> = 2, <i>s</i> = 3: 1/2 + 1/3 = 5/6.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A large cube and a small cube are made of granite of uniform density. The large cube has edges of length 1.2 meters and weighs 4,752 kilograms. If the small cube has edges of length 10 centimeters, what is the weight, in grams, of the small cube?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "275",
+     "396",
+     "570",
+     "2,750",
+     "3,960"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Edge ratio 10 cm : 120 cm = 1 : 12, volume ratio 1 : 1,728. 4,752 kg ÷ 1,728 = 2.75 kg = 2,750 g.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such diameters.",
+    "stem": "In the ceiling of a room, an opening was cut in the shape of a square with sides that are 1 foot in length. A circular fixture will be placed over the opening. If the circular fixture covers the square opening completely, which of the following could be the diameter of the circular fixture, in inches? (Note: 1 foot = 12 inches.)",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "F",
+     "G"
+    ],
+    "difficulty": 3,
+    "explanation": "The square has side 12 inches and diagonal 12√2 ≈ 16.97 inches. The circle must have diameter at least the diagonal, so 17 and 18 work.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Because we participate in the dynamics of ecosystems as we restore them, restoration practice is in essence antithetical to the idea of ______ wilderness.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "improved",
+     "protected",
+     "remote",
+     "pristine",
+     "degraded"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Because restoration involves human participation, it conflicts with the notion of untouched, pristine wilderness.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Many scholars have argued that the United States Supreme Court usually (i)______ public opinion in its decisions because it fears that it will (ii)______ if it does not; when it does depart from public opinion, it whips up political maelstroms.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "comments on",
+      "hews to",
+      "overrides"
+     ],
+     [
+      "lose public support",
+      "mitigate public anger",
+      "create public indifference"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A"
+    ],
+    "difficulty": 2,
+    "explanation": "The Court usually adheres to (hews to) public opinion for fear of losing public support if it does not.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Thorough cleanings or restorations that try to return much-loved old master paintings to their original condition (i)______. Quite apart from a reasonable wariness of paint loss, sheer loyalty to the (ii)______ look of a work, dirt and all, prejudices many. There are also academics who (iii)______ the removal of retouches and even of overpaintings, holding that even though they may date from years after the original composition, they embody history in themselves.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "generally take years to complete",
+      "are increasingly science based",
+      "invariably face opposition"
+     ],
+     [
+      "accustomed",
+      "refined",
+      "pristine"
+     ],
+     [
+      "argue for",
+      "vacillate about",
+      "militate against"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Restorations invariably face opposition; loyalty to the accustomed look explains the prejudice; the academics who value later additions militate against removing them.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Eventually, the framed painting looked as Easton had hoped it would, the frame offering a subtle rebuke to some of the more ostentatious baroque confections on display. Easton believed that it was more (i)______ than any other frame in the exhibition, despite its (ii)______ quality. That apparent simplicity, however, was so much more difficult to realize than something more obviously (iii)______.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "nondescript",
+      "ornate",
+      "striking"
+     ],
+     [
+      "unassuming",
+      "inexpensive",
+      "representative"
+     ],
+     [
+      "sumptuous",
+      "fashionable",
+      "outmoded"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "A"
+    ],
+    "difficulty": 4,
+    "explanation": "Despite its unassuming quality, the frame was more striking than the others; its apparent simplicity was harder to achieve than something obviously sumptuous.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rcm",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "Life on Europa in the form suggested in the passage would be dependent on",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "the protection Europa’s icy crust gives against the harmful components of sunlight",
+     "the existence of water on Europa",
+     "the motion of Europa around Jupiter"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Subsurface microbial life needs the liquid water beneath the ice, which exists because flexing from Europa’s orbit around Jupiter produces heat. Sunlight is absent, so protection from it is irrelevant.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The highlighted sentence serves to introduce",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an instance that allows a hypothesis to be tested",
+     "speculation grounded in empirical discovery",
+     "a deduction from a newly advanced hypothesis",
+     "a large-scale effect of an apparently insignificant contingency",
+     "the derivation of a contradiction to refute a claim"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "After the discovery of subsurface life on Earth, Europa is introduced as a speculative case that the empirical finding makes plausible.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "dismiss a long-standing interpretation of large Spanish merchants and their role in the colonial commercial system",
+     "discuss two antithetical views of the difficulties faced by Spanish long-distance traders",
+     "reconsider certain assumptions about Spanish long-distance traders and their commercial practices",
+     "examine the reasons why some Spanish merchants who engaged in oceanic commerce succeeded while others failed",
+     "explain why oceanic commerce was so risky for Spanish merchants engaged in long-distance trading"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The author accepts parts of the traditional view but argues that historians overlooked the role of risk, reconsidering assumptions about the merchants and their practices.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "Which of the following can be inferred from the passage about the “defensive strategies”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They led some large Spanish merchants into financial ruin.",
+     "They were effective only under very specific circumstances.",
+     "They were not widely used by large Spanish merchants.",
+     "There has been disagreement among historians as to how effective they were.",
+     "They have been viewed by some scholars as monopolistic in nature."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "Historians depicted the merchants as protecting their interests through uncompetitive practices; the defensive, risk-reducing institutions are what historians read as monopolistic.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rcm",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "The author and the historians mentioned in the first sentence would probably agree on which of the following issues?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Whether Spanish traders used their influence to protect their interests",
+     "Whether Spanish traders engaged in some uncompetitive practices",
+     "Whether Spain’s economic progress was inhibited by certain behaviors on the part of Spanish traders"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The author says none of the historians’ conclusions is wholly incorrect, so the author agrees that traders used influence to protect their interests, engaged in some uncompetitive practices, and that Spain’s progress was inhibited by certain trader behavior.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In order to cultivate new repertoire, the music industry is providing a hearing for previously ______ female composers.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "idle",
+     "thwarted",
+     "celebrated",
+     "renowned",
+     "anonymous",
+     "obscure"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "E",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "Giving a hearing to composers who were previously unknown fits anonymous and obscure.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "We might be much closer to building the next generation of observatories if competing groups of astronomers had not ______ repeated chances to collaborate; instead, three separate projects with common goals are fighting one another for funding.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "spurned",
+     "avoided",
+     "sabotaged",
+     "rebuffed",
+     "initiated",
+     "commenced"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "The groups rejected the chances to collaborate: spurned and rebuffed.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The 1901 steel negotiations featured Morgan in his most famously ______ mode: knocking heads together, barking out prices for properties, and forcing titans to truckle to his will.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "quixotic",
+     "eccentric",
+     "histrionic",
+     "theatrical",
+     "chivalrous",
+     "importunate"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 4,
+    "explanation": "The colon describes dramatic, showy behavior: histrionic and theatrical.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most strengthens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "For people who experience job-related stress, purposeful leisure-time activities are not generally a source of stress.",
+     "Generally, the people who experience the greatest job-related stress are those who have the least amount of leisure time.",
+     "Many people who are under great stress on the job have no particular desire to engage in purposeful leisure-time activities.",
+     "Medical treatments for people who have fallen ill do not usually include efforts to remove the stress that might have contributed to the illness.",
+     "Some inherently stressful jobs are so structured that the people holding those jobs are guaranteed adequate leisure time at reasonable intervals."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The argument holds that purposeful leisure protects against stress-induced illness. If such activities are not themselves stressful, they can relieve stress rather than add to it.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "A criticism of Philip implied by the passage is that he",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "exaggerates the extent of a change in performance style",
+     "attributes a change in performance style to a single cause",
+     "ignores unintelligent uses of certain performance techniques",
+     "values performance techniques that have lost their effectiveness",
+     "limits his discussion of performance style to classical music"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The author notes that other forces independent of recording were also at work, implying that Philip attributes the change to a single cause.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The author would most likely agree with which of the following statements about the “devices”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Increases in the technical proficiency of performers have made their use superfluous.",
+     "They are not useful tools for musical expressivity.",
+     "The advent of recorded music had little or no effect on their popularity.",
+     "Their use cannot usually be detected in a recording, even when they were used in the recorded performance.",
+     "At least some of them have been used inappropriately in the past."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The author says freedom of tempo was disastrously abused in its time, so at least some devices were used inappropriately in the past.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "When the integer <i>k</i> is divided by 6, the remainder is 4. When 8<i>k</i> is divided by 6, the remainder is <i>x</i>.",
+    "qa": "<i>x</i>",
+    "qb": "3",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "<i>k</i> = 6<i>m</i> + 4, so 8<i>k</i> = 48<i>m</i> + 32; 48<i>m</i> is divisible by 6 and 32 leaves remainder 2. So <i>x</i> = 2 &lt; 3.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>ACDF</i> is a rectangle, the area of quadrilateral <i>ABEF</i> is 30, and <i>AB</i> = <i>DE</i>.",
+    "qa": "The length of <i>AB</i>",
+    "qb": "2",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s05/Q2-02.png",
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "With <i>AF</i> = 10 and height <i>h</i>, <i>ABEF</i> is a trapezoid with parallel sides <i>AB</i> and <i>FE</i> = <i>h</i> − <i>AB</i>, so its area is 5<i>h</i> = 30 and <i>h</i> = 6. <i>AB</i> can be any length between 0 and 6, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "On May 1 Ben bought <i>n</i> shares of stock for a price of <i>t</i> dollars per share, where <i>n</i> &gt; 20. On June 1 he sold (<i>n</i> − 20) of the shares for a price of (<i>t</i> + 1) dollars per share. On July 1 he sold the remaining shares for a price of (<i>t</i> + 3) dollars per share.",
+    "qa": "The total price for which Ben sold the <i>n</i> shares minus the total price for which Ben bought the <i>n</i> shares",
+    "qb": "(<i>n</i> + 40) dollars",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Sold: (<i>n</i> − 20)(<i>t</i> + 1) + 20(<i>t</i> + 3) = <i>nt</i> + <i>n</i> − 20<i>t</i> − 20 + 20<i>t</i> + 60 = <i>nt</i> + <i>n</i> + 40. Minus the cost <i>nt</i> gives <i>n</i> + 40. Equal.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "<span class=\"fr\"><span><i>AB</i></span><span><i>AC</i></span></span>",
+    "qb": "2√<span class=\"ol\">2</span>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s05/Q2-04.png",
+    "answer": "C",
+    "difficulty": 4,
+    "explanation": "In triangle <i>ACD</i>: 3<i>x</i> + 2<i>x</i> + <i>x</i> = 180, so <i>x</i> = 30, angle <i>C</i> = 90°, angle <i>CAD</i> = 60° and <i>AD</i> = 2<i>AC</i>. In triangle <i>ABD</i>: angle <i>D</i> = 3<i>x</i> = 90°, so 2<i>y</i> = 90, <i>y</i> = 45, an isosceles right triangle with <i>AB</i> = <i>AD</i>√2 = 2√2 <i>AC</i>. The ratio is 2√2.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "0 &lt; <i>a</i> &lt; <i>b</i> &lt; <i>c</i>",
+    "qa": "The standard deviation of the seven numbers −<i>c</i>, −<i>b</i>, −<i>a</i>, 0, <i>a</i>, <i>b</i>, <i>c</i>",
+    "qb": "The standard deviation of the seven numbers −<i>c</i><sup>2</sup>, −<i>b</i><sup>2</sup>, −<i>a</i><sup>2</sup>, 0, <i>a</i><sup>2</sup>, <i>b</i><sup>2</sup>, <i>c</i><sup>2</sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "Squaring spreads values larger than 1 and compresses values less than 1. With <i>a</i>, <i>b</i>, <i>c</i> = 1, 2, 3 quantity B is greater; with 0.1, 0.2, 0.3 quantity A is greater. Cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "According to a tax rate formula for a certain year, the amount of tax owed by an individual whose annual income was between $31,850 and $77,100 was equal to a base tax of $4,386 plus 24 percent of the annual income that exceeded $31,850. According to this formula, what was the amount of tax owed by an individual whose annual income that year was $42,000?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "6822",
+    "difficulty": 2,
+    "explanation": "Excess = 42,000 − 31,850 = 10,150. Tax = 4,386 + 0.24 × 10,150 = 4,386 + 2,436 = 6,822.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If 0 &lt; <i>x</i> ≤ 1, which of the following inequalities <u>must</u> be true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>x</i> &lt; <i>x</i><sup>2</sup> &lt; 1",
+     "<i>x</i> &lt; <i>x</i><sup>2</sup> ≤ 1",
+     "<i>x</i> ≤ <i>x</i><sup>2</sup> ≤ 1",
+     "<i>x</i><sup>2</sup> &lt; <i>x</i> &lt; 1",
+     "<i>x</i><sup>2</sup> ≤ <i>x</i> ≤ 1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "For 0 &lt; <i>x</i> ≤ 1, <i>x</i><sup>2</sup> ≤ <i>x</i> with equality only at <i>x</i> = 1, and <i>x</i> ≤ 1. So <i>x</i><sup>2</sup> ≤ <i>x</i> ≤ 1 always holds; strict versions fail at <i>x</i> = 1.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A certain monthly interest rate changed each month in 1999. For each month, the rate was either 0.01 percentage point higher or 0.01 percentage point lower than that of the previous month. For January of 1999, the rate was 0.50 percentage point. How many of the five values 0.48, 0.49, 0.50, 0.51, and 0.52 <u>cannot</u> be the rate, in percentage points, for April 1999?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "None",
+     "One",
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "April is three changes after January, an odd number of ±0.01 steps, so the rate is 0.47, 0.49, 0.51 or 0.53. So 0.48, 0.50 and 0.52 cannot occur: three values.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If the volume of a cube is 0.027, what is the surface area of the cube?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0.09",
+     "0.162",
+     "0.36",
+     "0.54",
+     "1.80"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Edge = ∛0.027 = 0.3. Surface area = 6 × 0.3<sup>2</sup> = 6 × 0.09 = 0.54.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Of the 7 guests at a party, 3 are close friends of the host and 4 are acquaintances of the host. At the end of the party, the host will randomly select 2 different guests to win prizes. What is the probability that both of the prizewinners will be among the 3 close friends of the host?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>7</span></span>",
+     "<span class=\"fr\"><span>1</span><span>6</span></span>",
+     "<span class=\"fr\"><span>2</span><span>7</span></span>",
+     "<span class=\"fr\"><span>1</span><span>3</span></span>",
+     "<span class=\"fr\"><span>2</span><span>3</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Probability = (3/7)(2/6) = 1/7 (equivalently 3 of 21 pairs).",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-plane, what is the <i>y</i>-coordinate of the point of intersection of the lines whose equations are <i>y</i> = −3<i>x</i> + 6 and <i>y</i> = −15<i>x</i> − 6?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "9",
+    "difficulty": 2,
+    "explanation": "−3<i>x</i> + 6 = −15<i>x</i> − 6 gives 12<i>x</i> = −12, <i>x</i> = −1, so <i>y</i> = 3 + 6 = 9.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>n</i> acres of land can be irrigated with <i>g</i> gallons of water, how many acres of land can be irrigated at this rate with 1,000 gallons of water?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span><i>gn</i></span><span>1,000</span></span>",
+     "<span class=\"fr\"><span><i>g</i></span><span>1,000<i>n</i></span></span>",
+     "<span class=\"fr\"><span><i>n</i></span><span>1,000<i>g</i></span></span>",
+     "<span class=\"fr\"><span>1,000<i>g</i></span><span><i>n</i></span></span>",
+     "<span class=\"fr\"><span>1,000<i>n</i></span><span><i>g</i></span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "Rate = <i>n</i>/<i>g</i> acres per gallon, so 1,000 gallons irrigate 1,000<i>n</i>/<i>g</i> acres.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the least integer that can be expressed as a product of four different integers, each of which has a value between −5 and 4, inclusive?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−60",
+     "−120",
+     "−180",
+     "−240",
+     "−500"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The product is least when it is negative with the greatest magnitude: use −5, −4, −3 and 4 (an odd number of negatives): (−5)(−4)(−3)(4) = −240.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such people.",
+    "stem": "Mike, Scott, Jim, Kate, and Pete each have a different number of assignments this month. Pete has fewer assignments than Kate, Kate has more assignments than Mike, Mike has more assignments than Jim, and Jim has more assignments than Scott. Which of the following could be the person who has the median number of assignments this month for the five people listed?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Mike",
+     "Scott",
+     "Jim",
+     "Kate",
+     "Pete"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Scott &lt; Jim &lt; Mike &lt; Kate, with Pete somewhere below Kate. Pete lowest or second lowest gives median Jim; Pete third gives median Pete; Pete fourth gives median Mike. Scott and Kate can never be the median.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The number of different subsets of 4 elements that can be selected from a set of 6 elements is 15. How many more different subsets of 4 elements can be selected from a set of 8 elements than from a set of 6 elements?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "55",
+     "35",
+     "20",
+     "9",
+     "8"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "C(8,4) = 70, so 70 − 15 = 55.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Answer key V1 Q4 (B) and Q5 (C) appear swapped; corrected to Q4 = C and Q5 = B (see keyNotes).",
+  "V2-g1 passage shows the highlighted sentence for Q6 (marked with mark.hl); on screen the V1 Q5 view highlights the phrases some circumstances and many ecological situations in V1-g1, not reproduced in the stimulus.",
+  "Q2 Q6 numeric entry is shown with a $ sign before the box on screen."
+ ]
+}

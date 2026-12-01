@@ -1,0 +1,1298 @@
+{
+ "set": 3,
+ "awa": {
+  "prompt": "Some people claim that you can tell whether a nation is great by looking at the achievements of its rulers, artists, or scientists. Others argue that the surest indicator of a great nation is, in fact, the general welfare of all its people.",
+  "instruction": "Write a response in which you discuss which view more closely aligns with your own position and explain your reasoning for the position you take. In developing and supporting your position, you should address both of the views presented."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "Q1-g1": {
+   "html": "<p><b>Annual Per Capita Consumption of Five Foods in the United States for Selected Years</b></p><p>Line graph of weight (pounds) by year, 1920 to 1990, for fresh vegetables, poultry, coffee, ice cream and cheese.</p>",
+   "sentences": null,
+   "figure": "data/fig/s03/Q1-g1.png"
+  },
+  "V1-g1": {
+   "html": "<p>In 1644 Descartes described Earth as consisting of a central nucleus of hot primordial fluid surrounded by a solid opaque layer and then succeeding layers of rock, metal, water, and air. Geophysicists still subscribe to the notion of a layered Earth. In the current view, however, Earth possesses a solid inner core and a molten outer core, both consisting of iron-rich alloys at enormous temperatures and pressures, followed, at about 2,900 kilometers below the surface, by a mantle of solid, less dense magnesium-iron silicates; the boundary between the upper and lower mantle lies 670 kilometers below the surface. At 30-50 kilometers below the continental surface (less than 10 kilometers below the seafloor), the Mohorovičić discontinuity marks an additional boundary—that between the mantle and the less dense crust above it.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Watson and Kennedy cite ethnohistoric documentation regarding Native American women's primary involvement in horticulture and plant collecting in the Eastern Woodlands during the Mississippian period (A.D. 900-1500) as evidence supporting the idea that women were involved in plant domestication in the Eastern Woodlands. In light of this evidence as well as data from other cultures showing that women generally have primary responsibility for plant-food production in small-scale societies, Watson and Kennedy find it surprising that women are absent from archaeologists' explanations for the origins of horticulture in the region. They attribute this absence to the faulty assumption that women are not cultural innovators. They challenge Smith's explanation of indigenous plant domestication for the way it removes intention and innovation from the scenario such that the plants \"virtually domesticate themselves.\" They also challenge Prentice's theory that male shamans were responsible for domesticating gourds because Prentice's scenario removes women from the one realm traditionally granted them, plant-food production, as soon as innovation or intervention enters the picture. In addition, they challenge the idea that after maize was introduced to northern latitudes it slowly and independently adapted to the new growing conditions. Instead, they argue that the rapid spread of maize after A.D. 900 suggests that women farmers had been actively nurturing the species, for example, by crossing varieties to create, enhance, or suppress traits.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g3": {
+   "html": "<p>Watson and Kennedy cite ethnohistoric documentation regarding Native American women's primary involvement in horticulture and plant collecting in the Eastern Woodlands during the Mississippian period (A.D. 900-1500) as evidence supporting the idea that women were involved in plant domestication in the Eastern Woodlands. In light of this evidence as well as data from other cultures showing that women generally have primary responsibility for plant-food production in small-scale societies, Watson and Kennedy find it surprising that women are absent from archaeologists' explanations for the origins of horticulture in the region. They attribute this absence to the faulty assumption that women are not cultural innovators. They challenge Smith's explanation of indigenous plant domestication for the way it removes intention and innovation from the scenario such that the plants \"virtually domesticate themselves.\" They also challenge Prentice's theory that male shamans were responsible for domesticating gourds because Prentice's scenario removes women from the one realm traditionally granted them, plant-food production, as soon as innovation or intervention enters the picture. In addition, <u>they challenge the idea</u> that after maize was introduced to northern latitudes it slowly and independently adapted to the new growing conditions. Instead, they argue that the rapid spread of maize after A.D. 900 suggests that women farmers had been actively nurturing the species, for example, by crossing varieties to create, enhance, or suppress traits.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q2-g1": {
+   "html": "<table class=\"dt\"><tr><th></th><th>Sunday</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th></tr><tr><th>Week 1</th><td>56</td><td>63</td><td>63</td><td>53</td><td>64</td><td>53</td><td>61</td></tr><tr><th>Week 2</th><td>57</td><td>58</td><td>58</td><td>59</td><td>57</td><td>56</td><td>58</td></tr></table>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q2-g2": {
+   "html": "<table class=\"dt\"><tr><th>Brand</th><th>Price per Loaf</th><th>Number of Loaves Sold</th></tr><tr><td><i>A</i></td><td>$4.00</td><td>12</td></tr><tr><td><i>B</i></td><td>$2.00</td><td><i>n</i></td></tr><tr><td><i>C</i></td><td>$1.00</td><td>8</td></tr></table>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>At first glance, the nineteenth-century Atlantic halibut fishery fit the typical pattern of fisheries collapse. It followed predictable boom-and-bust cycles of commercial potential, enthusiastic fishing, resource strain, declining productivity, and ultimately, collapse. Yet, unlike many other species, halibut was long disdained by fishers and consumers despite its abundance. Lack of commercial value did not entirely protect halibut, since fishers frequently caught halibut along with their target fish, cod, though they discarded halibut as worthless. Between 1840 and 1880, however, consumer demand shifted, elevating halibut to a desirable commodity. The threat to halibut stocks was compounded because fish dealers imposed a selection process based on grading the catch, a system that encouraged fishers to jettison all but the highest-graded, most valuable among the fish they caught.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>At first glance, the nineteenth-century Atlantic halibut fishery fit the typical pattern of fisheries collapse. It followed predictable boom-and-bust cycles of commercial potential, enthusiastic fishing, resource strain, declining productivity, and ultimately, collapse. Yet, unlike many other species, halibut was long disdained by fishers and consumers despite its abundance. Lack of commercial value did not entirely protect halibut, since fishers frequently caught halibut along with their target fish, cod, though they discarded halibut as worthless. <u>Between 1840 and 1880, however, consumer demand shifted, elevating halibut to a desirable commodity.</u> The threat to halibut stocks was compounded because fish dealers imposed a selection process based on grading the catch, a system that encouraged fishers to jettison all but the highest-graded, most valuable among the fish they caught.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>The archaeological evidence of the use of waterpower in Great Britain is even more substantial for Britain's Roman period than for the subsequent medieval period, when historians know that water mills were common.</p><p>This kind of evidence casts doubt on the widely held theory that the introduction of powered milling (using waterpower to grind grain into flour) stimulated economic growth during the Middle Ages and encouraged a new attitude to the possibilities of exploiting the natural world. On the contrary, medieval people inherited a world in which water mills were already commonplace. And, furthermore, the excavated remains of Roman and medieval water mills prove that the design first described by the Roman engineer Vitruvius 2,000 years ago was scarcely modified until the eighteenth century. While a second type of water mill was introduced during the Middle Ages, it did not represent a technological advance, but was a simpler, less powerful mill that was cheaper to build than the more complex Vitruvian mill.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>Worldwide, catches of saltwater fish have dropped as sophisticated techniques used on large ships for finding and catching these fish have resulted in a decline in the fish population. Some policy makers have assumed that \"farming\" fish in saltwater enclosures will compensate for this drop in the supply of fish. On the contrary, it is likely to exacerbate the problem.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g5": {
+   "html": "<p>In the United States from 1900 to 1925, a coalition spearheaded by music teachers and including musicians, journalists, social workers, civic leaders, and women's clubs united to argue that good music could impart tangible moral and mental benefits.<u> This coalition was far from monolithic, however.</u> Although coalition members all used the term \"good music,\" no precise definition was ever devised. While they agreed that the Western classical tradition was the source of good music, they disagreed over whether specific compositions met the standard. Moreover, individual groups often used the coalition's stated goals to advance their own interests. Music teachers used the movement to promote their profession's social status, while women's clubs highlighted links between home and culture partly to enlarge women's role in public life.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g6": {
+   "html": "<p><u>In the United States from 1900 to 1925, a coalition spearheaded by music teachers and including musicians, journalists, social workers, civic leaders, and women's clubs united to argue that good music could impart tangible moral and mental benefits.</u> This coalition was far from monolithic, however. Although coalition members all used the term \"good music,\" no precise definition was ever devised. While they agreed that the Western classical tradition was the source of good music, they disagreed over whether specific compositions met the standard. Moreover, individual groups often used the coalition's stated goals to advance their own interests. Music teachers used the movement to promote their profession's social status, while women's clubs highlighted links between home and culture partly to enlarge women's role in public life.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Motivation is the hardest of all managerial tasks, and it is ______ to expect a single memo, no matter how well crafted, to have much effect on the staff's attitude.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "ingenious",
+     "reasonable",
+     "fanciful",
+     "scrupulous",
+     "radical"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Because motivation is so hard, expecting one memo to change attitudes is unrealistic, so \"fanciful\" fits. \"Reasonable\" and \"ingenious\" would contradict the point.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "In their study of oil degradation in permeable sand, Mohammad Rasheed et al. found that the degradation rates for light oil were (i)______ the degradation rates for heavy oil. This can be attributed to the fact that heavy oil contains a higher carbon number than does light oil, and the biodegradation rate of oil tends to (ii)______ carbon number.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "higher than",
+      "identical to",
+      "contingent on"
+     ],
+     [
+      "exponentially increase with",
+      "be nearly equivalent to",
+      "inversely correlate with"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "Heavy oil has the higher carbon number, and the explanation only works if degradation falls as carbon number rises (inversely correlates), so light oil degraded at a higher rate.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Flaherty understands that biological theories of artistic creation may (i)______ people who cherish the idea that art comes from something other than the action of neurotransmitters, and she spends much time trying to shepherd us through the difficulty of accepting that the mind is actually the brain, a physical organ. She thinks we can (ii)______ this without (iii)______ the more exalted concepts of inspiration, the “inner voice,” and so on. She, too, believes in those things.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "appeal to",
+      "placate",
+      "dismay"
+     ],
+     [
+      "concede",
+      "foresee",
+      "comprehend"
+     ],
+     [
+      "discarding",
+      "affirming",
+      "relying on"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "The theories may dismay believers in non-physical inspiration. She thinks we can concede the brain is physical without discarding the more exalted concepts, since she still believes in them.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "According to the current view, a feature that distinguishes Earth's mantle from its core is that the mantle",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "contains a significant amount of iron",
+     "consists of two distinct layers",
+     "is characterized by enormous pressures",
+     "is characterized by enormous temperatures",
+     "does not have a significant liquid component"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "The passage says the core has a molten outer layer, while the mantle is described as solid. Iron-rich alloys, pressure and temperature are attributed to the core, so only the absence of a liquid component distinguishes the mantle.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "In the passage, Descartes' description of Earth's interior is presented as",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "contradicting previous thinking in a way similar to the current theory",
+     "having been overlooked when the current theory was being developed",
+     "having inspired the creation of the current theory",
+     "anticipating certain aspects of the current theory",
+     "having certain advantages over the current theory"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Descartes described a central fluid nucleus and layered structure, and the passage notes geophysicists still accept a layered Earth, so his account anticipated some features of the current view.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Harper Lee's narration in <i>To Kill a Mockingbird</i> is ______, mixing an adult's and a child's perspective according to no logic other than the immediate exigencies of the plot.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "a paradigm",
+     "a hodgepodge",
+     "a model",
+     "an innovation",
+     "a patchwork",
+     "an embarrassment"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "E"
+    ],
+    "difficulty": 2,
+    "explanation": "Mixing perspectives with no logic but plot convenience describes a jumble: \"hodgepodge\" and \"patchwork\" are the synonymous pair.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Despite the general ______ of Roman archaeological studies toward the major cities and their monuments, archaeology has contributed much to a better understanding of rural developments in Roman territory.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "openness",
+     "indifference",
+     "hostility",
+     "animus",
+     "bias",
+     "orientation"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "E",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "\"Despite\" sets up a contrast: studies tilted toward cities (a bias or orientation) yet still illuminated the countryside. Hostility and animus are too strong and indifference does not fit \"toward\".",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The photocopier, widely adopted in the 1960s, became not merely a vehicle for copying but one for publishing in ______ manner, so that ideas could be circulated without interference from potential censors.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an incendiary",
+     "a clandestine",
+     "an expeditious",
+     "a collaborative",
+     "a cooperative",
+     "a surreptitious"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "Avoiding censors implies secrecy, so \"clandestine\" and \"surreptitious\" are the matching pair.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Egler's prediction in 1947 that the introduction of mangrove trees to the Hawaiian Islands would cause sweeping ecological change was ______: extensive mangrove forests have come to displace many preexisting plant communities.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "accurate",
+     "premature",
+     "prescient",
+     "foresighted",
+     "optimistic",
+     "precipitate"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "The prediction came true, and the two words that mean having foresight are \"prescient\" and \"foresighted\". \"Accurate\" fits but has no synonym among the choices.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "defend a particular argument from its critics",
+     "summarize a particular scholarly theory",
+     "resolve a debate in a particular scholarly field",
+     "present a critique of a particular area of scholarship",
+     "evaluate the evidence used to support an unorthodox view"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Most of the passage lists the ways Watson and Kennedy challenge existing explanations (Smith, Prentice, the maize theory) of plant domestication, which is a critique of a body of scholarship.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g3",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The challenge referred to in the highlighted material pertains primarily to which of the following?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "When maize was first introduced into northern latitudes",
+     "What caused maize to proliferate in northern latitudes",
+     "Whether maize became the primary food crop in northern latitudes after A.D. 900",
+     "Whether maize became well established in northern latitudes prior to A.D. 900",
+     "When farmers in northern latitudes first began to crossbreed different varieties of maize"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The challenged idea is that maize adapted slowly and independently; the authors argue instead that women farmers actively nurtured it. The dispute is over what caused maize to spread.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "It can be inferred from the passage that Watson and Kennedy base their view about women's involvement in plant domestication in the Eastern Woodlands in part on",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "documentation showing that women in the Eastern Woodlands had responsibilities that differed from those of women in other cultures of that time",
+     "an analysis of several small-scale societies in which women were responsible for significant innovations",
+     "evidence that in the Eastern Woodlands plant-food production was considered women's most important responsibility",
+     "documentation showing that small-scale societies did not separate plant domestication from horticulture and plant collecting",
+     "an assumption that those responsible for horticulture and plant collecting would also have been responsible for plant domestication"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "They cite women's primary role in horticulture and plant collecting and treat it as evidence for a role in domestication, which presumes that those responsible for the former would also have handled the latter.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>a</i> &gt; 1",
+    "qa": "<i>a</i> + <span class=\"fr\"><span><i>a</i></span><span><i>a</i> − 1</span></span>",
+    "qb": "<span class=\"fr\"><span><i>a</i><sup>2</sup></span><span><i>a</i> − 1</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Combine Quantity A: <i>a</i> + <i>a</i>/(<i>a</i> − 1) = (<i>a</i>(<i>a</i> − 1) + <i>a</i>)/(<i>a</i> − 1) = <i>a</i><sup>2</sup>/(<i>a</i> − 1), which equals Quantity B for every <i>a</i> &gt; 1.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>y</i> &lt; 0<br><span class=\"fr\"><span><i>y</i></span><span><i>r</i></span></span> = <span class=\"fr\"><span>7</span><span>12</span></span>",
+    "qa": "<i>y</i>",
+    "qb": "<i>r</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Since <i>y</i> &lt; 0 and <i>y</i>/<i>r</i> is positive, <i>r</i> is negative and <i>y</i> = (7/12)<i>r</i>. Multiplying a negative number by 7/12 moves it toward zero, so <i>y</i> &gt; <i>r</i> (for example <i>r</i> = −12 gives <i>y</i> = −7).",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Of the 30 college students taking a certain course, 10 are less than 21 years old and 4 received a score higher than 85 percent on the last test.",
+    "qa": "The number of students who are less than 21 years old and who received a score higher than 85 percent on the last test",
+    "qb": "3",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The overlap can be anywhere from 0 to 4 students (all 4 high scorers could be under 21, or none of them), so it can be less than, equal to, or greater than 3.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The circle shown has center <i>O</i>, and <span class=\"ol\"><i>AC</i></span> and <span class=\"ol\"><i>BD</i></span> are diameters of the circle.",
+    "qa": "The area of triangular region <i>ABC</i>",
+    "qb": "The sum of the areas of the shaded regions",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s03/Q1-04.png",
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Let the radius be <i>r</i>. Triangle <i>ABC</i> has base 2<i>r</i> and height <i>r</i>, so its area is <i>r</i><sup>2</sup>. The shaded regions equal the circle minus square <i>ABCD</i>: π<i>r</i><sup>2</sup> − 2<i>r</i><sup>2</sup> ≈ 1.14<i>r</i><sup>2</sup>, which is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "−6, |−8|, 4, √<span class=\"ol\">19</span>, 7<br>How many of the five numbers shown have the property that the square of the number is 4 more than a multiple of 5?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "One",
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Squares: 36, 64, 16, 19, 49. Those leaving remainder 4 when divided by 5 are 64, 19 and 49 (36 and 16 leave 1). That is three numbers.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "For which of the first five years shown was the total annual per capita consumption of coffee and ice cream combined closest to the annual per capita consumption of poultry?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1920",
+     "1930",
+     "1940",
+     "1950",
+     "1960"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "In 1960 coffee (about 16) plus ice cream (about 18) is about 34, matching poultry at about 34. In the other years the gap is 5 or more pounds.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "The population of the United States was approximately 106 million in 1920 and approximately 249 million in 1990. Based on these population estimates, approximately how many million pounds greater was the total annual consumption of cheese in 1990 than in 1920?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1,000",
+     "2,000",
+     "4,000",
+     "6,000",
+     "8,000"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Cheese was about 24.5 pounds per person in 1990 and about 4 in 1920. 24.5 × 249 ≈ 6,100 and 4 × 106 ≈ 424, a difference of about 5,700, closest to 6,000.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "Let <i>a</i>, <i>b</i>, and <i>c</i> represent the ranges of the annual per capita consumption of fresh vegetables, poultry, and ice cream, respectively, for the eight years shown. Which of the following statements is true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>a</i> &gt; <i>b</i> &gt; <i>c</i>",
+     "<i>a</i> &gt; <i>c</i> &gt; <i>b</i>",
+     "<i>b</i> &gt; <i>a</i> &gt; <i>c</i>",
+     "<i>b</i> &gt; <i>c</i> &gt; <i>a</i>",
+     "<i>c</i> &gt; <i>a</i> &gt; <i>b</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Vegetables range from about 93 to 117 (<i>a</i> ≈ 24), poultry from about 13 to 63 (<i>b</i> ≈ 50), ice cream from about 7.5 to 18 (<i>c</i> ≈ 10). So <i>b</i> &gt; <i>a</i> &gt; <i>c</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A farmer has 4<i>x</i> meters of fencing to enclose a rectangular vegetable garden. Enclosing a garden with which of the following dimensions, in meters, would provide the greatest area for the garden?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>x</i> by <i>x</i>",
+     "(<i>x</i> − 2) by (<i>x</i> + 2)",
+     "0.8<i>x</i> by 1.2<i>x</i>",
+     "0.4<i>x</i> by 1.6<i>x</i>",
+     "It cannot be determined from the information given."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Each option uses the full 4<i>x</i> of fencing (side sum 2<i>x</i>). Areas: <i>x</i><sup>2</sup>, <i>x</i><sup>2</sup> − 4, 0.96<i>x</i><sup>2</sup>, 0.64<i>x</i><sup>2</sup>. The square is largest.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "If the surface area of a cube is 96, what is its volume?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "64",
+    "difficulty": 1,
+    "explanation": "6<i>s</i><sup>2</sup> = 96 gives <i>s</i> = 4, so the volume is 4<sup>3</sup> = 64.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>y</i> = 2<i>x</i> + 3, then which of the following intervals consists of the values of <i>x</i> such that <i>xy</i> &lt; 0?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−<span class=\"fr\"><span>3</span><span>2</span></span> &lt; <i>x</i> &lt; 0",
+     "−<span class=\"fr\"><span>3</span><span>2</span></span> &lt; <i>x</i> &lt; <span class=\"fr\"><span>3</span><span>2</span></span>",
+     "−3 &lt; <i>x</i> &lt; 2",
+     "0 &lt; <i>x</i> &lt; <span class=\"fr\"><span>3</span><span>2</span></span>",
+     "2 &lt; <i>x</i> &lt; 3"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "<i>xy</i> = <i>x</i>(2<i>x</i> + 3) &lt; 0 when the factors have opposite signs, which happens for −3/2 &lt; <i>x</i> &lt; 0.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such values.",
+    "stem": "A furniture store purchased sofas for a wholesale price of $400 each and sold most of them for a retail price of $560 each. In a summer sale, the retail price of the last few sofas was reduced by <i>x</i> dollars, and they were sold at this reduced price. The store's profit from selling the last sofa was more than 15 percent of its wholesale price. Which of the following could be the value of <i>x</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "50",
+     "75",
+     "100",
+     "125"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Profit must exceed 0.15 × 400 = 60, so 560 − <i>x</i> − 400 &gt; 60, giving <i>x</i> &lt; 100. Only 50 and 75 qualify; 100 gives exactly 60, not more.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Any dissent within the company is necessarily ______ because of the overwhelming preponderance of the company president's supporters, who quickly quash all opposition to her policies.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "consequential",
+     "unfettered",
+     "exigent",
+     "ephemeral",
+     "constructive"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Opposition is quickly quashed, so dissent can only be short-lived: ephemeral.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Shark teeth are among the most common of all vertebrate fossils. While the abundance of teeth may (i)______ creatures renowned for their voracious appetites, it contrasts sharply with the (ii)______ of shark skeletons in the fossil record.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "befit",
+      "trivialize",
+      "romanticize"
+     ],
+     [
+      "value",
+      "rarity",
+      "integrity"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 2,
+    "explanation": "Plentiful teeth suit (befit) hungry creatures, but contrast sharply with the rarity of skeletons in the fossil record.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Unlike other anthologies of Asian American literature, this one is organized solely by alphabetical order of the authors' last names rather than along chronological or ethnic lines. While this decision is not explained, it is not in itself (i)______. More troubling is that similarly shrouded in editorial (ii)______ is the question of why these particular writers were selected and others excluded, for which some (iii)______ was clearly employed.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "comprehensible",
+      "distinctive",
+      "problematic"
+     ],
+     [
+      "respectability",
+      "silence",
+      "convention"
+     ],
+     [
+      "detachment",
+      "rationale",
+      "action"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "C",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "The unexplained ordering is not itself problematic; the selection criteria are also shrouded in editorial convention, though some rationale must have been used.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Twice on the cover of <i>Time</i> magazine in the 1930s, the classical conductor inspired (i)______ in the press that magazines now lavish only on pop musicians and television and movie stars. This (ii)______ was accompanied by a backlash from contemporary critics who condemned what they regarded as his mechanical perfection, and by later critics who came to believe that the conductor, by virtue of his success, had established a model for the mass-marketing and commercialization of classical performers, which in turn (iii)______ the decline of serious musical culture in America.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "a concern",
+      "an interest",
+      "a veneration"
+     ],
+     [
+      "judgment",
+      "acclaim",
+      "amazement"
+     ],
+     [
+      "precipitated",
+      "revealed",
+      "emphasized"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Cover treatment shows veneration, the resulting acclaim drew a backlash, and the commercialization model precipitated (helped bring about) the decline.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The passage implies that a similarity of the time before 1840 and the time after that date was that in both periods",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "practices that fish dealers chose to follow had a major impact on the fishing of halibut",
+     "fishers' practices were completely uninfluenced by the size of the populations of their target fish",
+     "many halibut were caught by fishers without ever being brought to market",
+     "cod populations were more seriously affected by fishing than halibut populations were",
+     "most fishers preferred to catch cod, when it was accessible, rather than halibut"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Before 1840 halibut caught with cod were discarded as worthless; after 1840 fishers jettisoned all but the highest-graded fish. In both periods many halibut were caught but never brought to market.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "In the context of the passage, the highlighted sentence serves primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "rule out a possible explanation for the timing of a particular historical event",
+     "identify a historical circumstance that disrupted an otherwise common cycle",
+     "provide a clue that might help to explain an unexpected outcome",
+     "suggest that a pattern that has widely been considered typical is actually somewhat unusual",
+     "identify what triggered a chain of events that has come to seem predictable"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "The shift in consumer demand is what turned halibut into a valuable commodity and started the boom-and-bust sequence the passage calls predictable.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "In the passage, the author is primarily concerned with",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "summarizing a traditional point of view",
+     "comparing two opposing points of view",
+     "refuting an accepted thesis",
+     "resolving an inconsistency between two similar theories",
+     "presenting evidence supporting a new thesis"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The author uses archaeological evidence to cast doubt on the widely held theory that powered milling stimulated medieval economic growth, which is refuting an accepted thesis.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The passage supports which of the following inferences about water mills in Great Britain?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "A greater number of water mills were built during Britain's Roman period than during the Middle Ages.",
+     "More remains have been discovered of water mills that were built during Britain's Roman period than of those that were built during the Middle Ages.",
+     "Water mills did not have a significant effect on economic growth in Great Britain until the eighteenth century.",
+     "The first water mill in Great Britain was built by the Romans approximately 2,000 years ago.",
+     "The Vitruvian water mill was the model for the type of water mill introduced in Great Britain during the eighteenth century."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The passage says archaeological evidence is more substantial for the Roman period than the medieval period, which supports the inference that more Roman mill remains have been found.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The passage suggests which of the following about the historical documentation of water mills in Great Britain?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Historians have had to depend on archaeological evidence to prove that water mills were used in medieval Great Britain.",
+     "Historians have had difficulty documenting when changes in the design of the water mill used in Great Britain took place.",
+     "The best historical documentation of the use of water mills in Great Britain has been provided by records kept by the Romans.",
+     "Historical records document the widespread use of water mills in medieval Great Britain.",
+     "Historical records discredit the theory that powered milling stimulated economic growth in Great Britain."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The first sentence says historians know water mills were common in the medieval period, which implies records document their widespread use then, unlike for the Roman period.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Many types of rocks contain small voids that ______ vibrations: the greater the proportion of a rock's volume that is void, the more gradually vibrations travel through it.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "amplify",
+     "dampen",
+     "generate",
+     "impede",
+     "produce",
+     "conceal"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "More voids slow vibrations as they pass through, so the voids dampen or impede them.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Stannard may be hoping to resurrect Spark's literary reputation with this book, given its ______ praise for her creative talents.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "unctuous",
+     "genuine",
+     "grudging",
+     "reluctant",
+     "unstinting",
+     "generous"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "E",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "A book meant to revive a reputation would offer abundant praise: \"unstinting\" and \"generous\" match. Grudging and reluctant are opposite in sense.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "His lackadaisical approach to this project belies his well-known reputation for ______.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "skill",
+     "assiduousness",
+     "industry",
+     "intelligence",
+     "facility",
+     "innovation"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "A lackadaisical (careless, lazy) approach contradicts a reputation for diligence: \"assiduousness\" and \"industry\".",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, provides evidence tending to support the judgment made about exacerbating the problem?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It is common to catch wild saltwater fish and use them as feed for farmed fish.",
+     "The survival rate of young fish is higher in fish farms than it is in the open ocean.",
+     "As the world fish catch diminishes, one consequence is that smaller fish are taken before they have had an opportunity to reproduce.",
+     "Fewer hours of labor are required on fish farms than on large fishing vessels to bring the same amount of fish to market.",
+     "Not all kinds of fish that are caught in the open sea can be successfully raised on fish farms."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "If farmed fish are fed with wild-caught fish, farming increases the pressure on wild populations, supporting the claim that it worsens the problem.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g5",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The author's conclusion in the highlighted sentence is based in part upon evidence that the coalition",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "was composed of a diverse assemblage of professional groups",
+     "was unable to agree on whether \"good music\" could impart tangible moral and mental benefits",
+     "did not universally accept the term \"good music\" as a way of describing music that could impart certain benefits",
+     "did not always agree on whether certain pieces of Western classical music were \"good music\"",
+     "set unreasonably high standards for what qualified as \"good music\""
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The conclusion that the coalition was not monolithic rests on stated evidence: members disagreed over whether specific compositions met the standard of good music.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g6",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "It can be inferred from the passage that all of the groups mentioned in the highlighted sentence would have agreed with which of the following statements concerning \"good music\"?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "By definition, a musical composition that derives from the Western classical tradition is \"good music.\"",
+     "Certain types of music do not provide the tangible moral and mental benefits of \"good music.\"",
+     "Music from within the Western classical tradition is not the only type of music worthy of the appellation \"good music.\"",
+     "Only classical music written before 1900 is appropriate for inclusion in any definition of \"good music.\"",
+     "The role of women in public life can be enhanced through the performance and promotion of \"good music.\""
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 4,
+    "explanation": "All the groups united on the claim that good music imparts tangible moral and mental benefits, which implies that some music does not provide those benefits.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "2<sup>73</sup>",
+    "qb": "(16)<sup>18</sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "16<sup>18</sup> = (2<sup>4</sup>)<sup>18</sup> = 2<sup>72</sup>, which is less than 2<sup>73</sup>.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A certain sequence of numbers has <i>n</i> terms, where <i>n</i> is an integer greater than 1. The first term in the sequence is 5, and each term after the first is 2 greater than the preceding term.",
+    "qa": "The sum of the first term and the last term in the sequence",
+    "qb": "2<i>n</i> + 8",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The last term is 5 + 2(<i>n</i> − 1) = 2<i>n</i> + 3, so the sum of the first and last terms is 2<i>n</i> + 8, equal to Quantity B.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the rectangular coordinate system, point (<i>x</i>, <i>y</i>) is equidistant from points (3, 3) and (7, 3).",
+    "qa": "<i>y</i>",
+    "qb": "3",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Equidistance from two points with the same <i>y</i>-coordinate only forces <i>x</i> = 5 (the perpendicular bisector is a vertical line), so <i>y</i> can be any value.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The perimeter of a certain flat rectangular field in County X is greater than the perimeter of a certain flat rectangular field in County Y.",
+    "qa": "The area of the field in County X",
+    "qb": "The area of the field in County Y",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Perimeter does not determine area. A long thin field with a large perimeter can have a smaller area than a compact field with a smaller perimeter, and vice versa.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A certain experiment has exactly two mutually exclusive outcomes with probabilities <i>p</i> and 2<i>p</i>, respectively.",
+    "qa": "<i>p</i>",
+    "qb": "1 − <i>p</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The probabilities sum to 1: <i>p</i> + 2<i>p</i> = 1, so <i>p</i> = 1/3 and 1 − <i>p</i> = 2/3, which is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A square region has a diagonal of length 10. The area of the square region is",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "20",
+     "28",
+     "50",
+     "100",
+     "141"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 1,
+    "explanation": "Area of a square = (diagonal)<sup>2</sup>/2 = 100/2 = 50.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In a normal distribution approximately 95 percent of the data are within 2 standard deviations of the mean. Which of the following is closest to the percent of the data that are more than 2 standard deviations above the mean?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2%",
+     "5%",
+     "10%",
+     "48%",
+     "87%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "About 5% lies outside ±2 standard deviations, split evenly between the two tails, so about 2.5% is above, closest to 2%.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A beaker contained 6 grams of a solution that was 12 percent acid and 88 percent water, by weight. After some water was added to the beaker, the resulting solution was 10 percent acid, by weight. How many grams of water were added to the beaker?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0.12",
+     "0.2",
+     "1",
+     "1.2",
+     "7.2"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Acid is 0.12 × 6 = 0.72 g. For 10 percent, total weight = 0.72/0.10 = 7.2 g, so 7.2 − 6 = 1.2 g of water was added.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>r</i> and <i>s</i> are integers such that 2 ≤ <i>r</i> &lt; <i>s</i> ≤ 7, what is the greatest possible value of <span class=\"fr\"><span><i>r</i> + <i>s</i></span><span><i>rs</i></span></span>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>14</span><span>49</span></span>",
+     "<span class=\"fr\"><span>13</span><span>42</span></span>",
+     "<span class=\"fr\"><span>9</span><span>14</span></span>",
+     "<span class=\"fr\"><span>5</span><span>6</span></span>",
+     "1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "(<i>r</i> + <i>s</i>)/<i>rs</i> = 1/<i>r</i> + 1/<i>s</i>, which is largest for the smallest values, <i>r</i> = 2 and <i>s</i> = 3: 1/2 + 1/3 = 5/6.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Machines A and B each assembled 3,000 metal clips in 15 hours and 12 hours, respectively, working alone at their constant rates. On Monday, working simultaneously at their respective constant rates, the two machines assembled a total of <i>n</i> clips in <i>x</i> hours. The next day, machine A was modified so that its constant rate decreased by 25 percent. If the two machines worked simultaneously at their respective constant rates for <i>x</i> hours after the modification of machine A, then the total number of clips that they assembled in <i>x</i> hours was approximately what percent less than <i>n</i> was the day before?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "6%",
+     "11%",
+     "16%",
+     "20%",
+     "25%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Rates: A = 200 and B = 250 clips per hour, total 450. After the change A = 150, total 400. The decrease is 50/450 ≈ 11%.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": "Q2-g1",
+    "dir": null,
+    "stem": "The table above shows the predicted high temperatures, in degrees Fahrenheit, for two weeks in City <i>X</i>. Based on the information given, which of the following changes to the temperatures would cause a change in the median of the temperatures for the two-week period?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Interchanging the temperatures for Wednesday of week 1 and Thursday of week 1",
+     "Interchanging the temperatures for Wednesday of week 1 and Wednesday of week 2",
+     "Changing the temperature for Wednesday of week 1 to be equal to the temperature for Wednesday of week 2",
+     "Changing the temperature for Sunday of week 1 to be equal to the temperature for Tuesday of week 2",
+     "Changing the temperature for Saturday of week 2 to be equal to the temperature for Friday of week 1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Sorted, the 14 values have 7th and 8th both equal to 58, so the median is 58. Setting Saturday of week 2 (58) to 53 makes the 7th value 57 and the median 57.5. The other changes leave the middle two values at 58.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": "Q2-g2",
+    "dir": "Indicate all such values.",
+    "stem": "The table above shows the prices of three brands of bread and the corresponding numbers of loaves sold yesterday at a local market. If the average (arithmetic mean) price per loaf of all the loaves sold yesterday was greater than $2.50, which of the following could be the value of <i>n</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "7",
+     "9",
+     "11",
+     "13",
+     "15"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Total cost = 48 + 2<i>n</i> + 8 = 56 + 2<i>n</i> over 20 + <i>n</i> loaves. Requiring more than 2.50: 56 + 2<i>n</i> &gt; 50 + 2.5<i>n</i>, so <i>n</i> &lt; 12. The values 7, 9 and 11 work.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "<span class=\"fr\"><span>51! − 50!</span><span>50! − 49!</span></span> =",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1",
+     "<span class=\"fr\"><span>51</span><span>49</span></span>",
+     "<span class=\"fr\"><span>51</span><span>50</span></span>",
+     "<span class=\"fr\"><span>(50)(50)</span><span>49</span></span>",
+     "<span class=\"fr\"><span>(50)(50)</span><span>(49)(49)</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "51! − 50! = 50!(51 − 1) = 50 · 50! and 50! − 49! = 49!(50 − 1) = 49 · 49!. The ratio is 50 · 50!/(49 · 49!) = 50 · 50/49.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In 2014 the price of one share of a certain stock increased by 20 percent from January 1 to February 1, decreased by <i>n</i> percent from February 1 to March 1, and increased by 25 percent from March 1 to April 1. If the price of one share of the stock increased by 5 percent from January 1 to April 1 in 2014, what is the value of <i>n</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "30",
+    "difficulty": 3,
+    "explanation": "1.20 × (1 − <i>n</i>/100) × 1.25 = 1.05, so 1 − <i>n</i>/100 = 0.70 and <i>n</i> = 30.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "If the sum of two numbers is 9, what is the greatest possible value of the product of the two numbers?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "20.25",
+    "difficulty": 2,
+    "explanation": "For a fixed sum, the product is greatest when the numbers are equal: 4.5 × 4.5 = 20.25.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Source order: Section 2 = Quant (Q1), Section 3 = Verbal (V1), Section 4 = Quant (Q2), Section 5 = Verbal (V2). All quant keys match my own solutions; no key disagreements found.",
+  "Source typo: V2 Q7-9 passage direction line reads 'Questions 7 and 9'; transcribed as 'Questions 7 to 9'.",
+  "Highlighted sentences (V1 Q11, V2 Q6, Q14, Q15) are marked with <u> inside separate stimulus entries because the highlight differs by question."
+ ]
+}

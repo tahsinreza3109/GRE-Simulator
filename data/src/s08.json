@@ -1,0 +1,1261 @@
+{
+ "set": 8,
+ "awa": {
+  "prompt": "<p>Claim: In any situation, the best way to persuade other people is to present them with facts and statistics rather than with emotional arguments.</p><p>Reason: Facts are objective, so they are more persuasive than subjective appeals.</p>",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "V1",
+  "Q1",
+  "V2",
+  "Q2"
+ ],
+ "stimuli": {
+  "V1-g1": {
+   "html": "<p>Widespread recognition for cookbook author Najmieh Batmanglij came belatedly. Some offer her writing’s encyclopedic breadth as a reason: the perceived intimidation factor of her books, and particularly <i>Food of Life</i> (1986), may have prevented immediate adoption of her work among casual cooks. Yet there are more complicated factors at play. Batmanglij wasn’t writing for a general American audience, at least not initially, but for fellow Iranian exiles. She also made political expression central to her work, a daring choice considering many consumers see cooking as an anodyne, apolitical leisure activity. She began writing to salvage a national identity that she saw as threatened by the Iranian Revolution (1978–1979). In her new, and sometimes unwelcoming, American home, Batmanglij chose to rebuild that identity through food.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Historically, more cold-adapted antelope species originating in Eurasia have migrated into Africa, where the climate is generally warmer, than have warm-adapted African species into Eurasia. A likely explanation for this involves the fact that intercontinental migrations require both a land bridge connecting the two continents and suitable habitat both on and across that land bridge. During periods of climatic cooling, such as the various ice ages, the land bridge is open for a long time (because sea level remains low) and is usable by cold-adapted species because cool habitats then extend across it. Thus during cooling most migrants would be expected to travel toward Africa, which is near the equator, since this is the direction dictated by habitat changes on a cooling Earth. In contrast, when the Earth is warm, the land bridge is reduced or gone because sea level is relatively high then. Only during the short lag between onset of global temperature change and sea level response can warm-adapted species migrate from the equator toward higher latitudes.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q1-g1": {
+   "html": "<p><b>Number of Motor Vehicles Owned by a Random Sample of 900 Families</b></p><table class=\"dt\"><tr><th>Number of Motor Vehicles Owned</th><th>Number of Families</th></tr><tr><td>At least 1</td><td>900</td></tr><tr><td>At least 2</td><td>610</td></tr><tr><td>At least 3</td><td>250</td></tr><tr><td>More than 3</td><td>75</td></tr></table>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>Why does so much of our coal and petroleum date from the Carboniferous period? The orthodox view is that Carboniferous swamps provided optimal conditions for fossil fuel formation. After the Carboniferous, the world became drier, and conditions became less favorable. But is that all there is to it? Forests didn’t disappear after the Carboniferous. If anything, there were even more trees, growing ever more widely at higher elevations, and growing to greater heights over the Mesozoic and Cenozoic. After the Carboniferous, the continents may have been drier inland, but they still had lots of streams, rivers, and coastal wetlands. Trees from dry highlands could easily have washed into rivers and accumulated in lowland marshes. Something other than a change in climate must have occurred.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>For two decades after the Civil War, the political cartoons of Thomas Nast remained the most recognizable visual feature of <i>Harper’s Weekly</i>, at the time one of the most widely circulated magazines in the United States. But despite his considerable fame, his dominance over the pictorial content of a successful periodical, and his unprecedented salary among American illustrators, Nast often felt beleaguered and disgruntled at <i>Harper’s Weekly</i>. At the end of 1886, after nearly quitting on several earlier occasions, he declined to renew his contract with his publishers. Writers on Nast have commonly blamed his dissatisfaction and waning influence at the firm upon political feuding with the management, allegedly an increasingly conservative group reluctant to tolerate Nast’s radical, reformist views. But this ubiquitous explanation greatly exaggerates any such political rift while ignoring a crucial shift in cultural attitudes towards heightened civility in mainstream journalism that did far more to fuel resentments between the artist and his editorial board. Nast’s alienation from his longtime employer stemmed less from divergent political goals and more from differing approaches to the niceties of political debate, most notably his failure to adapt his distinctly violent cartoons to standards of decorum embraced by his publishing house during the 1870s.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Use of conventional flu medications remains common. However, in recent years, use of Sabocin, a nonconventional herbal remedy for the flu, has increased. Sabocin’s effectiveness relative to conventional medications is unproven, but it is clear Sabocin is less likely to cause unpleasant side effects: Only 35 percent of people who have used Sabocin recall an unpleasant side effect, whereas 55 percent of those people recall having experienced an unpleasant side effect when they took conventional flu medication.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>Isobel Grundy rightly argues that in researching pre-nineteenth-century women’s historical writing, scholars must define history broadly and include historical fiction, biography, court memoirs, and family history. Grundy also believes that these writings provide “a history of a whole female culture,” while embodying a pre-nineteenth-century “feminine” relationship to history. On this point, I am skeptical, as I do not believe there was a characteristic women’s relationship to history. Instead, my research suggests that pre-nineteenth-century British women writers’ engagement with historical discourse depended on such things as their political commitments and class affiliations and their perceptions of developing historical genres and markets. We must give sufficient attention to the myriad individual authors and texts before generalizing widely about women writers’ engagements with history.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The video game company claims that it is in the entertainment business, which implies accessibility and ease but also suggests ______, and thus does a disservice to those who play video games: you take in entertainment but you actively participate in play.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "luxury",
+     "pleasure",
+     "banality",
+     "passivity",
+     "shoddiness"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The colon contrasts taking in entertainment with actively participating in play. “Entertainment” therefore suggests passivity, the opposite of active play.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Because scientific breakthroughs tend to occur when a prevailing theory’s predictions start to fail, scientists sometimes find it (i)______ when a theory persists—as the standard model of particle physics has done—in making (ii)______ predictions.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "productive",
+      "frustrating",
+      "surprising"
+     ],
+     [
+      "bold",
+      "abstract",
+      "correct"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Breakthroughs come from failing predictions, so a theory that keeps predicting correctly leaves scientists with little to work with: frustrating, and the predictions it makes are correct.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The author of the study of the world’s best-selling but critically disparaged painter would no doubt say that the size of the artist’s reputation (i)______ the book on sociological grounds, and the author would also no doubt argue that critics are wrong to (ii)______ middlebrow tastes. But there is a large dose of reverse snobbery threaded through the book, with its repeated claim that the painter’s schmaltzy popular works are (iii)______ the masterpieces in museums.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "precludes",
+      "diminishes",
+      "justifies"
+     ],
+     [
+      "mimic",
+      "countenance",
+      "overlook"
+     ],
+     [
+      "rarely inspired by",
+      "mostly inferior to",
+      "often the equal of"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "C",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The “But” signals the book’s reverse snobbery: it justifies studying a popular painter, argues critics should not overlook middlebrow tastes, and claims the kitsch is often the equal of museum masterpieces.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "The passage suggests that the centrality of politics in Batmanglij’s writings",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "may initially have alienated some cookbook audiences",
+     "was belatedly recognized as a defining feature of her work",
+     "accounted for the popularity of her works among Iranian Americans",
+     "explains some differences in her reception in the United States and in other countries",
+     "represented an attempt to forge a new direction for cookbook writers"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The passage calls political expression a “daring choice” because many consumers see cooking as apolitical, and says her recognition came belatedly, so the politics may have put off some audiences.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "In the context in which it appears, “anodyne” most clearly means",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "inconspicuous",
+     "benign",
+     "traditional",
+     "salubrious",
+     "unifying"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Cooking is seen as an anodyne, apolitical activity: harmless and inoffensive, so benign.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In the eighteenth and nineteenth centuries, Native American nations were hardly ______ entities: they waxed and waned, with some gaining power and others losing it.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "authoritarian",
+     "static",
+     "cohesive",
+     "fragile",
+     "unvarying",
+     "despotic"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "E"
+    ],
+    "difficulty": 2,
+    "explanation": "Nations that waxed and waned were not unchanging, so static and unvarying fit and give alike meanings.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "______ the idea that attention is a limited resource, scientists have repeatedly observed that drivers using mobile phones are slower to react and more apt to miss important details than are drivers focused solely on the road.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Extending",
+     "Bolstering",
+     "Obscuring",
+     "Buttressing",
+     "Eclipsing",
+     "Complicating"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "The observations support the idea of limited attention, so bolstering and buttressing are the synonyms that fit.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Epidemiological studies have found that occasional tea drinkers, and those who avoid tea altogether, do not reap the benefits of lowered risk of heart attack that those who ______ the brew do.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "eschew",
+     "appreciate",
+     "sip",
+     "forswear",
+     "swill",
+     "guzzle"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "E",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Occasional drinkers and abstainers miss the benefit, so it must belong to heavy drinkers: swill and guzzle.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Using elaborate costumes and lighting, dancer Loie Fuller transformed herself multiple times during a performance, thereby emphasizing the ______ of character.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "fluidity",
+     "honesty",
+     "universality",
+     "sincerity",
+     "complexity",
+     "mutability"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Transforming oneself repeatedly emphasizes that character is changeable: fluidity and mutability.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "According to the passage, which of the following is true of an Eurasia-Africa land bridge during ice ages?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It offers suitable habitats for cold-adapted species of antelope.",
+     "It encourages migration from Africa to Eurasia of cold-adapted species of antelope.",
+     "It allows the survival of warm-adapted species of antelope that might otherwise become extinct.",
+     "It is more likely to exist early in an ice age than later in an ice age.",
+     "The habitats it offers change more quickly than do those offered by land bridges during other periods."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The passage says the bridge is open during cooling and usable by cold-adapted species because cool habitats extend across it.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "According to the passage, which of the following best accounts for the apparent bias in antelope-migration direction?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Warm-adapted antelope species are rarely able to tolerate cool habitats, whereas cold-adapted antelope species usually can tolerate warm habitats.",
+     "During global warming periods, land bridges, when present, lack habitats suitable for sustaining warm-adapted antelope species.",
+     "Under most climatic conditions, Africa offers a larger number of suitable antelope habitats than does Eurasia.",
+     "Many more species of antelope have originated in Eurasia than have originated in Africa.",
+     "Land bridges are more likely to exist when climate change favors migration to warmer climates than when climate change favors migration to cooler climates."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The bridge is open for long during cooling, when migration is toward warmer Africa, and mostly gone during warm periods when migration would go toward cooler latitudes.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "It can be inferred that if the explanation offered in the passage for the apparent bias in antelope-migration direction is correct, which of the following should be observed in the Eurasian fossil record?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Fossils of native cold-adapted antelope species would not appear in geologic strata associated with the onset of periods during which global temperature rose.",
+     "The numbers of both warm-adapted and cold-adapted antelope species represented in that record would be relatively stable only during periods of falling global temperatures.",
+     "The earliest fossils of African-origin species of antelope would appear only in those geological strata associated with the onset of periods during which global temperature rose.",
+     "The number of African-origin species of antelope represented in that record during certain periods would exceed the number of native species of antelope.",
+     "The number of African-origin species of antelope represented in that record during cooling periods would be higher than the number represented during warming periods."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 4,
+    "explanation": "Warm-adapted African species can cross only during the brief lag after warming begins, so their earliest Eurasian fossils should lie in strata from the onset of warming.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<p><i>x</i> &gt; 0</p><p><i>N</i> is <span class=\"fr\"><span>4</span><span>5</span></span> of <i>x</i>.</p>",
+    "qa": "(<i>N</i>)(1 + <span class=\"fr\"><span>1</span><span>5</span></span>)",
+    "qb": "<i>x</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 1,
+    "explanation": "<i>N</i> = <span class=\"fr\"><span>4</span><span>5</span></span><i>x</i>, so Quantity A = <span class=\"fr\"><span>4</span><span>5</span></span><i>x</i> × <span class=\"fr\"><span>6</span><span>5</span></span> = <span class=\"fr\"><span>24</span><span>25</span></span><i>x</i>, which is less than <i>x</i> because <i>x</i> &gt; 0.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A student’s 3 quiz scores were <i>x</i>, 85, and <i>y</i>, where <i>x</i> &lt; 85 &lt; <i>y</i>.",
+    "qa": "The student’s arithmetic mean score for the 3 quizzes",
+    "qb": "<span class=\"fr\"><span><i>x</i> + <i>y</i></span><span>2</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Quantity A is (<i>x</i> + 85 + <i>y</i>)/3 and Quantity B is (<i>x</i> + <i>y</i>)/2. With <i>x</i> = 84, <i>y</i> = 86 both equal 85; with <i>x</i> = 1, <i>y</i> = 86 A is greater; with <i>x</i> = 84, <i>y</i> = 1000 B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The perimeter of <i>ABCD</i>",
+    "qb": "The sum of the lengths of diagonals <i>AC</i> and <i>BD</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s08/Q1-03.png",
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "By the triangle inequality, AB + BC &gt; AC and CD + DA &gt; AC, so the perimeter exceeds 2·AC; likewise it exceeds 2·BD. Hence the perimeter exceeds AC + BD.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<p><i>x</i> &gt; 0</p><p><i>x</i> is 110 percent of <i>y</i>.</p>",
+    "qa": "<span class=\"fr\"><span>1</span><span>2</span></span><i>x</i>",
+    "qb": "<span class=\"fr\"><span>11</span><span>20</span></span><i>y</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "<i>x</i> = 1.1<i>y</i>, so <span class=\"fr\"><span>1</span><span>2</span></span><i>x</i> = 0.55<i>y</i> = <span class=\"fr\"><span>11</span><span>20</span></span><i>y</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The operation ◊ is defined by <i>a</i> ◊ <i>b</i> = −(<i>a</i><sup>2<i>b</i></sup>) for all nonzero integers <i>a</i> and <i>b</i>. Which of the following is equal to 3 ◊ (−2)?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−81",
+     "−<span class=\"fr\"><span>1</span><span>9</span></span>",
+     "−<span class=\"fr\"><span>1</span><span>81</span></span>",
+     "<span class=\"fr\"><span>1</span><span>81</span></span>",
+     "9"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "3 ◊ (−2) = −(3<sup>−4</sup>) = −<span class=\"fr\"><span>1</span><span>81</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "Approximately what percent of the families in the sample own more than 3 motor vehicles?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2.8%",
+     "3.5%",
+     "4.2%",
+     "8.3%",
+     "27.5%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 1,
+    "explanation": "75 of 900 families own more than 3 vehicles: 75/900 ≈ 8.3%.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "How many of the families own exactly 2 motor vehicles?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "610",
+     "360",
+     "285",
+     "250",
+     "175"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Exactly 2 = (at least 2) − (at least 3) = 610 − 250 = 360.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "If a family were selected at random from the survey sample, what is the probability that the family would own more than 2 motor vehicles?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>5</span><span>18</span></span>",
+     "<span class=\"fr\"><span>13</span><span>36</span></span>",
+     "<span class=\"fr\"><span>2</span><span>5</span></span>",
+     "<span class=\"fr\"><span>3</span><span>5</span></span>",
+     "<span class=\"fr\"><span>61</span><span>90</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "More than 2 means at least 3: 250 of 900 families, so 250/900 = <span class=\"fr\"><span>5</span><span>18</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>n</i> &gt; 10,000, the value of which of the following expressions is closest to 3?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>3<sup><i>n</i></sup></span></span>",
+     "<span class=\"fr\"><span>3</span><span>3<sup><i>n</i></sup></span></span>",
+     "<span class=\"fr\"><span><i>n</i></span><span>3<sup><i>n</i></sup></span></span>",
+     "3 − <span class=\"fr\"><span>1</span><span>3<sup><i>n</i></sup></span></span>",
+     "3 + <span class=\"fr\"><span><i>n</i></span><span>3<sup><i>n</i></sup></span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The first three are near 0. Since 1/3<sup><i>n</i></sup> is smaller than <i>n</i>/3<sup><i>n</i></sup> for <i>n</i> &gt; 1, 3 − 1/3<sup><i>n</i></sup> is closer to 3 than 3 + <i>n</i>/3<sup><i>n</i></sup>.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such times.",
+    "stem": "A cannonball is launched into the air. The function <i>h</i>(<i>t</i>) = −16<i>t</i><sup>2</sup> + 192<i>t</i> + 153 models the height <i>h</i>(<i>t</i>), in feet, of the cannonball <i>t</i> seconds after it is launched. For which of the following values of <i>t</i> was the cannonball 288 feet above the ground?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>3</span><span>4</span></span>",
+     "<span class=\"fr\"><span>45</span><span>4</span></span>",
+     "<span class=\"fr\"><span>51</span><span>4</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Set −16<i>t</i><sup>2</sup> + 192<i>t</i> + 153 = 288, so 16<i>t</i><sup>2</sup> − 192<i>t</i> + 135 = 0. The discriminant is 36,864 − 8,640 = 28,224 = 168<sup>2</sup>, giving <i>t</i> = (192 ± 168)/32 = <span class=\"fr\"><span>3</span><span>4</span></span> or <span class=\"fr\"><span>45</span><span>4</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If a rectangular room has length 20 meters, width 10 meters, and height 4 meters, then the volume of the room is how many cubic centimeters?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "80,000",
+     "800,000",
+     "8,000,000",
+     "80,000,000",
+     "800,000,000"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "Volume = 20 × 10 × 4 = 800 m³, and 1 m³ = 1,000,000 cm³, so 800,000,000 cm³.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "The figure shows three circles, <i>A</i>, <i>B</i>, and <i>C</i>, that are tangent to each other. The area of circle <i>A</i> is equal to <span class=\"fr\"><span>1</span><span>16</span></span> of the area of circle <i>B</i>. The circumference of circle <i>C</i> is equal to the sum of the circumferences of circle <i>A</i> and circle <i>B</i>. If circle <i>C</i> has an area of 100π, what is the radius of circle <i>A</i>?<br>Radius of circle <i>A</i>:",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s08/Q1-12.png",
+    "answer": "2",
+    "difficulty": 3,
+    "explanation": "Let <i>A</i> have radius <i>r</i>. Area ratio 1/16 gives <i>B</i> radius 4<i>r</i>. Circumference of <i>C</i> equals the sum, so its radius is 5<i>r</i>. Area 100π means radius 10, so <i>r</i> = 2.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "While the author is determined to set straight some distorted views about education and public policy, she is not ______: she presents many alternative views for readers to consider.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "conservative",
+     "condescending",
+     "ostentatious",
+     "prescriptive",
+     "sophisticated"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The colon says she presents alternatives rather than dictating, so she is not prescriptive.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Accustomed to the author’s ponderous prose, readers will likely be startled by the ______ that characterizes his new work.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "prolixity",
+     "jocularity",
+     "abstruseness",
+     "predictability",
+     "pessimism"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Ponderous prose sets up a contrast; readers would be startled by lightness, so jocularity.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "(i)______ different insect species doesn’t always require (ii)______. For example, one aphid species, <i>Hayhurstia atriplicis</i>, feeds on the leaves of the <i>Chenopodium album</i> plant, whereas the other aphid, <i>Pemphigus betae</i>, feeds underground on its roots. The leaf feeder causes a severe reduction in root biomass; as a result, Pemphigus is often completely eliminated.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "Variation within",
+      "Interaction between",
+      "Observation of"
+     ],
+     [
+      "a stable environment",
+      "positive feedback",
+      "immediate contact"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The example shows two species that never touch yet affect each other through the plant: interaction between species does not always require immediate contact.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "In the (i)______ world of the pioneering Walker Art Center, artful provocation is (ii)______ blockbuster entertainment, the (iii)______ is privileged over the tried-and-true, and willful insouciance is cultivated about the market forces that rein in the creativity of most big museum establishments.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "contrarian",
+      "somber",
+      "hidebound"
+     ],
+     [
+      "overshadowed by",
+      "preferred to",
+      "supported by"
+     ],
+     [
+      "predictable",
+      "experimental",
+      "popular"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "The Walker is described as a contrarian world where provocation is preferred to blockbuster entertainment and the experimental is privileged over the tried-and-true.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "In the passage, the author is questioning the prevailing view regarding",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "how coal and petroleum form",
+     "where most of Earth’s coal and petroleum formed",
+     "what the optimal conditions for fossil fuel formation are",
+     "the reason that coal and petroleum formed when they did",
+     "how much coal and petroleum formed during the Carboniferous period"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The opening question asks why so much coal and petroleum dates from the Carboniferous, and the author doubts the orthodox climate explanation of that timing.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rcm",
+    "stim": "V2-g1",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "The author would probably agree with which of the following statements about climatic conditions in the Carboniferous period?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "There appears to be less continuity than has been thought between the climatic conditions that prevailed during the Carboniferous period and those that followed.",
+     "Climatic conditions alone do not explain the extent of fossil fuel formation in the Carboniferous.",
+     "The climatic conditions that prevailed during the Carboniferous were somewhat less conducive to fossil fuel formation than scientists tend to think."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The author ends by saying something other than climate change must have occurred (B) and argues that post-Carboniferous conditions were not much less favorable, so Carboniferous conditions were not special in the way assumed (C). A is not supported.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The passage suggests which of the following about the “shift in cultural attitudes”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It created pressure on <i>Harper’s Weekly</i> to modify its hiring policies.",
+     "It contributed significantly to Nast’s feelings of discontent with <i>Harper’s Weekly</i>.",
+     "It resulted in part from public reaction to certain aspects of Nast’s cartoons.",
+     "It may have been less widespread than the editors of <i>Harper’s Weekly</i> thought it was.",
+     "It is less directly related to Nast’s dominance at <i>Harper’s Weekly</i> than is often believed."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The author says the shift toward civility did far more to fuel resentments between Nast and his editors than political disagreements did.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The author would most likely agree with which of the following statements about the “writers on Nast”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They established a once-dominant view of Nast’s political cartoons that has now been rejected by most scholars.",
+     "They might have developed a more accurate understanding of Nast’s relationship with <i>Harper’s Weekly</i> if they had analyzed the content of Nast’s cartoons more carefully.",
+     "For the most part, they have not sufficiently considered the effect of larger social changes on the way in which Nast’s cartoons were perceived.",
+     "Many of them have misrepresented Nast’s reasons for leaving <i>Harper’s Weekly</i>, largely because they have misunderstood the true nature of Nast’s political views.",
+     "In general, they have correctly characterized the sources of conflict between Nast and his editors at <i>Harper’s Weekly</i> but have failed to describe accurately how the conflict developed."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The author faults the writers for blaming political feuding while ignoring the shift in cultural attitudes toward civility that made Nast’s violent cartoons unwelcome.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The author mentions Nast’s dominance over the pictorial content of <i>Harper’s Weekly</i> primarily in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "cite a factor that puts into perspective Nast’s feelings about working for <i>Harper’s Weekly</i>",
+     "explain why the editors of <i>Harper’s Weekly</i> became unhappy with Nast’s cartoons",
+     "support the argument that Nast was an influential figure in American publishing after the Civil War",
+     "help refute a claim about Nast’s relationship with the editorial board of <i>Harper’s Weekly</i>",
+     "suggest that the style of Nast’s cartoons was less extreme than is sometimes claimed"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The dominance is listed among Nast’s successes (“But despite...”) to set off his unexpected discontent at the magazine.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "One of the incongruities of modern industry, according to Reck and Graedel, is that we manufacture modern products with the most sophisticated technologies available yet generally adopt relatively ______ approaches to recycling them.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "economical",
+     "basic",
+     "crude",
+     "conventional",
+     "inefficient",
+     "inexpensive"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "The incongruity is sophisticated manufacturing paired with unsophisticated recycling: basic and crude.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Astute and incisive, the essayist’s work was nevertheless civil and polite: the essayist either had no gift of ______ or else never felt any.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "vitriol",
+     "clairvoyance",
+     "theatricality",
+     "prescience",
+     "mimicry",
+     "obloquy"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 4,
+    "explanation": "The work was incisive yet civil, so the essayist lacked, or never felt, the gift of abuse: vitriol and obloquy.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In the nineteenth century, the dish known as lobster Newburg was sometimes associated with the culinary accessory known as the chafing dish, but Welsh rarebit was considered the truly ______ chafing dish recipe.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "indigenous",
+     "sumptuous",
+     "ubiquitous",
+     "paradigmatic",
+     "newfangled",
+     "archetypal"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "F"
+    ],
+    "difficulty": 4,
+    "explanation": "Welsh rarebit was the model chafing dish recipe, so paradigmatic and archetypal.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most seriously weakens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Sabocin is not the most popular nonconventional herbal remedy for the flu.",
+     "Most people with the flu will recover within a week even if they do not take any sort of remedy.",
+     "People who have experienced unpleasant side effects from a conventional flu medication are more likely to try Sabocin.",
+     "The makers of Sabocin do not manufacture any conventional flu medication.",
+     "Any particular case of the flu tends to be medicated with either conventional flu medications or nonconventional remedies, but not with both."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Keyed answer A, as listed in the answer key. Choice A concerns only Sabocin’s popularity relative to other herbal remedies, so it does not clearly bear on the side-effect comparison; see the key note.",
+    "keyNote": "The key lists A, which looks irrelevant to the side-effect comparison. No choice cleanly weakens the argument as transcribed (C is the best alternative candidate), so the key answer is kept; the item may be misrecalled."
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The passage implies that its author would agree with which of the following statements about “historical fiction, biography, court memoirs, and family history”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "These genres had their origins primarily among pre-nineteenth-century British women writers.",
+     "These genres were probably more reflective of women’s views in pre-nineteenth-century Britain than they were in later periods.",
+     "These genres can help scholars develop a comprehensive view of British women’s historical writing.",
+     "These genres have generally been regarded by scholars as more reliable sources of information about pre-nineteenth-century women than have other genres of historical writing.",
+     "These genres are remarkably homogeneous in the way they represent the lives of pre-nineteenth-century women in Britain."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The author agrees that scholars must define history broadly and include these genres, and wants attention to many individual authors and texts, so they help build a comprehensive view.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "Which of the following describes a difference between the author and Grundy regarding British women writers’ engagement with historical discourse?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The author thinks the engagement was determined primarily in response to developing literary markets; Grundy thinks it had little to do with such markets.",
+     "The author believes the engagement is reflected in numerous genres; Grundy thinks that one genre is specifically feminine.",
+     "The author emphasizes the heterogeneity of factors that influenced the engagement; Grundy suggests that the engagement was unified by one particular factor.",
+     "The author thinks the engagement was limited to women in certain social classes; Grundy thinks it was common to all classes.",
+     "The author believes the engagement was just beginning in the late 1700s; Grundy thinks it reached its peak then."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Grundy sees a characteristic “feminine” relationship to history; the author denies one and lists varied factors such as politics, class, genres, and markets.",
+    "keyNote": "Key lists A, but A attributes to the author a claim (primarily markets) and to Grundy a claim (little to do with markets) that the passage does not support. C matches the author’s emphasis on varied factors against Grundy’s unified “feminine” relationship, so C is given."
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The <i>x</i>-intercept of the graph of <i>x</i> + 2<i>y</i> = 4 in the <i>xy</i>-plane",
+    "qb": "The <i>y</i>-intercept of the graph of <i>x</i> + 3<i>y</i> = 6 in the <i>xy</i>-plane",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The <i>x</i>-intercept of <i>x</i> + 2<i>y</i> = 4 is 4 (set <i>y</i> = 0). The <i>y</i>-intercept of <i>x</i> + 3<i>y</i> = 6 is 2 (set <i>x</i> = 0). So A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>p</i> is a prime number greater than 2.",
+    "qa": "The number of prime factors of <i>p</i> − 1",
+    "qb": "2",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "If <i>p</i> = 3, <i>p</i> − 1 = 2 has 1 prime factor (less than 2). If <i>p</i> = 7, <i>p</i> − 1 = 6 has 2 prime factors, and if <i>p</i> = 31, 30 has 3. So the relationship varies.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the rectangular coordinate plane, both points (2, 5) and (10, 2) are on circle <i>C</i>.",
+    "qa": "The radius of circle <i>C</i>",
+    "qb": "5",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The distance between the points is √73 ≈ 8.54, a chord, so the diameter is at least 8.54 and the radius at least about 4.27. The radius can be below 5 (about 4.27) or above it, so it cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The center of each of the five circles is point <i>O</i>. The radii of the five circles, from smallest to largest, are <i>r</i>, 2<i>r</i>, 3<i>r</i>, 4<i>r</i>, and 5<i>r</i>, respectively.",
+    "qa": "The area of the shaded region",
+    "qb": "The area of the striped region",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s08/Q2-04.png",
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The shaded region is the whole disk of radius 3<i>r</i>: 9π<i>r</i><sup>2</sup>. The striped region lies between radii 4<i>r</i> and 5<i>r</i>: 25π<i>r</i><sup>2</sup> − 16π<i>r</i><sup>2</sup> = 9π<i>r</i><sup>2</sup>. They are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Of the 7 balls in an urn, exactly one is red. Balls are to be selected from the urn one at a time, randomly and without replacement, until the red ball is selected. After the red ball is selected, no more balls will be selected.",
+    "qa": "The probability that a total of 3 balls will be selected",
+    "qb": "The probability that a total of 4 balls will be selected",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The red ball is equally likely to be in any of the 7 positions, so the probability that exactly 3 balls are selected equals that for 4: each is <span class=\"fr\"><span>1</span><span>7</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The average (arithmetic mean) of the 12 measurements in sample <i>S</i> is 30, and the average of the 8 measurements in sample <i>T</i> is 0. What is the average of the 20 measurements in samples <i>S</i> and <i>T</i> combined?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "15",
+     "18",
+     "20",
+     "24",
+     "30"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Total = 12 × 30 + 8 × 0 = 360; 360/20 = 18.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In △<i>ABC</i> the measure of angle <i>B</i> is greater than 90°. If <i>AB</i> = 5 and <i>BC</i> = 12, then <i>AC</i> must have a value between",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5 and 12",
+     "7 and 13",
+     "12 and 15",
+     "13 and 17",
+     "15 and 19"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "With an obtuse angle at <i>B</i>, <i>AC</i><sup>2</sup> &gt; 5<sup>2</sup> + 12<sup>2</sup> = 169, so <i>AC</i> &gt; 13. By the triangle inequality, <i>AC</i> &lt; 5 + 12 = 17.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A total of $72,000 was invested for one month in a new savings account that paid simple annual interest at the rate of <i>r</i> percent. If the investment earned $360 in interest for the month, what is the value of <i>r</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5.0",
+     "6.0",
+     "6.5",
+     "7.0",
+     "7.5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Interest for one month = 72,000 × (<i>r</i>/100) × <span class=\"fr\"><span>1</span><span>12</span></span> = 60<i>r</i> = 360, so <i>r</i> = 6.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Printer <i>P</i> prints at the constant rate of <i>x</i> seconds per page, and printer <i>Q</i> prints at the constant rate of <i>y</i> seconds per page. If both printers print at their respective rates, then, in terms of <i>x</i> and <i>y</i>, what is the total number of pages the two printers print in 1 hour?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>3,600</span><span><i>x</i></span></span> + <span class=\"fr\"><span>3,600</span><span><i>y</i></span></span>",
+     "<span class=\"fr\"><span><i>x</i></span><span>3,600</span></span> + <span class=\"fr\"><span><i>y</i></span><span>3,600</span></span>",
+     "<span class=\"fr\"><span>3,600</span><span><i>x</i> + <i>y</i></span></span>",
+     "<span class=\"fr\"><span>3,600</span><span><i>xy</i></span></span>",
+     "<span class=\"fr\"><span><i>xy</i></span><span>3,600</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "One hour is 3,600 seconds, so P prints 3,600/<i>x</i> pages and Q prints 3,600/<i>y</i> pages; add them.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In the figure, the line segments represent paths in a garden and the dots represent benches. All of the paths allow two-way traffic except the path between the waterfall bench and the roses bench, which can be traveled only in the direction of the arrow. How many possible routes are there from the entrance bench to the fountain bench along these paths that a visitor can travel without passing the same bench more than once?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Three",
+     "Four",
+     "Five",
+     "Six",
+     "Seven"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s08/Q2-10.png",
+    "answer": "C",
+    "difficulty": 4,
+    "explanation": "From the first junction there are five routes: straight through the center to the fountain; through the center, statue, and bottom bench to the fountain; via the waterfall, then roses, then center, then fountain; the same ending through statue and bottom bench; and via the waterfall and right-hand bench to the fountain.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The line with equation <i>y</i> = 3<i>x</i> − 2 will be translated 4 units to the right and 5 units up in the <i>xy</i>-plane. Which of the following is an equation of the resulting line?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>y</i> = 3<i>x</i> + 15",
+     "<i>y</i> = 3<i>x</i> + 5",
+     "<i>y</i> = 3<i>x</i> − 9",
+     "<i>y</i> = 3<i>x</i> − 13",
+     "<i>y</i> = 3<i>x</i> − 21"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Replace <i>x</i> with <i>x</i> − 4 and add 5: <i>y</i> = 3(<i>x</i> − 4) − 2 + 5 = 3<i>x</i> − 9.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>k</i> and <i>n</i> are distinct digits and <i>k</i> &gt; <i>n</i>, which of the following numbers is greatest?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1 − 0.<span class=\"ol\"><i>kn</i></span>",
+     "1 − 0.<span class=\"ol\"><i>nk</i></span>",
+     "1 − 0.<span class=\"ol\"><i>knk</i></span>",
+     "1 − 0.<span class=\"ol\"><i>knn</i></span>",
+     "1 − 0.<span class=\"ol\"><i>nkn</i></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "The greatest value of 1 − <i>d</i> comes from the smallest decimal <i>d</i>. Those starting with <i>n</i> are the smallest; comparing 0.<i>nknknk</i>… with 0.<i>nknnkn</i>…, they differ at the fourth digit, where <i>n</i> &lt; <i>k</i>, so 0.<i>nkn</i> (repeating) is smallest.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "nef",
+    "stim": null,
+    "dir": null,
+    "stem": "If <span class=\"fr\"><span>3<i>x</i></span><span>2</span></span> = <span class=\"fr\"><span>5</span><span>7<i>y</i></span></span> and <span class=\"fr\"><span>3<i>y</i></span><span>5</span></span> = <span class=\"fr\"><span><i>a</i></span><span><i>x</i></span></span>, what is the value of <i>a</i>?<br>Give your answer as a fraction.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "2/7",
+    "difficulty": 3,
+    "explanation": "The first equation gives 21<i>xy</i> = 10, so <i>xy</i> = <span class=\"fr\"><span>10</span><span>21</span></span>. Then <i>a</i> = <span class=\"fr\"><span>3</span><span>5</span></span><i>xy</i> = <span class=\"fr\"><span>3</span><span>5</span></span> × <span class=\"fr\"><span>10</span><span>21</span></span> = <span class=\"fr\"><span>2</span><span>7</span></span>.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "The regular price of each item in a store was reduced by 15 percent during a special one-day sale. The day after the sale, the reduced price of each unsold item was replaced by its regular price. The regular price of each unsold item was what percent greater than its reduced price?<br>Give your answer to the <u>nearest whole percent</u>.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "18",
+    "difficulty": 3,
+    "explanation": "With regular price 1, the reduced price is 0.85. The increase is 0.15/0.85 ≈ 17.6%, which rounds to 18%.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such values.",
+    "stem": "The lengths of 5 fossils found at an excavation site were recorded to the nearest millimeter. The least length was 20 millimeters, and the average (arithmetic mean) of the lengths was 50 millimeters. Which of the following values could be the range, in millimeters, of the 5 lengths?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "30",
+     "50",
+     "120",
+     "170",
+     "200"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 5,
+    "explanation": "The lengths sum to 250. For the maximum <i>M</i>, the other four are at least 20 each, so <i>M</i> ≤ 250 − 80 = 170 and the range is at most 150, ruling out 170 and 200. A range of 30 means <i>M</i> = 50, but then the sum is at most 20 + 4 × 50 = 220 &lt; 250, impossible. Ranges 50 (e.g., 20, 20, 70, 70, 70) and 120 are possible.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "AWA instruction on screen reads 'agree disagree' (missing 'or'); transcribed as 'agree or disagree'.",
+  "Passage headers on screen read 'Question 7 and 9' for the Nast passage (questions 7 to 9) and similar; normalized to 'Questions 7 to 9' etc.",
+  "V2 Q15: key lists A; changed to C (see keyNote).",
+  "V2 Q13: key lists A, which seems irrelevant to the argument; kept A with a note (choices may be misrecalled).",
+  "Q1 Q3 quantity B on screen lacks 'and' between AC and BD; supplied.",
+  "Q2 Q4 figure: shaded region read as the full disk of radius 3r (concentric rings); striped as the annulus 4r to 5r."
+ ]
+}

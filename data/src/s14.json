@@ -1,0 +1,1271 @@
+{
+ "set": 14,
+ "awa": {
+  "prompt": "Claim: Governments must ensure that their major cities receive the financial support they need in order to thrive.<br><br>Reason: It is primarily in cities that a nation’s cultural traditions are preserved and generated.",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "Q1-g1": {
+   "html": "<p><b>The Number of Points Scored by Teams <i>A</i> and <i>B</i> of the Ten Games where Team <i>A</i> played Team <i>B</i></b></p>",
+   "sentences": null,
+   "figure": "data/fig/s14/Q1-g1.png"
+  },
+  "V1-g1": {
+   "html": "<p>African American musicians in the 1950s faced a dilemma regarding classical music. A cosmopolitan display of knowledge about modern classical music enabled artists such as Duke Ellington to counter misconceptions that jazz musicians were untutored. Yet jazz musicians’ interest in classical music was often taken as an admission that jazz innovations were derived from European sources. After Charlie Parker expressed admiration for Bartók, an interviewer asked if Parker’s musical innovations were adaptations of classical predecessors’ ideas. Often, <u>comparisons</u> with modern European composers connected jazz to the presumed superior standards of classical music without recognizing that jazz articulated its own musical vision—by developing expressive and improvisational principles rooted in a wide variety of African American musics—that challenged the hegemony of European standards in American music.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>The relative isolation of Brittany into the early twentieth century allowed its regional costumes and certain other aspects of local culture to endure longer there than such traditions did elsewhere in France, though historical and ethnographic accounts of Breton costume have robustly challenged many outsiders’ assumptions that there was a timeless Breton traditionalism in dress. Although it would come to be seen as the distinctive marker of Breton cultural continuity, the region’s costume was in fact a modern and evolving phenomenon. It had been the relaxation of sumptuary laws (regulations restricting people from wearing clothing considered above their station) during the late-eighteenth-century French revolutionary period that first allowed rural populations to be more expressive in their dress. They did this by incorporating formerly restricted items, such as silks, ribbons, and lace, into peasant dress that had formerly been fairly uniform across France. Moreover, nineteenth-century mechanization of fabric production made cloth available more cheaply in Brittany, and expanded commerce brought at least the larger Breton towns into contact with styles from Paris. Innovation and even fashion thus shaped the forms of Brittany’s purportedly traditional costume, which in fact varied by locality within Brittany. Nevertheless, tourists tended to view Breton costumes as a legible marker of cultural cohesion and continuity.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>In the early nineteenth-century United States, miniature portraits of family members, painted on ivory and typically bestowed on other family members as gifts, became extremely popular, reflecting the growing importance of affection as a family value. The period’s expanding market for miniatures was fueled by the labor of female artists, who charged a fraction of the commissions demanded by their male competitors. Especially in urban areas, middle-class families took advantage of the competitive, gendered labor market to amass multiple representations of kin. Miniatures depicting children, parents, siblings, and other kin heightened the genre’s broadly domestic associations. So, too, did the growing number of women who commissioned paintings. While <u>full-sized oil paintings</u> were quite expensive, miniatures were generally attainable for middle-class women, making them affordable luxuries.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>The seemingly unrelated aims of functional strength and aesthetic appeal had been not only successfully integrated in many of the classic suspension bridges of the past two centuries but also commonly achieved by engineers alone or leading teams. Thomas Telford was in fact both engineer and architect of his Menai Suspension Bridge, and John Roebling was both engineer and architect of his Brooklyn Bridge. That these engineering structures especially have come to be regarded as architectural icons demonstrates the aesthetic heights that an engineer can achieve.</p><p>Engineers less artistically confident than Telford and Roebling have engaged consulting architects to advise them on the design of everything from the façades placed on massive anchorages and skyscraper-high towers to the finishing details like deck railings and lampposts. <u>Othmar Ammann</u>, the chief engineer of the George Washington and many other New York City bridges, often sought the help of famous architects. When the George Washington was but an idea on paper, Ammann engaged Cass Gilbert, the architect of the Woolworth Building and other landmarks, to depict how the towers might be finished in stone. Since money was tight when the bridge was being completed, however, the steel-framed towers were left bare—a look that the Swiss architect Le Corbusier found extremely appealing—and bare steel became the new aesthetic standard for monumental bridge towers.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Before 1970, children in the United States were commonly vaccinated against smallpox. In the early 1970s, large-scale vaccinations of children against smallpox were discontinued because smallpox had virtually disappeared from the world. Recently, some scientists have cautioned that the United States could be exposed to smallpox again. Contrary to what many people believe, this exposure would probably find all age-groups within the United States population at comparable levels of risk of contracting smallpox, since ______.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>A longstanding scholarly neglect of the subject of cooking is partly attributable to the antiquated “separate spheres” schema that differentiated a private female sphere, which included food preparation and consumption, from a public male sphere, which included food production. While this concept never reflected most women’s daily realities—women are major food producers worldwide—the ideological polarization certainly influenced the development of academia: it effectively segregated women into working in low-status “domestic” disciplines such as dietetics and home economics, while the male-dominated realms of industrial agriculture, food technology, mass retailing, and corporate management enjoyed public respect and academic prestige. This institutionalized bias delayed serious attention to cooking even after <u>feminists</u> in the 1960s obliterated the notion of separate spheres and more women entered all areas of academia.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The candidate has spoken carefully on the issue in an attempt to placate voters in opposing camps, but while such ______ might appear to be the safest route, it carries its own liabilities.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "equivocation",
+     "acquiescence",
+     "expostulation",
+     "self-contradiction",
+     "asseveration"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Speaking carefully to placate opposing camps is equivocation (deliberately vague language), which seems safe but carries risks.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Far from inviting (i)______, Parkinson’s theories were all-embracing and difficult to test, thereby (ii)______ her colleagues who preferred a more empirical approach.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "speculation",
+      "verification",
+      "amplification"
+     ],
+     [
+      "stimulating",
+      "frustrating",
+      "gratifying"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Theories that are hard to test do not invite verification, and so frustrate colleagues who prefer an empirical approach.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The book’s notoriety at the time it was published definitely had as a contributory factor its author’s (i)______, which meant that contemporary readers and critics were (ii)______ the author’s intellectual pedigree and motives. Hence it was also difficult, if not impossible, for the critics to (iii)______ the book’s arguments by engaging in ad hominem attacks. Readers repeatedly sought to discover the book’s true provenance.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "affluence",
+      "arrogance",
+      "anonymity"
+     ],
+     [
+      "quick to analyze",
+      "unable to establish",
+      "prone to trust"
+     ],
+     [
+      "trumpet",
+      "embellish",
+      "dismiss"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Readers sought the true provenance, so the author was anonymous; critics could not establish his background, so they could not dismiss the arguments through ad hominem attacks.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "Which of the following best characterizes the author’s main point about the “comparisons”?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They were often adduced to help challenge a view that jazz musicians were untutored in musical traditions other than jazz.",
+     "They sometimes overlooked the sophistication of African American musical traditions as reflected in the work of jazz innovators.",
+     "They were more illuminating when applied to the music of Duke Ellington than when applied to that of Charlie Parker.",
+     "They often served to clarify a particular hierarchy among musical traditions that had previously been neglected.",
+     "They helped bring to light the historical richness of a musical tradition that had previously been undervalued."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The passage says comparisons with European composers linked jazz to the presumed superiority of classical music without recognizing jazz’s own vision, overlooking the sophistication of African American traditions.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "The author implies that the “musical vision”",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "gave rise to a certain dilemma faced by many musicians outside the European tradition",
+     "could not have emerged without a confluence of European and African traditions",
+     "was evident in the admiration of Charlie Parker for a composer like Bartók",
+     "ultimately exerted an influence on musicians whose roots were primarily classical",
+     "constitutes a kind of rebuttal to certain assumptions about excellence in music"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The musical vision of jazz challenged the hegemony of European standards, so it constitutes a rebuttal to assumptions about excellence in music.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Although its director ______ that the movie uses a documentary approach in portraying the famous sit-down strike, in practice its characters are heavily fictionalized and fall into familiar Hollywood types.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "asserts",
+     "concedes",
+     "guarantees",
+     "disputes",
+     "grants",
+     "maintains"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "\"Although\" signals a contrast between what the director claims and what the film does; asserts and maintains both mean claims.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Robert McCance and Elsie Widdowson’s <i>The Chemical Composition of Foods</i>, published in 1940, contained an extraordinary fifteen thousand entries, making it the first collection of nutritional information for cooked and raw foods that could be considered ______.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "expurgated",
+     "accessible",
+     "substantiated",
+     "exhaustive",
+     "comprehensive",
+     "authenticated"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "E"
+    ],
+    "difficulty": 2,
+    "explanation": "Fifteen thousand entries suggests the collection was exhaustive or comprehensive.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The Red Sea town of ‘Aydhab presents scholars with ______: medieval records describe it as a major port for ships engaged in trade, yet today there is no trace of a viable harbor at the site.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an illusion",
+     "a contradiction",
+     "a chimera",
+     "a puzzle",
+     "an anachronism",
+     "a conundrum"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "The colon explains a baffling situation, so a puzzle and a conundrum fit.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In a departure from their customary ______, the engineers jumped and shouted in celebration when, after six failed attempts, they finally received the first photographs transmitted from the Moon in 1964.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "congeniality",
+     "gregariousness",
+     "superciliousness",
+     "decorousness",
+     "sobriety",
+     "facetiousness"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Jumping and shouting departs from restrained conduct, so decorousness and sobriety fit.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "draw a contrast between nineteenth-century Breton costume and that of earlier periods",
+     "discuss factors that distinguished Breton costume from the dress found elsewhere in France",
+     "trace the history of a misconception about Breton costume",
+     "explain why the use of Breton costume declined over time",
+     "show why a common view about Breton costume was mistaken"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The passage shows that Breton costume, widely taken as timeless, was actually a modern and evolving phenomenon, so it shows why a common view was mistaken.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage suggests which of the following about Breton costume?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It was introduced into Brittany from other parts of France.",
+     "It did not achieve its distinctive form until the late nineteenth century.",
+     "Historical and ethnographic accounts of Brittany have largely ignored it.",
+     "Non-Bretons often assumed that it was an unchanging aspect of Breton culture.",
+     "Outsiders mistakenly thought it to have been worn by Bretons of all classes."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage says outsiders assumed a timeless Breton traditionalism in dress, so non-Bretons often assumed it was unchanging.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The passage indicates which of the following about outsiders’ views of Breton costumes?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They have been more varied than many scholars have recognized.",
+     "They began to change as commerce expanded and more tourists were able to visit Brittany.",
+     "They have not tended to include an accurate sense of the local variations within Breton costume.",
+     "They have tended to be influenced by historical and ethnographical accounts that misrepresented the stylistic continuity of Breton costumes.",
+     "They began to influence the way Bretons themselves used elements like ribbon and lace to embellish their clothing."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Tourists viewed costumes as a marker of cohesion and continuity although the costume varied by locality, so such views did not accurately reflect local variation.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "40 is <i>r</i> percent of 250.",
+    "qa": "(3<i>r</i> + 2) percent of 56",
+    "qb": "28",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "<i>r</i> = 40/250 × 100 = 16, so 3<i>r</i> + 2 = 50, and 50 percent of 56 is 28. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The number of integers between 10,000 and 25,000 that are multiples of 14",
+    "qb": "The number of integers between 10,000 and 26,000 that are multiples of 15",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "A: about 15,000/14 ≈ 1,071 multiples. B: about 16,000/15 ≈ 1,067 multiples. Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the figure, the volume of the rectangular solid is 18 cubic feet and the length of the indicated edge is 6 inches. (12 inches = 1 foot)",
+    "qa": "The area of the shaded face",
+    "qb": "30 square feet",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s14/Q1-03.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The indicated edge is 6 inches = 0.5 foot and is perpendicular to the shaded face, so the face area is 18 ÷ 0.5 = 36 square feet, which exceeds 30.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The average (arithmetic mean) of three test scores is 70. All of the test scores are between 30 and 80, inclusive.",
+    "qa": "The median of the three scores",
+    "qb": "75",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The scores sum to 210. Scores 70, 70, 70 give median 70 (less than 75), while 50, 80, 80 give median 80 (greater than 75). The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "<table class=\"dt\"><tr><th>Product</th><th>Even/Odd</th></tr><tr><td><i>rstvw</i></td><td>Even</td></tr><tr><td><i>rstv</i></td><td>Even</td></tr><tr><td><i>rst</i></td><td>Even</td></tr><tr><td><i>rs</i></td><td>Odd</td></tr></table><p>For the nonzero integers <i>r</i>, <i>s</i>, <i>t</i>, <i>v</i>, and <i>w</i>, the table shows whether certain products of some or all of these integers are even or odd. Which of the five integers CANNOT be odd?</p>",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>r</i>",
+     "<i>s</i>",
+     "<i>t</i>",
+     "<i>v</i>",
+     "<i>w</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "<i>rs</i> is odd, so <i>r</i> and <i>s</i> are odd. <i>rst</i> is even, so <i>t</i> must be even; <i>t</i> cannot be odd.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "For which game was the number of points scored by team <i>B</i> both less than 7 points and greater than the number of points scored by team <i>A</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Game 1",
+     "Game 3",
+     "Game 4",
+     "Game 8",
+     "Game 9"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "Only Game 3 has team <i>B</i> below 7 (4 points) and above team <i>A</i> (2 points).",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "In what percent of the games for which the difference in the number of points scored by the two teams was equal to 1 point did team <i>A</i> score more points than team <i>B</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "20%",
+     "30%",
+     "33<span class=\"fr\"><span>1</span><span>3</span></span>%",
+     "50%",
+     "66<span class=\"fr\"><span>2</span><span>3</span></span>%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The games with a difference of 1 are Games 2 (10 to 9), 7 (12 to 13) and 10 (8 to 7). Team <i>A</i> scored more in 2 of the 3, which is 66⅔%.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "Two of the ten games will be selected at random, without replacement. What is the probability that both of the games selected will be games in which team <i>A</i> scored more points than team <i>B</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>2</span><span>9</span></span>",
+     "<span class=\"fr\"><span>1</span><span>4</span></span>",
+     "<span class=\"fr\"><span>5</span><span>18</span></span>",
+     "<span class=\"fr\"><span>1</span><span>3</span></span>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Team <i>A</i> scored more in Games 1, 2, 4, 8 and 10, which is 5 of 10 games. The probability is (5/10)(4/9) = 2/9.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If <i>x</i> ≠ 0, then (8<sup>3<i>x</i></sup>)(16<sup>2<i>x</i></sup>)(2<sup><i>x</i></sup>) =",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2<sup>16<i>x</i></sup>",
+     "2<sup>17<i>x</i></sup>",
+     "2<sup>18<i>x</i></sup>",
+     "2<sup>40<i>x</i></sup>",
+     "2<sup>48<i>x</i></sup>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "8<sup>3<i>x</i></sup> = 2<sup>9<i>x</i></sup> and 16<sup>2<i>x</i></sup> = 2<sup>8<i>x</i></sup>, so the product is 2<sup>9<i>x</i> + 8<i>x</i> + <i>x</i></sup> = 2<sup>18<i>x</i></sup>.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Earth makes a complete revolution around the Sun once per year in a nearly circular orbit that has a radius of about 93 × 10<sup>6</sup> miles. Of the following, which is closest to the distance, in miles, that Earth travels in that orbit in one year?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "6 × 93 × 10<sup>6</sup>",
+     "3 × 93 × 10<sup>6</sup>",
+     "2 × 93 × 10<sup>6</sup>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span> × 93 × 10<sup>6</sup>",
+     "<span class=\"fr\"><span>1</span><span>3</span></span> × 93 × 10<sup>6</sup>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The distance is the circumference 2π(93 × 10<sup>6</sup>) ≈ 6.28 × 93 × 10<sup>6</sup>, closest to 6 × 93 × 10<sup>6</sup>.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "Triangle <i>T</i> has a base of length 8 and an area of 20. Which of the following statements must be true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The height of <i>T</i> that corresponds to the base of length 8 is 5.",
+     "<i>T</i> is an isosceles triangle.",
+     "The perimeter of <i>T</i> is less than or equal to 20."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Area = (1/2)(8)(h) = 20 gives h = 5, so the first statement must be true. The triangle need not be isosceles, and its perimeter can exceed 20 for a long, slanted triangle.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "Children at a summer camp are traveling on 5 buses to a museum. Each bus holds up to 48 passengers, consisting of children and adult chaperones. On each bus, the ratio of the number of children to the number of adult chaperones is no greater than 8 to 1. What is the greatest possible total number of children on the 5 buses?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "210",
+    "difficulty": 3,
+    "explanation": "On one bus, children ≤ 8 × adults and total ≤ 48, so adults ≥ 48/9 ≈ 5.33, hence at least 6 adults and at most 42 children (42:6 = 7:1). For 5 buses, 5 × 42 = 210.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In general, the relationship between neural activity and behavioral output is ______: multiple behaviors can be associated with activation of the same neurons and multiple neurons can trigger the same behavior.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "deterministic",
+     "hardwired",
+     "random",
+     "complicated",
+     "cumulative"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The colon explains that the mapping is many to many, which is complicated, not deterministic or hardwired.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Recent work suggests that the interest among the rural population in the anticolonial political activism of the 1950s has to a large extent been (i)______: the small percentage of rural residents who engaged in documented acts of overt political activism during that period (ii)______ a much larger number who were strongly sympathetic but more cautiously engaged.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "attenuated",
+      "underestimated",
+      "fabricated"
+     ],
+     [
+      "criticized",
+      "belied",
+      "alienated"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "The small documented minority belied a much larger sympathetic group, so interest was underestimated.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Thorough cleanings or restorations that try to return much-loved old master paintings to their original condition (i)______. Quite apart from a reasonable wariness of paint loss, sheer loyalty to the (ii)______ look of a work, dirt and all, prejudices many. There are also academics who (iii)______ the removal of retouches and even of overpaintings, holding that even though they may date from years after the original composition, they embody history in themselves.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "generally take years to complete",
+      "are increasingly science based",
+      "invariably face opposition"
+     ],
+     [
+      "accustomed",
+      "refined",
+      "pristine"
+     ],
+     [
+      "argue for",
+      "vacillate about",
+      "militate against"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Restorations face opposition; loyalty is to the accustomed look; and some academics militate against removing later additions.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Among the rising generation of concert pianists, a (i)______ approach to performance is sadly (ii)______. Too often, young pianists have acquired such an approach from their teachers, the very people who should be pointing out that the flailing arm, the contorted brow, the bulging eye, and the balletic upper torso are (iii)______ work in a business best devoted to doing the most with the least.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "histrionic",
+      "stately",
+      "languid"
+     ],
+     [
+      "passé",
+      "endangered",
+      "pervasive"
+     ],
+     [
+      "extraneous",
+      "respected",
+      "stylish"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "A"
+    ],
+    "difficulty": 4,
+    "explanation": "The flailing and contorting describe a histrionic approach that is sadly pervasive, and such flourishes are extraneous in a business of doing the most with the least.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The passage suggests which of the following about miniature portraits in the nineteenth century?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They were painted almost exclusively by female artists.",
+     "They more often represented female than male family members.",
+     "Their prices rose because the overall market for paintings by women expanded.",
+     "Their rising popularity reflected an increasing emphasis on the family.",
+     "The ivory on which they were painted made the portraits quite valuable."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage says their popularity reflected the growing importance of affection as a family value.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The author discusses “full-sized oil paintings” primarily to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "qualify a claim about the preferences of middle-class art buyers",
+     "account for a choice made by certain individuals who commissioned paintings",
+     "explain how the subject matter of a painting could affect its price",
+     "note a change in the market for paintings created by female artists",
+     "rule out one explanation for the popularity of family portraits"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Oil paintings were expensive while miniatures were affordable, which accounts for why women commissioned miniatures.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "explore the interplay between two professional disciplines",
+     "discuss the personal qualities needed to succeed in a particular endeavor",
+     "consider what qualities give aesthetic appeal to structures of a particular kind",
+     "present the evolution of a relationship between competing goals",
+     "explain how apparently disparate goals actually support each other"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The passage explores how engineers and architects have worked together and overlapped in bridge design.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rcm",
+    "stim": "V2-g2",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "The passage implies that Othmar Ammann was",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "responsible for a design that became an aesthetic touchstone for later bridges",
+     "financially constrained from hiring the architects he wished for the George Washington Bridge",
+     "less certain of his aesthetic design abilities than Telford and Roebling were of theirs"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Ammann’s bare steel towers became the new aesthetic standard (first choice), and he engaged an architect while Telford and Roebling did both roles themselves (third choice). He did hire Gilbert, so the second choice is not supported.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "According to the passage, which of the following is true of Cass Gilbert’s ideas for finishing the towers of the George Washington Bridge?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They had to be abandoned during construction.",
+     "They impressed Le Corbusier.",
+     "They were judged to be too costly when the project was initially proposed.",
+     "They derived from themes Gilbert had explored in the Woolworth Building.",
+     "They started a fashion that was followed in later bridge towers."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Money was tight, so the towers were left bare rather than finished in stone as Gilbert depicted; his ideas were abandoned.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Community gardens are frequently considered ______ since they are often established on land that does not belong to the gardens’ creators and is therefore subject at any time to being reappropriated.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "cooperative",
+     "quixotic",
+     "ephemeral",
+     "heterogeneous",
+     "diverse",
+     "transitory"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Land that can be reappropriated at any time makes the gardens ephemeral or transitory.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The artist reworked certain of his etchings in order to make the scenes they depict more logical, yet, paradoxically, the pictorial space seems to become more ______ the more realistically it is defined.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "austere",
+     "cogent",
+     "lucid",
+     "fanciful",
+     "ominous",
+     "chimerical"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "F"
+    ],
+    "difficulty": 4,
+    "explanation": "The paradox is that more realistic definition makes the space seem less real, so fanciful and chimerical fit.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Since it is an incredible challenge to detect dark matter directly, scientists have ______ its existence from its gravitational effects on shaping galaxies and other large-scale structures.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "isolated",
+     "confirmed",
+     "inferred",
+     "surmised",
+     "documented",
+     "hypothesized"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Indirect evidence supports inferring or surmising existence; confirmed and documented are too strong given no direct detection.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following most logically completes the passage?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "smallpox is a highly communicable disease among people who are not immune to it",
+     "smallpox vaccine is not now widely available in the United States",
+     "the population of the United States has been growing more slowly since 1970 than it was before then",
+     "smallpox vaccinations lose their efficacy after about 20 years",
+     "people in the United States travel more than they did in 1970, thereby increasing the chances that an epidemic could spread"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "If vaccination loses efficacy after about 20 years, adults vaccinated before 1970 are no longer protected, so they are at risk comparable to unvaccinated younger people.",
+    "keyNote": "Key lists A; the logically correct completion is D (waning efficacy removes the protection of those vaccinated before 1970, making all age-groups comparably at risk). Answer set to D."
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "examine the origins of an influential theory",
+     "account for the dearth of research on a particular subject",
+     "contrast two scholarly approaches to the study of a phenomenon",
+     "explain how a certain distinction came to dominate an academic discipline",
+     "question the aptness of a particular schema for understanding a development"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The passage explains how the separate-spheres schema produced a longstanding neglect of cooking as a research subject.",
+    "keyNote": "Key lists A; the passage accounts for the scarcity of scholarship on cooking, which is B. Answer set to B."
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The author mentions “feminists” primarily in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "elaborate on a particular rift in scholarly circles",
+     "answer a particular challenge to the “separate spheres” schema",
+     "cite a cultural development that influenced the study of food",
+     "help account for an ideological shift within academia",
+     "underscore the tenacity of an attitude that constrained scholarly inquiry"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The passage says the bias delayed attention even after feminists in the 1960s dismantled separate spheres, underscoring how tenacious the attitude was.",
+    "keyNote": "Key lists B; the feminists are mentioned to show the bias persisted even after they rejected separate spheres, which is E. Answer set to E."
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "<span class=\"fr\"><span>5! + 6!</span><span>6! + 7!</span></span>",
+    "qb": "<span class=\"fr\"><span>1</span><span>6</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "(5! + 6!)/(6! + 7!) = 5!(1 + 6)/(6!(1 + 7)) = 7/(6 × 8) = 7/48, which is less than 1/6 = 8/48. Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A list consists of <i>n</i> numbers, where <i>n</i> &gt; 1. The average (arithmetic mean) of the <i>n</i> numbers is equal to <i>w</i> such that <i>w</i> ≠ 0 and <i>w</i> = <i>w</i><sup>2</sup>.",
+    "qa": "The sum of the <i>n</i> numbers in the list",
+    "qb": "<i>n</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "<i>w</i> = <i>w</i><sup>2</sup> with <i>w</i> ≠ 0 gives <i>w</i> = 1, so the sum is <i>n</i> × 1 = <i>n</i>. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>x</i><sup>4</sup> − 3<i>x</i><sup>2</sup> + 2 = 0 and <i>x</i> &gt; 1",
+    "qa": "<i>x</i>",
+    "qb": "√<span class=\"ol\">2</span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Factoring gives (<i>x</i><sup>2</sup> − 1)(<i>x</i><sup>2</sup> − 2) = 0, so <i>x</i><sup>2</sup> = 1 or 2. Since <i>x</i> &gt; 1, <i>x</i> = √2. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The length of the fourth side of a quadrilateral if the length of each of the other three sides is 3",
+    "qb": "3",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The fourth side can be any length greater than 0 and less than 9, so it may be greater than, less than, or equal to 3.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A 5-foot-long ladder is leaning against a vertical wall with the base of the ladder set on a flat horizontal floor, as represented by the solid diagonal line in the figure. The base is pulled along the floor <i>y</i> feet farther from the wall, causing the top of the ladder to drop <i>x</i> feet, as represented by the dotted line.",
+    "qa": "<i>x</i>",
+    "qb": "<i>y</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s14/Q2-05.png",
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "The relative sizes of <i>x</i> and <i>y</i> depend on the ladder’s starting position (a steep start makes <i>x</i> small relative to <i>y</i>, a flat start the reverse), so it cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-plane, line <i>ℓ</i> passes through the point (3, 3) but does not pass through the point (0, 0). Which of the following CANNOT be a point on line <i>ℓ</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "(2, 1)",
+     "(2, −1)",
+     "(−2, 2)",
+     "(−2, −1)",
+     "(−2, −2)"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The only line through (3, 3) and (−2, −2) is <i>y</i> = <i>x</i>, which passes through (0, 0). So (−2, −2) cannot be on <i>ℓ</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "((√<span class=\"ol\">7</span>)<sup>−2</sup> + (√<span class=\"ol\">8</span>)<sup>2</sup>)<sup>−1</sup> =",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>7</span><span>57</span></span>",
+     "<span class=\"fr\"><span>7</span><span>8</span></span>",
+     "<span class=\"fr\"><span>8</span><span>7</span></span>",
+     "<span class=\"fr\"><span>57</span><span>8</span></span>",
+     "<span class=\"fr\"><span>57</span><span>7</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "(√7)<sup>−2</sup> = 1/7 and (√8)<sup>2</sup> = 8, so the sum is 57/7 and its reciprocal is 7/57.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-plane, what is the <i>x</i>-intercept of the graph of the equation 3<i>x</i> − 5<i>y</i><sup>2</sup> = 19.5 ?<br><i>x</i>-intercept:",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "6.5",
+    "difficulty": 2,
+    "explanation": "Set <i>y</i> = 0: 3<i>x</i> = 19.5, so <i>x</i> = 6.5.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The cover price of Magazine <i>X</i> is $2.25 per copy. Last week, a total of <i>n</i> copies of Magazine <i>X</i> were sold, of which 60 percent were sold at the cover price and the rest were sold for 25 percent less than the cover price. What is the total revenue, in dollars, from sales of Magazine <i>X</i> last week, in terms of <i>n</i> ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1.575<i>n</i>",
+     "1.80<i>n</i>",
+     "2.0<i>n</i>",
+     "2.025<i>n</i>",
+     "2.25<i>n</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Revenue = 0.6<i>n</i>(2.25) + 0.4<i>n</i>(0.75 × 2.25) = 1.35<i>n</i> + 0.675<i>n</i> = 2.025<i>n</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "Ann and Brett traveled from Store <i>X</i> to Store <i>Z</i> using different routes. Ann traveled 10 miles from Store <i>X</i> to Store <i>Z</i> at an average speed of 20 miles per hour. Brett traveled 7 miles from Store <i>X</i> to Store <i>Y</i> at an average speed of 20 miles per hour, and then 4 miles from Store <i>Y</i> to Store <i>Z</i> at an average speed of 30 miles per hour. Of the two trips from Store <i>X</i> to Store <i>Z</i>, how many <u>minutes</u> was the trip that took the least amount of time?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "29",
+    "difficulty": 3,
+    "explanation": "Ann: 10/20 h = 30 min. Brett: 7/20 + 4/30 ≈ 0.4833 h = 29 min. The shorter trip is 29 minutes.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "For each value <i>x</i> in a list of values with mean <i>m</i>, the absolute deviation of <i>x</i> from the mean is defined as |<i>x</i> − <i>m</i>|.<br><br>List <i>K</i> consists of 5 values, all of which are integers. The mean of the values in <i>K</i> is 25, and each value in <i>K</i> is at least 10. For the values in <i>K</i>, what is the greatest possible absolute deviation from the mean?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "35",
+     "50",
+     "60",
+     "75",
+     "85"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The values sum to 125. The largest value is greatest when the other four are 10 each: 125 − 40 = 85, and its deviation is 85 − 25 = 60.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Ken has four bills in his wallet that are worth $1, $5, $10, and $20, respectively. How many different sums of money are possible in which one or more of these bills are used?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "8",
+     "10",
+     "12",
+     "15",
+     "24"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "There are 2<sup>4</sup> − 1 = 15 nonempty subsets, and all of their sums are distinct.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "<table class=\"dt\"><tr><th><i>x</i></th><th><i>f</i>(<i>x</i>)</th><th><i>g</i>(<i>x</i>)</th></tr><tr><td>0</td><td>3</td><td>1</td></tr><tr><td>1</td><td>5</td><td>2</td></tr><tr><td>2</td><td>−1</td><td>3</td></tr></table><p>The table shows selected values of the functions <i>f</i> and <i>g</i>. If <i>g</i>(<i>f</i>(2)) = <i>g</i>(0), what is the value of <i>f</i>(<i>g</i>(−1)) ?</p>",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−1",
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "<i>f</i>(2) = −1, so <i>g</i>(−1) = <i>g</i>(0) = 1. Then <i>f</i>(<i>g</i>(−1)) = <i>f</i>(1) = 5.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Ted sold two houses. He sold one of the houses for a profit of 20 percent of its purchase price, and he sold the other house for a loss of 20 percent of its purchase price. If the selling price of each house was $192,000, by what amount did the sum of the purchase prices of the two houses exceed $384,000 ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "$0",
+     "$16,000",
+     "$24,000",
+     "$36,000",
+     "$40,000"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The purchase prices were 192,000/1.2 = 160,000 and 192,000/0.8 = 240,000, totaling 400,000, which exceeds 384,000 by $16,000.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such numbers.",
+    "stem": "A survey of 500 households found that 450 households had a microwave oven, 300 had a food processor, and 150 had a trash compactor. Each of the 500 households had at least one of the appliances, and more than 100 households had all three appliances. Which of the following could be the number of households that had a food processor and a trash compactor but no microwave oven?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5",
+     "35",
+     "50",
+     "65",
+     "100"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Only 500 − 450 = 50 households have no microwave oven, so the count is at most 50. If it were 50, the trash compactor total would be 50 + (triple households) &gt; 150, impossible. Counts of 5 and 35 can be realized.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Answer key for V2 Q13, Q14, Q15 (A, A, B) did not fit the passages; corrected to D, B, E with keyNotes.",
+  "Q2 Q15: key A,B (5 and 35) verified by construction; 50 is impossible.",
+  "No section directions pages; AWA prompt on page 1 only."
+ ]
+}

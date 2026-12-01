@@ -1,0 +1,1278 @@
+{
+ "set": 9,
+ "awa": {
+  "prompt": "Claim: No act is done purely for the benefit of others.\nReason: All actions - even those that seem to be done for other people - are based on self interest",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "Q1-g1": {
+   "html": "<p><b>Faculty at University <i>X</i> by Age and Title</b></p><table class=\"dt\"><tr><th rowspan=\"2\">Age</th><th colspan=\"4\">Title</th><th rowspan=\"2\">Total</th></tr><tr><th>Full Professor</th><th>Associate Professor</th><th>Assistant Professor</th><th>Instructor</th></tr><tr><td>Under 30</td><td>4</td><td>6</td><td>114</td><td>12</td><td>136</td></tr><tr><td>30-39</td><td>250</td><td>104</td><td>326</td><td>34</td><td>714</td></tr><tr><td>40-49</td><td>340</td><td>312</td><td>122</td><td>12</td><td>786</td></tr><tr><td>50-59</td><td>136</td><td>290</td><td>72</td><td>8</td><td>506</td></tr><tr><td>60 or older</td><td>150</td><td>30</td><td>6</td><td>2</td><td>188</td></tr><tr><td>Total</td><td>880</td><td>742</td><td>640</td><td>68</td><td>2,330</td></tr></table><p><b>Faculty in the Fine Arts Department at University <i>X</i> Distributed by Title</b>: Full Professor 15%, Associate Professor 25%, Assistant Professor 55%, Instructor 5%. Total Fine Arts Faculty: 120</p>",
+   "sentences": null,
+   "figure": "data/fig/s09/Q1-g1.png"
+  },
+  "V1-g1": {
+   "html": "<p>For South Korea’s Gyeongbu highway to be a symbol of industrialization and modernization, the view from the road mattered. Before the highway opened, farming villages were compelled to replace traditional grass roofs with modern-looking tiled roofs—at least on the side facing the highway. Farmers were encouraged to harvest their barley and plant rice, to furnish verdant scenery. The desire to create magnificent scenery may have affected the design of the highway itself. One journalist guessed that, despite the general principle that a highway should follow the shortest path, it had been designed to detour through an area with access to Gyeongju, a historic capital and tourist destination, and a distant view of Ulsan, a rising industrial city.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>French filmmakers of the 1920s emphasized visual style rather than narrative continuity, which was already dominant in the United States and elsewhere. <mark>Some critics have asserted that since these films flout the cinematic conventions of Hollywood, they should be regarded as important modernist cinema.</mark> While a welcome departure from the traditional denigration of 1920s French cinema, this claim overestimates or distorts the achievement of such directors as Gance and L’Herbier, since the Hollywood conventions they did not use were not yet fully established in France, where the Hollywood-style production practices that would have supported these conventions were lacking. Moreover, though 1920s French films should indeed be judged by criteria other than those underlying the Hollywood aesthetic, their slighting of Hollywood conventions does not, by itself, make them modernist or genuinely revolutionary, since the weight of nineteenth-century traditions of art and literature on these films—especially in subject matter and ideological assumptions—cannot easily be disregarded.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>Only since the 1970s have American scholars regularly included mortuary remains in their research on Merovingian Gaul in the early medieval period. Prior to the 1970s, most American medievalists neglected archaeological evidence from burial sites, including skeletal fragments and artifacts, in favor of more familiar historical and documentary sources. This oversight was dismissed by many European scholars as popular distaste in the United States for studies linked to death. Of greater consequence, however, were the small number of American archaeologists occupied with the early medieval period and the inaccessibility to American scholars of locally published and unpublished excavation reports in Western Europe. Lack of attention to important studies of Merovingian mortuary rites was thus not altogether surprising.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>In seventeenth-century Venice, the invention of the opera house as a public institution altered the relationship of the audience to the operatic performance on the stage and to each other. The stage performance was now separated from the audience both by the proscenium arch, which framed the action, and by the orchestra. The occupants of the boxes faced one another across the auditorium as well as the stage. Seeing and being seen was as much a function of the opera house as seeing and hearing what took place on the stage. American visitors to Italy were routinely shocked at the casual ways of the boxholders and at the little attention they seemed to pay to the opera. There was incessant talk in the boxes, banging of doors, a restless to-and-fro.</p><p>Public display was only half the story. The public nature of Venice’s social life was balanced by a passion for disguise. Much of its political activity was conducted in secrecy. Masks were usually worn during carnival, attracting the crowned heads of Europe, who could play there incognito. The Venetian opera box was the equivalent of the mask. With its door shut, with shutters pulled across the front, the box became a place of privacy, an association that still exists in our time.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Stress is a contributing factor in many illnesses, and for many people much of the stress in their lives is job-related. Purposeful leisure-time activities, as distinct from leisure time spent idly, are a good way of taking one’s mind off one’s job. Clearly, therefore, people who are under much job-related stress can get some measure of protection from stress-induced illness if they engage in purposeful leisure-time activities.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>The consensus among early-twentieth-century geologists that continents did not drift, collide, or fragment was so strong that contentions about continents’ mobility from the time of Wegener (1924) and Holmes (1929) were initially rejected by the overwhelming majority. It is sometimes argued that this rejection was based on lack of mechanisms for such large-scale crustal mobility, but this is incorrect. There was a wide debate about possible mechanisms for continental drift, and in fact Holmes had laid out a remarkable account that foreshadowed plate tectonics. It was not until the 1960s, however, that new observations by geophysicists of symmetric sea floor striping started a shift towards acceptance of the plate tectonics theory, generating many testable predictions that profoundly affected the field of geology.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Whereas water on Mars could plausibly have been delivered by repeated comet impacts in the geologically recent past, the ice on smaller bodies is more difficult to attribute to ______ source.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an exogenous",
+     "a primordial",
+     "a solitary",
+     "a terrestrial",
+     "an irreducible"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Comet impacts bring material from outside, so the contrast is with ice that has an outside origin. An exogenous source means one originating externally, which fits the contrast.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "While acknowledging that the actions that the Prime Minister took in order to remain in office were (i)______, some politicians nevertheless argue that this small amount of (ii)______ was justified to keep a reforming government in office.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "unethical",
+      "impractical",
+      "quixotic"
+     ],
+     [
+      "skulduggery",
+      "indolence",
+      "incivility"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "The concession (&ldquo;while acknowledging&rdquo;) implies the actions were wrong, so unethical, and the small amount of wrongdoing is skulduggery.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "In Elizabeth Bishop’s prose we can see, even more clearly than in her poetry, some central truths about her nature as a writer. One such truth is that she was no literary critic. Bishop was unable to write about published works—works that were, in other words, always (i)______, permanently in print, immortal. Rather, she was stirred only by the pathos of what (ii)______. The ephemerality, pitifulness, and obscurity of things have a central part in Bishop’s prose, which strives, almost to excess, to (iii)______ vanished minutiae.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "dubious",
+      "profound",
+      "available"
+     ],
+     [
+      "coalesces",
+      "disappears",
+      "evolves"
+     ],
+     [
+      "test",
+      "expunge",
+      "chronicle"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Published works are always available, permanently in print. By contrast she was stirred by what disappears, and her prose strives to chronicle vanished minutiae.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Question 4 and 5 are based on this passage.",
+    "stem": "The passage suggests that compared to rice, barley is",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "less visually appealing in the landscape",
+     "less tolerant of nearby highway traffic",
+     "less modern in its cultural implications",
+     "more difficult to grow successfully",
+     "more profitable for farmers"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Farmers were encouraged to harvest barley and plant rice to furnish verdant scenery, so rice made the landscape look better; barley was less visually appealing.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rcm",
+    "stim": "V1-g1",
+    "dir": "Question 4 and 5 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "The passage suggests that the Gyeongbu highway was in part designed to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "help farming villages embrace modernization",
+     "facilitate tourism to certain traditional South Korean sites",
+     "draw attention to modern aspects of South Korean society"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "The detour toward Gyeongju, a historic capital and tourist destination, suggests facilitating tourism to traditional sites, and the view of Ulsan, a rising industrial city, suggests drawing attention to modern aspects of society. The roofs and crops were changed for the view, but nothing says the highway itself helped villages embrace modernization.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Despite its best efforts to stimulate sales, the bookselling business remains far from ______, for it has high fixed costs in wages and rent, and falling prices make these ever harder to meet.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "effective",
+     "healthy",
+     "innovative",
+     "robust",
+     "stingy",
+     "parsimonious"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "A business struggling with costs is not in good shape: healthy and robust both mean in sound condition.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Commentators have been struck by the way in which the politician’s drive, ______ the scope and spectacle of her policy proposals, complements one of the principal themes of her campaign, which is the necessity of pursuing grand goals.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "attributable to",
+     "thwarted by",
+     "tantamount to",
+     "manifest in",
+     "defeated by",
+     "evident in"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "Her drive complements the campaign theme, so it is shown in her proposals: manifest in and evident in match.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The field of urban ecology is in ______ phase: just a decade or two ago the idea of doing natural science in a city was something few researchers ever considered.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an ambiguous",
+     "an incipient",
+     "a nascent",
+     "an obscure",
+     "a turbulent",
+     "a moribund"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "The colon says the field was almost unconsidered just a decade or two ago, so it is in an early stage: incipient and nascent.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "For a long time, painter V. S. Gaitonde’s reputation, which barely existed in the West, ______ in his native India, partly because his abstract style was viewed as culturally irrelevant, even un-Indian.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "flagged",
+     "endured",
+     "languished",
+     "burgeoned",
+     "persevered",
+     "metamorphosed"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Being seen as irrelevant would keep his reputation weak at home: flagged and languished both mean it weakened or stagnated.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 10 to 12 are based on this passage.",
+    "stem": "The author of the passage asserts which of the following about &ldquo;this claim&rdquo;?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It does not accurately consider the conditions of filmmaking in France in the 1920s.",
+     "It fails to depict adequately the achievements of directors other than Gance and L’Herbier.",
+     "It underestimates the degree to which certain French directors were influenced by their Hollywood counterparts during the 1920s.",
+     "It is equally as valid as the traditional view of 1920s French cinema.",
+     "It has more merit than other recent, competing assessments of 1920s French cinema."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The author says the claim overestimates or distorts the achievement because the Hollywood conventions were not yet fully established in France and the supporting production practices were lacking, so it does not accurately consider filmmaking conditions in France.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 10 to 12 are based on this passage.",
+    "stem": "The passage suggests that the author would most likely agree with the critics mentioned in the highlighted sentence about which of the following?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The difficulty of establishing criteria to replace those by which 1920s French films have traditionally been assessed.",
+     "The ways in which present-day directors would benefit from learning more about French films of the 1920s",
+     "The originality of the visual style of French cinema in the 1920s",
+     "The need to evaluate 1920s French films by criteria different from those used to evaluate Hollywood films",
+     "The desirability of filmmakers’ flouting the cinematic conventions of Hollywood"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The author concedes that 1920s French films &ldquo;should indeed be judged by criteria other than those underlying the Hollywood aesthetic,&rdquo; which is the need to evaluate them by criteria different from those used for Hollywood films.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 10 to 12 are based on this passage.",
+    "stem": "The author of the passage states which of the following about the French cinema of the 1920s?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The visual style of the films is more indebted to Hollywood conventions than many critics recognize.",
+     "The achievements of the films in terms of visual style might have been greater if the directors had had the production resources available in Hollywood.",
+     "The content and ideology of the films were influenced by nineteenth-century art and literature.",
+     "The films would have been more successful aesthetically had their conventional subject matter not been at odds with their unconventional visual style.",
+     "The influence of nineteenth-century art on the visual style of the films differentiates them from Hollywood films of the same era."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The last sentence says the weight of nineteenth-century traditions of art and literature on these films, especially in subject matter and ideological assumptions, cannot easily be disregarded.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<p>Of the students in class <i>M</i>, 2 percent dropped the class. Of the students in class <i>N</i>, 8 percent dropped the class.</p>",
+    "qa": "The number of students that dropped class <i>M</i>",
+    "qb": "The number of students that dropped class <i>N</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The percentages are given but not the class sizes. If <i>M</i> is much larger than <i>N</i>, A can be greater; if the sizes are equal, B is greater. So the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In quadrilateral <i>QRST</i>, the length of <i>RS</i> is less than the length of <i>QT</i>, and <i>RS</i> is parallel to <i>QT</i>.",
+    "qa": "The length of <i>QR</i>",
+    "qb": "The length of <i>ST</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s09/Q1-02.png",
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The figure shows a right angle at <i>Q</i>, so <i>QR</i> is perpendicular to <i>QT</i> and to <i>RS</i>: <i>QRST</i> is a right trapezoid with height <i>QR</i>. Slanted side <i>ST</i> is the hypotenuse of a right triangle whose legs are <i>QR</i> and the positive difference <i>QT</i> − <i>RS</i>, so <i>ST</i> &gt; <i>QR</i>. Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The average (arithmetic mean) of 5 consecutive even integers is 20.",
+    "qa": "The least of the 5 integers",
+    "qb": "16",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 1,
+    "explanation": "For an odd count of consecutive even integers, the mean is the middle term, so the integers are 16, 18, 20, 22, 24. The least is 16, equal to Quantity B.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "−2 &lt; <i>x</i> &lt; −1",
+    "qa": "<i>x</i> + <i>x</i><sup>−1</sup>",
+    "qb": "−2",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "For negative <i>x</i>, <i>x</i> + 1/<i>x</i> ≤ −2, with equality only at <i>x</i> = −1. Since <i>x</i> is strictly between −2 and −1, the sum is strictly less than −2 (for example <i>x</i> = −1.5 gives −1.5 − 0.667 = −2.17). Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the largest prime divisor of the product of 147 and 234?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "7",
+     "11",
+     "13",
+     "17",
+     "23"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "147 = 3 × 7<sup>2</sup> and 234 = 2 × 3<sup>2</sup> × 13. The prime divisors of the product are 2, 3, 7 and 13, so the largest is 13.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Question 6 to 8 are based on the following data.",
+    "stem": "For which of the age-groups is the ratio of the number of full professors to the number of associate professors the greatest?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Under 30",
+     "30-39",
+     "40-49",
+     "50-59",
+     "60 or older"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "Ratios of full to associate: under 30, 4/6 ≈ 0.67; 30-39, 250/104 ≈ 2.4; 40-49, 340/312 ≈ 1.09; 50-59, 136/290 ≈ 0.47; 60 or older, 150/30 = 5. The greatest is 60 or older.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Question 6 to 8 are based on the following data.",
+    "stem": "If 11 assistant professors in the fine arts department are under 30 years of age, what fraction of the assistant professors in the fine arts department are 30 or older?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>5</span><span>6</span></span>",
+     "<span class=\"fr\"><span>4</span><span>5</span></span>",
+     "<span class=\"fr\"><span>1</span><span>5</span></span>",
+     "<span class=\"fr\"><span>1</span><span>6</span></span>",
+     "<span class=\"fr\"><span>1</span><span>10</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Assistant professors are 55% of 120 = 66. If 11 are under 30, then 55 are 30 or older, and 55/66 = 5/6.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Question 6 to 8 are based on the following data.",
+    "stem": "If 10 percent of all the faculty members under 40 at University <i>X</i> are in the fine arts department, approximately what percent of the faculty members in the fine arts department are under 40?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "75%",
+     "70%",
+     "60%",
+     "45%",
+     "30%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Faculty under 40 number 136 + 714 = 850, and 10% of that is 85 in fine arts. The fine arts department has 120 members, so 85/120 ≈ 71%, closest to 70%.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If the ratio of <i>x</i> to <i>y</i> is 2 to 3 and the ratio of <i>y</i> to <i>z</i> is 5 to 7, what is the ratio of <i>x</i> to <i>z</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2 to 7",
+     "5 to 12",
+     "6 to 35",
+     "10 to 21",
+     "14 to 15"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Make <i>y</i> the same in both ratios: <i>x</i>:<i>y</i> = 10:15 and <i>y</i>:<i>z</i> = 15:21, so <i>x</i>:<i>z</i> = 10:21.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If a liter of enamel is required to paint 16 square meters, how many liters of enamel are needed to paint the outside surfaces of a cube of volume 64 cubic meters?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "16",
+     "12",
+     "10",
+     "8",
+     "6"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "A cube of volume 64 has edge 4, so its surface area is 6 × 16 = 96 square meters. At 16 square meters per liter, 96/16 = 6 liters.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "nef",
+    "stim": null,
+    "dir": null,
+    "stem": "<p>If <i>x</i> + 2<i>y</i> = 4 and <i>x</i> − 2<i>y</i> = 2, what is the value of 2<i>x</i> − <i>y</i>?</p><p>Give your answer as a fraction.</p>",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "11/2",
+    "difficulty": 3,
+    "explanation": "Adding the equations gives 2<i>x</i> = 6, so <i>x</i> = 3. Then 2<i>y</i> = 1, so <i>y</i> = 1/2. Therefore 2<i>x</i> − <i>y</i> = 6 − 1/2 = 11/2.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate <u>all</u> such values.",
+    "stem": "A rectangular garden has a diagonal that is 26 feet long. If one side of the garden is between 8 feet and 12 feet long, which of the following values could be the area, in square feet, of the garden?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "195",
+     "200",
+     "240",
+     "265",
+     "280",
+     "300"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C",
+     "D"
+    ],
+    "difficulty": 4,
+    "explanation": "With one side <i>s</i>, the other is √(676 − <i>s</i><sup>2</sup>) and the area is <i>s</i>√(676 − <i>s</i><sup>2</sup>), which increases for <i>s</i> below about 18.4. At <i>s</i> = 8 the area is about 197.9 and at <i>s</i> = 12 about 276.8, so the area lies strictly between those values. Of the choices, 200, 240 (<i>s</i> = 10, other side 24) and 265 qualify.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Some researchers have plausibly suggested that the ______ of play behavior in animals experiencing stressful conditions is evidence that play has high biological costs.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "ubiquity",
+     "diminution",
+     "sophistication",
+     "diversity",
+     "existence"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "If play is costly, animals under stress would cut back on it, so a decrease, a diminution, would be the evidence.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "To (i)______ the Continental Army of the American Revolution in more (ii)______ terms, Holly A. Mayer would have us envision a functioning community consisting not only of rank-and-file soldiers and line officers but also of a whole variety of noncombatants as well: wives and children of enlistees, servants, volunteers, and managers and employees of various staff departments, representing at any given time up to 50 percent of this army community’s numbers.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "censure",
+      "glorify",
+      "comprehend"
+     ],
+     [
+      "holistic",
+      "unequivocal",
+      "circumscribed"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "The rest of the sentence broadens the picture to include noncombatants, so Mayer asks us to comprehend the army in more holistic (all-inclusive) terms.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Though the aboriginal rock carvings were mostly found in caves, protected from the rain, the incisions have a (i)______ appearance, as if the rocks had been (ii)______. It is not likely, however, that the inscriptions were ever very neat, having evidently been (iii)______ by some implement not well adapted to the purpose.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "rough",
+      "pristine",
+      "deliberate"
+     ],
+     [
+      "recently discovered",
+      "carefully prepared",
+      "subjected to weathering"
+     ],
+     [
+      "effaced",
+      "executed",
+      "refined"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "&ldquo;Though&rdquo; sets up a contrast with protection from rain: the incisions look rough, as if subjected to weathering. The final clause says they were never neat, having been executed with an ill-suited tool.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The student who will benefit most from this biography of Mark Twain is the one who wishes to study the phenomenon of the author as (i)______. It clearly shows that Twain, contemptuous as he may have been of the acquisitive society in which he lived, was ever (ii)______ money, but that his (iii)______ was almost inversely proportionate to his avarice. Usually a man with a keen eye for fraud and imposture, he was easily lured to invest in numerous improbable schemes.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "speculator",
+      "moralist",
+      "visionary"
+     ],
+     [
+      "disdainful of",
+      "lucky with",
+      "ravenous for"
+     ],
+     [
+      "acumen",
+      "enthusiasm",
+      "voracity"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "A"
+    ],
+    "difficulty": 4,
+    "explanation": "The investments point to Twain as a speculator. Despite his contempt for the acquisitive society he was ravenous for money, but his acumen (shrewdness) was inversely proportionate to his greed, as his gullibility in schemes shows.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Question 5 and 6 are based on this passage.",
+    "stem": "The author suggests that American scholars’ lack of attention to Merovingian mortuary remains prior to the 1970s was due in part to the",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "scholars’ focus on less complex aspects of Merovingian society",
+     "scholars’ lack of interest in the significance of Merovingian mortuary rites",
+     "superiority of historical and documentary sources as means of understanding Merovingian Gaul",
+     "scholars’ lack of access to information about excavations of Merovingian burial sites",
+     "reluctance of European medievalists to share information with American scholars"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The passage names, as of greater consequence, the small number of American archaeologists and American scholars’ lack of access to locally published and unpublished excavation reports.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Question 5 and 6 are based on this passage.",
+    "stem": "The passage suggests which of the following about pre-1970s research on Merovingian mortuary rites?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It focused more on sites outside of ancient Gaul than on sites in Gaul.",
+     "It was neglected largely because of a distaste for studies linked to death.",
+     "It tended to provide more information about later Merovingian society than about early Merovingian society.",
+     "It was more easily undertaken by European scholars than by American scholars.",
+     "It resulted in increased scholarly attention to skeletal fragments and artifacts."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Reports were locally published and inaccessible to American scholars, implying such research was more easily undertaken by Europeans. The distaste explanation is only a dismissal by European scholars, which the author sets aside as less consequential.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rcm",
+    "stim": "V2-g2",
+    "dir": "Question 7 to 9 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "According to the passage, the boxes of public opera houses served to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "create privacy for their occupants",
+     "frame the opera’s action for the audience",
+     "advertise the presence of their occupants"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "The box was a place of privacy, and seeing and being seen was a function of the house, so boxes advertised their occupants. The proscenium arch, not the boxes, framed the action.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "Regarding the &ldquo;crowned heads of Europe,&rdquo; the author implies which of the following?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Their presence in the opera audience influenced the kind of subject matter that operas presented.",
+     "They thought of Venice as an advantageous location for clandestine politics and diplomacy.",
+     "They took advantage of a Venetian tradition in order to amuse themselves.",
+     "Their use of the opera box made it fashionable for the Venetian upper classes.",
+     "They came to carnival to enjoy opera and the sight of masked revelers."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Masks were worn during carnival, attracting the crowned heads who could play there incognito. They used a Venetian custom of disguise for their own amusement.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "In the last paragraph, the author draws attention to the way that the opera box",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "encouraged the creation of operas with hidden political content",
+     "intensified opera’s identification with the social elite",
+     "led to the decline of the Venetian carnival",
+     "formalized social stratification within the audience",
+     "fitted independently identifiable tendencies in Venetian society"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The paragraph says public display was balanced by a passion for disguise, and the box, with door shut, was the equivalent of the mask: it fit a separate tendency in Venetian society.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "China has a long tradition of ______ the written word; whereas in Renaissance Europe, painting, sculpture, and architecture were viewed as the apex of artistic achievement, in China calligraphy was the preeminent art form.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "embellishing",
+     "venerating",
+     "preserving",
+     "studying",
+     "commodifying",
+     "exalting"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "Calligraphy being the preeminent art form means the written word was held in the highest regard: venerating and exalting.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "He was not ______ in the classroom; rather than punish misbehaving students, he tried to understand them and their feelings.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "draconian",
+     "autocratic",
+     "severe",
+     "liberal",
+     "polemical",
+     "magnanimous"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "He did not punish, so he was not harsh: draconian and severe both mean harsh. Autocratic is about domineering rule and has no partner among the choices.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Meteorology is one of the few fields of applied science that demands prediction; since prediction involves considerable uncertainty and uncertainty is ______ scientists, meteorology will continue to exist in a fraught intellectual space.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "mysterious to",
+     "anathema to",
+     "discredited by",
+     "pivotal for",
+     "repellent to",
+     "familiar to"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "A fraught space follows if uncertainty is disliked by scientists: anathema to and repellent to mean the same thing.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most strengthens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "For people who experience job-related stress, purposeful leisure-time activities are not generally a source of stress.",
+     "Generally, the people who experience the greatest job-related stress are those who have the least amount of leisure time.",
+     "Many people who are under great stress on the job have no particular desire to engage in purposeful leisure-time activities.",
+     "Medical treatments for people who have fallen ill do not usually include efforts to remove the stress that might have contributed to the illness.",
+     "Some inherently stressful jobs are so structured that the people holding those jobs are guaranteed adequate leisure time at reasonable intervals."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The argument says purposeful leisure activities protect against stress-induced illness by taking one’s mind off the job. If such activities are not themselves stressful, they cannot offset that benefit, which strengthens the conclusion.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Question 14 and 15 based on this passage.",
+    "stem": "The author suggests that the &ldquo;overwhelming majority&rdquo; initially rejected the idea of continental drift because",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "scientists could not imagine any plausible mechanisms for large-scale crustal mobility",
+     "influential studies had presented evidence contradicting the views of Wegener and Holmes",
+     "most geologists were firmly committed to the impossibility of continents changing their positions",
+     "the hypothesis of mobile continents had generated predictions that were difficult to verify",
+     "early versions of those hypotheses seemed incompatible with the plate tectonics theory"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The first sentence says the consensus that continents did not move was so strong that the contentions were initially rejected, so most geologists were firmly committed to the impossibility of continents changing position. The author explicitly rules out the lack of mechanisms.",
+    "keyNote": "Key lists B, but the passage says the rejection came from the strength of the consensus that continents could not move, which is choice C; B (contradicting studies) is never mentioned. Answer corrected to C."
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Question 14 and 15 based on this passage.",
+    "stem": "The author mentions &ldquo;a remarkable account&rdquo; primarily in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "cite evidence that had been used to support an early version of the plate tectonics theory",
+     "reject an assertion about the basis of a consensus among geologists in the early twentieth century",
+     "identify a factor that caused a shift of scientific opinion about the plate tectonics theory",
+     "propose a revision to the current chronology for the acceptance of the plate tectonics theory",
+     "argue that the consensus about the immobility of continents was not as strong as previously assumed"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The author says it is sometimes argued the rejection was due to a lack of mechanisms, but this is incorrect, and mentions Holmes’s remarkable account as evidence that mechanisms had been proposed. This rejects an assertion about the basis of the consensus.",
+    "keyNote": "Key lists D, but the passage uses Holmes's account to rebut the claim that the consensus rested on a lack of mechanisms, which is choice B; D (revising the chronology) has no support. Answer corrected to B."
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>abc</i> ≠ 0",
+    "qa": "<span class=\"fr\"><span><i>a</i></span><span><i>b</i></span></span> ÷ <span class=\"fr\"><span><i>c</i></span><span><i>b</i></span></span>",
+    "qb": "1 ÷ <span class=\"fr\"><span><i>c</i></span><span><i>a</i></span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Quantity A = <span class=\"fr\"><span><i>a</i></span><span><i>b</i></span></span> ÷ <span class=\"fr\"><span><i>c</i></span><span><i>b</i></span></span> = <span class=\"fr\"><span><i>a</i></span><span><i>b</i></span></span> × <span class=\"fr\"><span><i>b</i></span><span><i>c</i></span></span> = <span class=\"fr\"><span><i>a</i></span><span><i>c</i></span></span>. Quantity B = 1 ÷ <span class=\"fr\"><span><i>c</i></span><span><i>a</i></span></span> = <span class=\"fr\"><span><i>a</i></span><span><i>c</i></span></span>. They are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the rectangular coordinate plane, both points (2, 5) and (10, 2) are on circle <i>C</i>.",
+    "qa": "The radius of circle <i>C</i>",
+    "qb": "5",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The two points are √(8<sup>2</sup> + 3<sup>2</sup>) = √73 ≈ 8.54 apart, and a chord is at most a diameter, so the radius is at least about 4.27. A circle through both points can have a radius below 5 (about 4.3 to 5) or above 5, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>a</i> is a positive integer.",
+    "qa": "<i>a</i>(<i>a</i><sup><i>a</i></sup>)",
+    "qb": "(<i>a</i> + 1)<sup><i>a</i></sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "Quantity A is <i>a</i><sup><i>a</i>+1</sup>. For <i>a</i> = 1, A = 1 and B = 2 (B greater). For <i>a</i> = 3, A = 81 and B = 64 (A greater). The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The diameter of wheel <i>A</i> is half the diameter of wheel <i>B</i>. Each wheel rolls along a flat surface without slippage.",
+    "qa": "The number of revolutions that wheel <i>A</i> makes in traveling 5,000 feet",
+    "qb": "The number of revolutions that wheel <i>B</i> makes in traveling 2,500 feet",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Revolutions equal distance divided by circumference. If wheel <i>B</i> has diameter <i>d</i>, wheel <i>A</i> has <i>d</i>/2. A makes 5,000/(π<i>d</i>/2) = 10,000/(π<i>d</i>) revolutions; B makes 2,500/(π<i>d</i>). Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<p>Let <i>C</i> be the set of integers between 1 and 101 that are multiples of 3.</p><p>Let <i>D</i> be the set of integers between 1 and 101 that are multiples of 5.</p>",
+    "qa": "The number of integers in the set <i>C</i> ∩ <i>D</i>",
+    "qb": "6",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The intersection is the multiples of 15 between 1 and 101: 15, 30, 45, 60, 75, 90. That is 6 integers (105 is too large), equal to Quantity B.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In a certain housing development, the average price of homes in 1990 was $175,000 and the average price in 1993 was $260,000. In this housing development, the average price of homes in 1990 was approximately what percent less than the average price in 1993?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "22%",
+     "33%",
+     "49%",
+     "67%",
+     "85%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The difference is 260,000 − 175,000 = 85,000, and 85,000/260,000 ≈ 0.327, about 33%.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-plane, the circle shown is the graph of <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> = 4. Which of the following best represents the graph of the circle and the line <i>y</i> − <i>x</i> + 2 = 0?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<img src=\"data/fig/s09/Q2-07-A.png\" alt=\"Graph A\">",
+     "<img src=\"data/fig/s09/Q2-07-B.png\" alt=\"Graph B\">",
+     "<img src=\"data/fig/s09/Q2-07-C.png\" alt=\"Graph C\">",
+     "<img src=\"data/fig/s09/Q2-07-D.png\" alt=\"Graph D\">",
+     "<img src=\"data/fig/s09/Q2-07-E.png\" alt=\"Graph E\">"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s09/Q2-07.png",
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The line is <i>y</i> = <i>x</i> − 2, with slope 1 and intercepts (2, 0) and (0, −2). Both intercepts lie on the circle of radius 2, so the line crosses the circle at the right end of the horizontal axis and the bottom of the vertical axis. Choice D shows this.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "From a set of 100 numbers, half were selected to form group I, and 60 percent of the remaining numbers were selected to form group II. The average (arithmetic mean) of the numbers in group I is 24.4, and the average of the numbers in group II is 31.5. Which of the following is closest to the average of the numbers in groups I and II combined?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "27.1",
+     "27.6",
+     "27.8",
+     "28.0",
+     "28.3"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Group I has 50 numbers with sum 50 × 24.4 = 1,220. Group II has 60% of the remaining 50, which is 30 numbers, with sum 30 × 31.5 = 945. The combined average is 2,165/80 ≈ 27.06, closest to 27.1.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "<p>An apple falls to the ground from a tree branch 8 meters above the ground. The apple’s height above the ground <i>t</i> seconds after it starts falling is <i>H</i> meters, where <i>H</i> = 8 − 4.9<i>t</i><sup>2</sup>. How many seconds after the apple starts falling does it hit the ground?</p><p>Give your answer to the <u>nearest 0.1 second</u>.</p>",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "1.3",
+    "difficulty": 3,
+    "explanation": "The apple hits the ground when <i>H</i> = 0: 4.9<i>t</i><sup>2</sup> = 8, so <i>t</i><sup>2</sup> ≈ 1.633 and <i>t</i> ≈ 1.28, which rounds to 1.3 seconds.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A bag contains 6 balls of which 2 are red and 4 are green. If 2 balls are to be chosen at random one after the other, without replacement, what is the probability that the second ball chosen will be red?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>6</span></span>",
+     "<span class=\"fr\"><span>1</span><span>5</span></span>",
+     "<span class=\"fr\"><span>1</span><span>3</span></span>",
+     "<span class=\"fr\"><span>2</span><span>5</span></span>",
+     "<span class=\"fr\"><span>2</span><span>3</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "By symmetry the second ball is equally likely to be any ball, so P(red) = 2/6 = 1/3. Check: (2/6)(1/5) + (4/6)(2/5) = 2/30 + 8/30 = 1/3.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Which of the following is equal to √<span class=\"ol\">25(<i>x</i> + 1)</span> + 4√<span class=\"ol\"><i>x</i> + 1</span>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "√<span class=\"ol\">29(<i>x</i> + 1)</span>",
+     "√<span class=\"ol\">33(<i>x</i> + 1)</span>",
+     "√<span class=\"ol\">41(<i>x</i> + 1)</span>",
+     "√<span class=\"ol\">66(<i>x</i> + 1)</span>",
+     "√<span class=\"ol\">81(<i>x</i> + 1)</span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "√<span class=\"ol\">25(<i>x</i> + 1)</span> = 5√<span class=\"ol\"><i>x</i> + 1</span>, so the sum is 9√<span class=\"ol\"><i>x</i> + 1</span> = √<span class=\"ol\">81(<i>x</i> + 1)</span>.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Machines <i>A</i>, <i>B</i>, and <i>C</i> produce widgets at their respective constant rates. Machine <i>A</i> produces <i>n</i> widgets in <i>x</i> hours, machine <i>B</i> produces <i>n</i> widgets in 2<i>x</i> hours, and machine <i>C</i> produces <i>n</i> widgets in 3<i>x</i> hours. In terms of <i>x</i>, how many hours does it take the three machines, working simultaneously at their respective constant rates, to produce <i>n</i> widgets?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>11</span></span><i>x</i>",
+     "<span class=\"fr\"><span>1</span><span>6</span></span><i>x</i>",
+     "<span class=\"fr\"><span>6</span><span>11</span></span><i>x</i>",
+     "<span class=\"fr\"><span>11</span><span>6</span></span><i>x</i>",
+     "2<i>x</i>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Rates in widgets per hour are <i>n</i>/<i>x</i>, <i>n</i>/(2<i>x</i>) and <i>n</i>/(3<i>x</i>), totaling <i>n</i>/<i>x</i> × (1 + 1/2 + 1/3) = 11<i>n</i>/(6<i>x</i>). Time to make <i>n</i> widgets is 6<i>x</i>/11.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate <u>all</u> such statements.",
+    "stem": "<p>For two statistics classes, class <i>A</i> and class <i>B</i>, there are more students in class <i>A</i> than in class <i>B</i>. The heights of the students in both classes were measured.</p><p>Which of the following statements <u>individually</u> provide(s) sufficient additional information to conclude that the average (arithmetic mean) height of the students in class <i>A</i> is greater than the average height of the students in class <i>B</i>?</p>",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The average height of the students in class <i>A</i> is greater than the median height of the students in class <i>B</i>.",
+     "The height of the tallest student in class <i>B</i> is less than the average height of the students in class <i>A</i>.",
+     "The height of the shortest student in class <i>A</i> is greater than the median height of the students in class <i>B</i>."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Statement 2 works: the mean of <i>B</i> cannot exceed its tallest student, and that height is below the mean of <i>A</i>. Statement 1 compares the mean of <i>A</i> only with the median of <i>B</i>, and a skewed <i>B</i> can have a mean well above its median. Statement 3 has the same flaw: the shortest in <i>A</i> beats the median of <i>B</i>, but <i>B</i> could still have a higher mean.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the remainder when 3<sup>73</sup> is divided by 5?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "3",
+    "difficulty": 3,
+    "explanation": "Powers of 3 end in 3, 9, 7, 1 repeating with period 4, so remainders mod 5 are 3, 4, 2, 1. Since 73 = 4 × 18 + 1, 3<sup>73</sup> has the same remainder as 3<sup>1</sup>, which is 3.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The tick marks shown on the number line are evenly spaced. Points <i>D</i> and <i>E</i> have coordinates of 4<sup>10</sup> and 4<sup>11</sup>, respectively. The point that has a coordinate of 4<sup>9</sup> is",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "point <i>A</i>",
+     "between points <i>A</i> and <i>B</i>",
+     "between points <i>B</i> and <i>C</i>",
+     "point <i>C</i>",
+     "between points <i>C</i> and <i>D</i>"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s09/Q2-15.png",
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "Three equal gaps span <i>D</i> to <i>E</i>, whose distance is 4<sup>11</sup> − 4<sup>10</sup> = 3 × 4<sup>10</sup>, so each gap is 4<sup>10</sup>. Then <i>C</i> = 0, <i>B</i> = −4<sup>10</sup> and <i>A</i> = −2 × 4<sup>10</sup>. Since 0 &lt; 4<sup>9</sup> &lt; 4<sup>10</sup>, the point lies between <i>C</i> and <i>D</i>.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "V2 Q14: key lists B; solved as C (passage says the consensus that continents could not move caused the rejection). Answer set to C, see keyNote.",
+  "V2 Q15: key lists D; solved as B (author rejects the claim that the rejection rested on a lack of mechanisms). Answer set to B, see keyNote. The key looks shifted/wrong for these two items.",
+  "In the screenshots, V1 Q11 highlights the sentence beginning 'Some critics have asserted...' (shown with <mark>); V2 Q14 highlights 'overwhelming majority' and V2 Q15 'remarkable account' (quoted in the stems, not marked in the passage).",
+  "Q1 Q6-8 data: the pie chart is kept as an image (data/fig/s09/Q1-g1.png) and its percentages are also given in the stimulus text; the table is transcribed as HTML.",
+  "Q2 Q7 answer choices are small graph images (Q2-07-A..E.png), embedded as <img> tags in the choices.",
+  "Q2 Q2 coordinates read as (2, 5) and (10, 2) (no minus sign visible); this agrees with key D.",
+  "Em dashes inside passages and ' - ' in the AWA prompt are kept as shown on screen."
+ ]
+}

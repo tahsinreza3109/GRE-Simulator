@@ -1,0 +1,1265 @@
+{
+ "set": 13,
+ "awa": {
+  "prompt": "Claim: The surest indicator of a great nation must be the achievements of its rulers, artists, or scientists.<br>Reason: Great achievements by a nation&rsquo;s rulers, artists, or scientists will ensure a good life for the majority of that nation&rsquo;s people.",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "Q1-g1": {
+   "html": "<p><b>South Korea&rsquo;s Exports and Imports in 2009</b></p><p>Exports (Total: $363.5 billion): China 23.9%, United States 10.4%, Japan 6.0%, Saudi Arabia 1%, Singapore 3.7%, Other Countries 55.0%.</p><p>Imports (Total: $323.1 billion): China 16.8%, United States 9.0%, Japan 15.3%, Saudi Arabia 6.1%, Singapore 2.4%, Other Countries 50.4%.</p>",
+   "sentences": null,
+   "figure": "data/fig/s13/Q1-g1.png"
+  },
+  "V1-g1": {
+   "html": "<p>Although seventeenth-century Europeans thought of the blue-and-white porcelain they imported as quintessentially Chinese, the style was a borrowed, or at least adapted, one. When Chinese potters began firing true porcelain in the fourteenth century, both China and Persia were under Mongol rule, facilitating trade between the two regions. Persians had prized imported Chinese ceramics since the 700s. Unable to match the whiteness of the Chinese imports&rsquo; clay, Persian potters masked gray clay with white glaze decorated with blue figures using local cobalt. Chinese potters adjusted the look of their products to appeal to Persian buyers, incorporating cobalt decoration into their designs. As Chinese cobalt is paler than Persian cobalt, Chinese potters began importing Persian cobalt to produce a color intended to appeal to Persian buyers.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>The trader&rsquo;s dilemma, which typically occurs in peasant villages, arises in two contexts. First, the trader buys agricultural products in his or her village; although these products are often resold outside the village at a market, where laws of supply and demand exist and profit margins are rather limited, the trader nevertheless feels morally obliged to pay fellow villagers a good price for their products or even eventually to share profits with those villagers. Second, in his or her village shop, the trader sells imported products, but because of villagers&rsquo; constrained finances must do so at reduced price, or even on credit. In both cases, the trader confronts the risk of either losing working capital or losing the respect and moral support of neighbors and kinfolk.</p><p>A classical way out of the dilemma, according to Evers, is sociocultural differentiation of peasants and traders into two separate, locally coexisting moral communities. Evers&rsquo; point is theoretically significant because it implies that such differentiation may be economically rather than politically motivated. Thus, while in many societies traders are strangers, a migrant minority, it may also happen that a resident trading minority itself creates cultural distance in order to find a solution for the trader&rsquo;s dilemma, which thus may drive sociocultural change.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>In 1838, twenty-nine years before publishing his translation of Dante&rsquo;s <i>Inferno</i>, Henry Wadsworth Longfellow wrote that &ldquo;to understand Dante . . . it is absolutely necessary to understand the Italian Language.&rdquo; How true was Longfellow to his own dictum? Judging by the problems he had in composing a simple inscription, his ability to express himself in Italian was probably modest. However, this does not mean his understanding of the written language was inadequate. Longfellow&rsquo;s translation is on the whole not only correct but accurate and attentive to the semantic nuances of the original. Indeed, the literalness of his translation shows he understood Dante&rsquo;s language so well that he felt duty bound to render into English its extraordinary precision, richness, and variety.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>It makes sense for large grazing animals to leave the Serengeti Plain in the dry season. The grass there stops growing soon after the rains cease. The wildebeests and zebras then head northwest, to the region of higher rainfall where there is still plenty of grass amid the acacia woodlands. But why do they ever leave those woodlands, especially after the rains have started and the amount of green forage is increasing? Recent studies have shown that grass on the Serengeti Plain contains higher concentrations of protein. This difference could be important to a lactating wildebeest or zebra. Even more striking, however, are the differences in the amounts of calcium and phosphorus available to grazers in the two habitats. Concentrations of calcium in grass samples from the Serengeti Plain are, on average, 40 percent greater than in samples from the northwestern woodlands; phosphorus concentrations are double. The calcium difference may not be very significant, as even the levels found in the woodlands should be adequate. But the concentration of phosphorus in the woodland forage appears to be below the level a lactating female wildebeest requires. In domestic livestock, phosphorus deficiencies have been linked to reduced fertility and milk yield and to other problems; similar problems presumably would affect wild grazers too.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>To reduce traffic congestion on Lochley city streets, a new road will be built to bypass the city. The road will offer a faster commute to nearly all people who live in suburbs and now commute via Lochley&rsquo;s streets to their jobs in other suburbs. Those cars constitute one-quarter of the cars now using Lochley&rsquo;s streets each weekday. Thus after the bypass road has been built, weekday traffic congestion on Lochley&rsquo;s streets will be substantially reduced.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>Bowles et al. posit a positive relationship between Scandinavian settlement locations during the period of Viking expansion, beginning in the 8th century, and availability of bog iron at these locations. They cite Eriksson&rsquo;s 1961 map that plots locations of major settlements in relation to known areas where bog iron could have been extracted. Two settlements in particular, Telemark and Bergslagen, were near numerous pockets of available bog iron. The map shows a lack of settlements where evidence for bog iron deposits is lacking. Trondheim is the only settlement of a noticeable distance from any deposit. It may be that our knowledge is incomplete regarding the location of bog iron deposits at that time, or Trondheim may have been used to gather other resources.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "She was a star adored by directors for her ______: there was no volatile temperament; there were no tantrums.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "grandiloquence",
+     "candor",
+     "pulchritude",
+     "equanimity",
+     "irascibility"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "The colon explains the blank: no volatile temperament and no tantrums means a calm disposition, which is equanimity.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Although there is certainly no (i)______ for overcoming (ii)______ mind-set among students, there are numerous materials, approaches, and exercises that, if used creatively, can help students gain glimpses of how other individuals think of themselves and see their worlds.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "panacea",
+      "justification",
+      "impetus"
+     ],
+     [
+      "a rationalist",
+      "a materialistic",
+      "an insular"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "There is no single cure-all (panacea) for overcoming an insular mind-set, though many materials can still help students see how others view themselves and their worlds.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Although celluloid film does record traces of real light reflected by real objects, this does not (i)______ its representational truth: the image is still prone to technical manipulation. Conversely, digital video&rsquo;s lack of a physical, photochemical trace does not (ii)______: digital video can just as well (iii)______ the presence of real objects at a given moment in time.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "affect",
+      "exhaust",
+      "guarantee"
+     ],
+     [
+      "preclude authenticity",
+      "allow for inventiveness",
+      "guard against deception"
+     ],
+     [
+      "mask",
+      "signal",
+      "ensure"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Film having a trace does not guarantee truth, since images can be manipulated. Conversely, digital lacking a trace does not preclude authenticity, because digital video can just as well signal the presence of real objects.",
+    "keyNote": "Printed key lists C,C,A. The logical converse of the first sentence is that lacking a trace does not preclude authenticity (A) and that digital video can just as well signal (B) real objects; the keyed 'guard against deception' / 'mask' does not form the required contrast. Corrected to C,A,B."
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "The author mentions &ldquo;Mongol rule&rdquo; primarily in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "explain how the Chinese came to fire true porcelain in the fourteenth century",
+     "suggest that the Chinese had not always been willing to export their ceramic goods",
+     "account for an assumption made by Europeans about Chinese blue-and-white porcelain",
+     "identify a factor that ultimately affected the style of Chinese porcelain imported by Europeans",
+     "cast doubt on an explanation for the adoption of certain Persian designs by Chinese potters"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Mongol rule is cited as the condition that facilitated trade between China and Persia, which led Chinese potters to adapt their style to Persian tastes and so shaped the porcelain Europeans later imported.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rcm",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "The passage suggests which of the following about trade between China and Persia?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It involved commerce in both finished goods and raw materials.",
+     "It was more economically important to the Chinese than it was to the Persians.",
+     "It was the central economic focus of the Mongol Empire."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Chinese ceramics (finished goods) were imported by Persia and Persian cobalt (a raw material) by China, so trade covered both. The passage gives no basis for the other two statements.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Theses defended by contemporary philosophers under the banner of metaphysics typically ______ the claims of science; that is, they cannot be borne out by experiment as the claims of science are expected to be.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "derive from",
+     "originate in",
+     "contravene",
+     "challenge",
+     "transcend",
+     "go beyond"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Claims that cannot be tested by experiment lie beyond what science can verify, so transcend and go beyond are alike in meaning.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "&ldquo;Revolutionary&rdquo; and &ldquo;unique&rdquo; are words that have become ______: every century in human history is described as unique, and every year, somewhere in the world, some event is characterized as revolutionary.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "overused",
+     "interchangeable",
+     "confused",
+     "distorted",
+     "trite",
+     "contentious"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "E"
+    ],
+    "difficulty": 2,
+    "explanation": "The words are applied constantly, so they are overused and trite.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The Chippewa regarded their treaties with the federal government as solemn covenants and therefore, throughout the twentieth century, met efforts by governmental officials to ______ those treaties with both open and hidden resistance.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "replicate",
+     "abrogate",
+     "respect",
+     "renegotiate",
+     "nullify",
+     "honor"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Because the Chippewa held the treaties sacred, they resisted official efforts to cancel them: abrogate and nullify.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The scientific study of laughter faces a frustrating paradox: ideal experiments take place in rigidly controlled environments with all but the most salient variables eliminated, but such sterile settings are often ______ laughter.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "inimical to",
+     "devoid of",
+     "subverted by",
+     "adverse to",
+     "replete with",
+     "rife with"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Sterile settings create a paradox only if they work against laughter, so inimical to and adverse to fit.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "Which of the following gives the most accurate definition of the trader&rsquo;s dilemma, as it is presented in the passage?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The impossibility of both remaining a part of the village&rsquo;s social structure and maintaining economic relations outside the village",
+     "The conflict involved in sharing profits with both fellow villagers and people outside the village",
+     "The difficulty of fulfilling both social obligations to neighbors and the economic imperatives of business",
+     "The conflict between the need as a buyer to keep prices low and the need as a seller to have customers who can afford imported goods",
+     "The difficulty of maintaining a distance from clients and customers while remaining part of their community"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The trader feels a moral obligation to neighbors (good prices, reduced prices, credit) that conflicts with the economic need to protect working capital.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "According to the passage, the &ldquo;sociocultural change&rdquo; alluded to in the passage would occur as a result of",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "outside influences being brought to the village by villagers who travel as traders",
+     "a rejection of individual economic interests in favor of communal political interests as a motive for action",
+     "the recognition by peasant farmers that their interests were aligned with those of traders",
+     "some villagers adopting cultural practices that imitate those of migrant traders",
+     "a social segmentation within a village that reflects differentiated economic roles"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The change is the differentiation of peasants and traders into separate moral communities, that is, a social segmentation within the village reflecting differentiated economic roles.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "It can be inferred that the &ldquo;way out of the dilemma&rdquo; described by Evers works by allowing",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "prices to be set by a market in which there are many buyers and many sellers",
+     "people from outside the village to play the role of economic intermediary between the village and the outside world",
+     "traders to fill dissociated roles as buyers and sellers on one hand and as neighbors and members of the village&rsquo;s moral community on the other",
+     "villagers a greater range of options when they are selling their produce or buying supplies",
+     "a weakening of the social and cultural bonds between traders and the people from whom they buy and to whom they sell"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Separating traders and peasants into distinct moral communities weakens the social and cultural bonds between traders and the people they buy from and sell to, removing the conflicting obligations.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A car is traveling at a constant speed of 1.3 kilometers per minute.<br>(1 mile = 1.6 kilometers, rounded to the nearest 0.1 kilometer.)",
+    "qa": "The speed of the car, in miles per hour",
+    "qb": "61 miles per hour",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "1.3 km/min &times; 60 = 78 km/h; 78 &divide; 1.6 = 48.75 miles per hour, which is less than 61, so Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The probability that event <i>A</i> will occur is 0.35, and the probability that event <i>B</i> will occur is 0.43.",
+    "qa": "The probability that both events will occur",
+    "qb": "0.40",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The probability that both events occur cannot exceed the smaller individual probability, 0.35, which is less than 0.40. Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>k</i> and <i>n</i> are positive integers and <i>k</i> + <i>n</i> is an odd integer.",
+    "qa": "(&minus;1)<sup><i>k</i>+<i>n</i></sup>",
+    "qb": "(&minus;1)<sup><i>k</i><sup>2</sup>+<i>n</i></sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "<i>k</i><sup>2</sup> has the same parity as <i>k</i>, so <i>k</i><sup>2</sup> + <i>n</i> is odd just as <i>k</i> + <i>n</i> is. Both quantities equal (&minus;1) raised to an odd power, which is &minus;1.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "0 &lt; <i>y</i> &lt; <i>x</i> &lt; 90",
+    "qa": "The area of triangular region <i>XYZ</i>",
+    "qb": "The area of triangular region <i>KLM</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s13/Q1-04.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Each triangle has sides 3 and 4 with included angle <i>x</i>&deg; or <i>y</i>&deg;, so area = (1/2)(3)(4) sin(angle) = 6 sin(angle). Sine increases on 0&deg; to 90&deg;, so sin <i>x</i>&deg; &gt; sin <i>y</i>&deg; and Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "If 5<i>y</i> + 6 &lt; &minus;19, which of the following is a possible value of <i>y</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "&minus;6",
+     "&minus;5",
+     "&minus;4",
+     "&minus;3",
+     "&minus;2"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 1,
+    "explanation": "5<i>y</i> &lt; &minus;25, so <i>y</i> &lt; &minus;5. Only &minus;6 satisfies this.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "The dollar amount of exports to Japan was what fraction of the total dollar amount of exports to the five countries named in the graphs?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>3</span><span>50</span></span>",
+     "<span class=\"fr\"><span>1</span><span>9</span></span>",
+     "<span class=\"fr\"><span>2</span><span>15</span></span>",
+     "<span class=\"fr\"><span>3</span><span>20</span></span>",
+     "<span class=\"fr\"><span>1</span><span>5</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The five named countries account for 23.9 + 10.4 + 6.0 + 1 + 3.7 = 45% of exports. Japan is 6.0% of the total, so the fraction is 6/45 = 2/15.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "ne",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "What was the average (arithmetic mean) dollar amount of exports for the five countries named in the graphs?<br><br>Give your answer to the nearest billion dollars.<br><br>$ ______ billion",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "33",
+    "difficulty": 2,
+    "explanation": "The five countries total 45% of $363.5 billion = $163.575 billion. Dividing by 5 gives about $32.7 billion, which rounds to 33.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "The total dollar amount of exports to the countries in the &ldquo;Other Countries&rdquo; category was approximately what percent greater than the total dollar amount of imports from the countries in the &ldquo;Other Countries&rdquo; category?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5%",
+     "11%",
+     "15%",
+     "19%",
+     "23%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Exports: 0.55 &times; 363.5 &asymp; 199.9 billion. Imports: 0.504 &times; 323.1 &asymp; 162.8 billion. (199.9 &minus; 162.8)/162.8 &asymp; 0.228, about 23%.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Five-sixths of six-fifths is equal to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>25</span><span>36</span></span>",
+     "1",
+     "<span class=\"fr\"><span>36</span><span>25</span></span>",
+     "<span class=\"fr\"><span>61</span><span>30</span></span>",
+     "5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 1,
+    "explanation": "(5/6) &times; (6/5) = 1.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The figure shown is the painted design on a square floor with sides of length 4 meters. The design consists of a small center square and 4 identical trapezoids. If the length of a side of the small square is 2 meters, what is the perimeter, in meters, of one of the trapezoids?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "4 + 2√<span class=\"ol\">2</span>",
+     "4 + 3√<span class=\"ol\">2</span>",
+     "6 + √<span class=\"ol\">2</span>",
+     "6 + 2√<span class=\"ol\">2</span>",
+     "6 + 3√<span class=\"ol\">2</span>"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s13/Q1-10.png",
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Each trapezoid has bases 4 and 2 and height (4 &minus; 2)/2 = 1. Each leg is the hypotenuse of a 1-1 right triangle, so &radic;2. Perimeter = 4 + 2 + 2&radic;2 = 6 + 2&radic;2.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such values.",
+    "stem": "The perimeter of rectangle <i>ABCD</i> is 20, and the length of each side is an integer. Which of the following values could be the length of diagonal <i>AC</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "√<span class=\"ol\">82</span>",
+     "√<span class=\"ol\">68</span>",
+     "√<span class=\"ol\">58</span>",
+     "√<span class=\"ol\">52</span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "The adjacent sides sum to 10, so the integer pairs are (1,9), (2,8), (3,7), (4,6), (5,5). The diagonal squared is 82, 68, 58, 52, 50 respectively, so all four listed values are possible.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "A company announced that next year&rsquo;s annual salary of each of its employees will be 5 percent greater than this year&rsquo;s salary, plus $500 times the number of years of service that the employee has this year. If next year&rsquo;s annual salary of an employee who has 4 years of service this year will be $38,330, what is the employee&rsquo;s annual salary this year?<br><br>$ ______",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "34600",
+    "difficulty": 3,
+    "explanation": "1.05<i>s</i> + 500(4) = 38,330, so 1.05<i>s</i> = 36,330 and <i>s</i> = 34,600.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The growth of kelp in the kelp bed communities of the North Pacific Ocean is ______ sea otters: the otters prey on kelp-eating sea urchins, keeping the urchin population in check.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "impeded by",
+     "detected by",
+     "invisible to",
+     "facilitated by",
+     "disruptive for"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Otters eat the urchins that eat kelp, so kelp growth is facilitated by otters.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Among historians, conjecture and grand vision have given way to (i)______, an intensified focus on ever smaller units of time and space, and a (ii)______ to build analytical frames that can fully articulate the broad sweep of history.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "abstraction",
+      "specialization",
+      "polemicism"
+     ],
+     [
+      "pervasive reluctance",
+      "heedless scramble",
+      "grudging willingness"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "The appositive 'an intensified focus on ever smaller units' defines specialization, and giving up grand frames implies a pervasive reluctance to build them.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "By using (i)______ prose throughout, the contributors to this anthology have been able to make their subject seem (ii)______ in the extreme&mdash;of concern only to one another.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "luminous",
+      "esoteric",
+      "colloquial"
+     ],
+     [
+      "parochial",
+      "pragmatic",
+      "egalitarian"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Obscure, insider (esoteric) prose makes the subject seem parochial, of concern only to the contributors themselves.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The author&rsquo;s new novel is everything that her first was not: obvious and (i)______ rather than understated and subtly shaded. Instead of quietly revealing themselves through tiny, unexpected gestures, the characters are forced to make (ii)______ statements that announce exactly what they are thinking and serve primarily to underscore the author&rsquo;s sociological points. There are occasional glimpses of the (iii)______ and emotional wisdom so lavishly demonstrated in the author&rsquo;s previous novel&mdash;gifts, the reader hopes, that will be more fruitfully employed in her next.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "intuitive",
+      "insidious",
+      "melodramatic"
+     ],
+     [
+      "allusive",
+      "equivocal",
+      "tendentious"
+     ],
+     [
+      "political agenda",
+      "literary pretension",
+      "psychological acuity"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "C",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Obvious and melodramatic contrasts with understated and subtly shaded; statements serving to underscore points are tendentious; the previous novel's gifts are psychological acuity and emotional wisdom.",
+    "keyNote": "Printed key lists A,C,C. 'Intuitive' cannot be the opposite of 'understated and subtly shaded' (it would make the clause incoherent); 'melodramatic' fits. Corrected to C,C,C."
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "The author cites Longfellow&rsquo;s remarks from 1838 in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "emphasize the number of years Longfellow had spent lecturing and writing about Dante before publishing his translation",
+     "contrast Longfellow&rsquo;s approach to Dante as a scholar with his approach as a translator",
+     "summarize Longfellow&rsquo;s approach to literary study",
+     "provide a criterion by which to evaluate Longfellow&rsquo;s translation",
+     "clarify the objection made by Longfellow during the 1830s to previous translations of Dante&rsquo;s works"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The quoted dictum sets a standard (understanding Italian), and the author then asks how true Longfellow was to it, so it serves as a criterion for evaluating his translation.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rcm",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "Which of the following does the author cite as support in assessing Longfellow&rsquo;s knowledge of the Italian language?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The difficulty with which he composed in Italian",
+     "The richness and variety of his scholarly writings on Dante",
+     "The literal nature of his translation"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "The author cites the literal nature of the translation as evidence of his understanding of Dante's Italian. The author does not cite his scholarly writings.",
+    "keyNote": "Key lists C only. Choice A (trouble composing an inscription) is also cited by the author as evidence about his command of Italian, so A and C could be defended; key answer kept."
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "describe a behavior",
+     "counter an argument",
+     "propose some research",
+     "contrast some findings",
+     "suggest an explanation"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "The passage poses a puzzle (why do the animals leave the woodlands?) and proposes an explanation based on mineral and protein differences.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "It can be inferred from the passage that the concentration of calcium in the grass of the Serengeti Plain",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "results from the relatively arid climate",
+     "has not yet been adequately researched",
+     "decreases over the course of the rainy season",
+     "could well be greater than is needed by lactating zebras",
+     "is a more important factor than protein in explaining grazers&rsquo; migrations"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The passage says even the lower woodland calcium levels should be adequate, so the higher Serengeti levels could well exceed what lactating zebras need.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rcm",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage. Consider each of the choices separately and select all that apply.",
+    "stem": "It can be inferred from the passage that when lactating, female wildebeests",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "are likely to have an elevated protein requirement",
+     "require a larger amount of phosphorus than of calcium",
+     "would benefit from being in the Serengeti portion of their migration cycle"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Protein is said to matter to a lactating animal (A), and the Serengeti grass has more phosphorus, which woodland forage lacks for a lactating female (C). The passage does not compare their phosphorus and calcium needs.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In his article, Bazerman highlights Edison&rsquo;s ______ manipulation of the press, including gifts of stock to friendly reporters.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "modest",
+     "decorous",
+     "bashful",
+     "brazen",
+     "criminal",
+     "barefaced"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Giving stock to reporters is shameless, so brazen and barefaced.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Computerized facial-recognition systems can be ______ by any number of factors, from the dirt caked on a camera lens to a hat pulled low over a subject&rsquo;s face.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "neutralized",
+     "calibrated",
+     "augmented",
+     "ameliorated",
+     "stymied",
+     "confounded"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Dirt and hats would impair or thwart the system: neutralized and stymied.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Since the data we have analyzed are so ______, it would be hazardous to draw a definite conclusion.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "copious",
+     "overwhelming",
+     "meager",
+     "paltry",
+     "abundant",
+     "uncertain"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "Too little data makes a firm conclusion hazardous: meager and paltry.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, most strengthens the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Only a relatively small reduction in traffic congestion could be achieved by widening existing streets in Lochley.",
+     "Most of the suburban commuters now using city streets in traveling to jobs in other suburbs travel one person to a car.",
+     "Commuters who travel from homes in Lochley to jobs in the suburbs account for a small proportion of Lochley&rsquo;s traffic.",
+     "Few of the people who currently commute through Lochley stop there for shopping or other activities.",
+     "After the bypass road is built, Lochley will perform more of its maintenance work on city streets on weekdays."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The argument needs the bypass to remove those cars from Lochley's streets entirely. If few of those commuters stop in Lochley, then they contribute only through-traffic that the bypass will take away.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The author mentions &ldquo;other resources&rdquo; primarily in order to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "acknowledge that bog iron was only one of many resources required by Viking settlements",
+     "provide an interpretation of a particular ambiguity in Eriksson&rsquo;s map of Viking settlements",
+     "offer a possible explanation for differences in the ways in which various Viking settlements exploited natural resources",
+     "challenge a particular assumption about the resemblance of Trondheim to Telemark and Bergslagen",
+     "introduce a possible explanation for a discrepancy between the evidence provided by Eriksson&rsquo;s map and the view put forth by Bowles et al."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "Trondheim is the one settlement far from bog iron, which conflicts with Bowles et al.; the author offers other resources as a possible explanation for that discrepancy.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The author of the passage would be most likely to agree with which of the following assertions about Trondheim?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It was likely established as a settlement before the Vikings began to use bog iron.",
+     "It could possibly have resembled Telemark and Bergslagen in its proximity to bog iron deposits.",
+     "It was more distant from other population centers than were Telemark and Bergslagen.",
+     "Its inhabitants likely had access to a wider range of natural resources than did those who lived in Telemark and Bergslagen.",
+     "Its location may have prevented it from becoming as important a settlement as were those nearer to bog iron deposits."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The author says knowledge of deposits may be incomplete, so Trondheim could in fact have had nearby bog iron like Telemark and Bergslagen.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Each of the polygons is inscribed in its respective circle.",
+    "qa": "<i>x</i>",
+    "qb": "<i>y</i>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s13/Q2-01.png",
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "An interior angle of a regular pentagon is 108&deg; and of a regular hexagon is 120&deg;, so <i>x</i> = 108 &lt; <i>y</i> = 120.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The circle is centered at <i>O</i>.",
+    "qa": "The length of arc <i>MPN</i>",
+    "qb": "<span class=\"fr\"><span>7&pi;</span><span>3</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s13/Q2-02.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "<i>OM</i> = <i>ON</i> = 6, so angle <i>N</i> is also 50&deg; and angle <i>MON</i> = 80&deg;. Arc <i>MPN</i> = (80/360)(2&pi;)(6) = 8&pi;/3, which exceeds 7&pi;/3.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Two lists, each consisting of 6 consecutive integers, have exactly 2 integers in common. The sum of the integers in one list is <i>x</i>, and the sum of the integers in the other list is <i>y</i>.",
+    "qa": "|<i>x</i> &minus; <i>y</i>|",
+    "qb": "24",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Exactly 2 common integers means one list is shifted 4 places from the other, so each of 6 terms differs by 4 and |<i>x</i> &minus; <i>y</i>| = 6 &times; 4 = 24.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "In the <i>xy</i>-plane, a line with equation <i>y</i> = <i>mx</i> + <i>b</i>, where <i>m</i> and <i>b</i> are constants and <i>mb</i> &ne; 0, has a <i>y</i>-intercept that is twice the <i>x</i>-intercept.",
+    "qa": "<i>m</i>",
+    "qb": "&minus;2",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The <i>y</i>-intercept is <i>b</i> and the <i>x</i>-intercept is &minus;<i>b</i>/<i>m</i>. So <i>b</i> = 2(&minus;<i>b</i>/<i>m</i>), giving <i>m</i> = &minus;2.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A jar contains only red marbles and black marbles. The jar contains more than one red marble and 5 times as many black marbles as red marbles. Five marbles are to be selected from the jar without replacement.",
+    "qa": "Of the marbles selected, the number that will be red",
+    "qb": "Of the marbles selected, the number that will be black",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The number of each color drawn is random: it could be more red, more black, or equal depending on the draw, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "How many integer values of <i>x</i> satisfy the inequality |(&minus;<i>x</i>)<sup>&minus;3</sup>| &lt; &minus;1,000 ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "None",
+     "One",
+     "Two",
+     "Three",
+     "More than three"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "An absolute value is never negative, so it cannot be less than &minus;1,000. No integer works.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "To purchase a new sweater, Kledia paid $51.41, which was the sum of the selling price plus 6 percent sales tax on the selling price. How much was the sales tax?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "$1.41",
+     "$1.95",
+     "$2.41",
+     "$2.91",
+     "$3.08"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Price = 51.41 / 1.06 = 48.50, so the tax is 51.41 &minus; 48.50 = $2.91.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Square <i>S</i> has sides of length 2. Square <i>T</i> is created by connecting the midpoints of the sides of square <i>S</i>. What is the area of square <i>T</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>√<span class=\"ol\">2</span></span><span>2</span></span>",
+     "1",
+     "√<span class=\"ol\">2</span>",
+     "2",
+     "4"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "Each side of <i>T</i> is the hypotenuse of a right triangle with legs 1 and 1, so &radic;2, and the area is (&radic;2)<sup>2</sup> = 2 (half of square <i>S</i>'s area 4).",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The average (arithmetic mean) of <i>x</i>, 15, 10, <i>y</i>, and 16 is 15. If the range of these five numbers is 11 and <i>x</i> &lt; <i>y</i>, what is the value of <i>x</i> &minus; <i>y</i> ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "&minus;10",
+     "&minus;8",
+     "&minus;4",
+     "4",
+     "8"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The sum is 75, so <i>x</i> + <i>y</i> = 34. The minimum is 10 and the maximum is <i>y</i> = 21 (range 11), so <i>x</i> = 13 and <i>x</i> &minus; <i>y</i> = &minus;8.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "Last week George&rsquo;s annual salary increased by 6 percent and he received a $450 bonus. The combined total of George&rsquo;s annual salary after the increase and the bonus he received is 8 percent greater than his annual salary before the increase. What was George&rsquo;s annual salary before the increase?<br><br>$ ______",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "22500",
+    "difficulty": 3,
+    "explanation": "1.06<i>s</i> + 450 = 1.08<i>s</i>, so 0.02<i>s</i> = 450 and <i>s</i> = 22,500.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Bucket <i>A</i> currently has 20 percent more paint than bucket <i>B</i> has. If 0.4 gallon of paint is transferred from bucket <i>A</i> to bucket <i>B</i>, then the two buckets will have the same amount of paint. How many gallons of paint does bucket <i>B</i> currently have?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "<i>A</i> = 1.2<i>B</i>. After the transfer, 1.2<i>B</i> &minus; 0.4 = <i>B</i> + 0.4, so 0.2<i>B</i> = 0.8 and <i>B</i> = 4.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Of the households in a certain survey, <span class=\"fr\"><span>3</span><span>5</span></span> own computers and <span class=\"fr\"><span>1</span><span>3</span></span> own cell phones. If <span class=\"fr\"><span>1</span><span>2</span></span> of the households that own computers also own cell phones, what fraction of the households in the survey own neither computers nor cell phones?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>15</span></span>",
+     "<span class=\"fr\"><span>11</span><span>30</span></span>",
+     "<span class=\"fr\"><span>13</span><span>30</span></span>",
+     "<span class=\"fr\"><span>17</span><span>30</span></span>",
+     "<span class=\"fr\"><span>14</span><span>15</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Both = (1/2)(3/5) = 3/10. Either = 3/5 + 1/3 &minus; 3/10 = 19/30. Neither = 1 &minus; 19/30 = 11/30.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such numbers.",
+    "stem": "In a certain town, the median daily noon temperature for a 7-day period was less than 60&deg;F. In the town, which of the following could be the total number of days during the 7-day period on which the daily noon temperature was less than 60&deg;F ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "E",
+     "F",
+     "G"
+    ],
+    "difficulty": 3,
+    "explanation": "With 7 values the median is the 4th, so it is below 60 only if at least 4 days are below 60. So 4, 5, 6, or 7.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Let <span class=\"fr\"><span>1</span><span>3</span></span> + <span class=\"fr\"><span>1</span><span>5</span></span> + <span class=\"fr\"><span>1</span><span>7</span></span> + <span class=\"fr\"><span>1</span><span>9</span></span> + <span class=\"fr\"><span>1</span><span>11</span></span> = <span class=\"fr\"><span><i>m</i></span><span>(3)(5)(7)(9)(11)</span></span>, where <i>m</i> is a positive integer. What is the remainder when <i>m</i> is divided by 5 ?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "Product = 10,395, so <i>m</i> = 3465 + 2079 + 1485 + 1155 + 945 = 9129. 9129 divided by 5 leaves remainder 4.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the units digit of 2<sup>2012</sup> + 3<sup>2012</sup> + 5<sup>2012</sup> + 7<sup>2012</sup> ?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "3",
+    "difficulty": 3,
+    "explanation": "The exponent 2012 is a multiple of 4, so the units digits are 6, 1, 5, 1. Their sum is 13, giving units digit 3.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Key corrections (see keyNote): V1 Q3 (key C,C,A -> C,A,B), V2 Q4 (key A,C,C -> C,C,C). V2 Q6 key kept (C) but A is arguably also cited. Sections in PDF order: Section 2 = Quant 12Q, Section 3 = Verbal 12Q, Section 4 = Quant 15Q, Section 5 = Verbal 15Q. Figures: Q1-04, Q1-10, Q1-g1, Q2-01, Q2-02."
+ ]
+}

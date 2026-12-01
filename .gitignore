@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Release zips are attached to GitHub releases, not committed
+*.zip
+
+# Exported user profiles (personal data)
+GRE-profile-*.json

@@ -1,0 +1,1285 @@
+{
+ "set": 6,
+ "awa": {
+  "prompt": "Claim: No act is done purely for the benefit of others.<br>Reason: All actions - even those that seem to be done for other people - are based on self-interest.",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim and the reason on which that claim is based."
+ },
+ "sectionOrder": [
+  "Q1",
+  "V1",
+  "Q2",
+  "V2"
+ ],
+ "stimuli": {
+  "Q1-g1": {
+   "html": "",
+   "sentences": null,
+   "figure": "data/fig/s06/Q1-g1.png"
+  },
+  "V1-g1": {
+   "html": "<p>The fact that certain musical qualities were shared by African American and White jazz musicians in the mid-1950s was sometimes explained by claiming that jazz was “color-blind.” Yet a look at how the discourse of color blindness was deployed in 1950s jazz periodicals helps explain why many African American jazz musicians began to emphasize differences, rather than similarities, between the aesthetic styles of Black and White musicians. The discourse of “color blindness” tended to exaggerate the permeability of racial boundaries by failing to address the power relationships involved in a social climate where evasiveness about race was often used to silence African American perspectives on the meaning of jazz. While the expression of color-blind sentiments was not necessarily disingenuous, structural racial stratification remained powerful beyond the bandstand.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Research shows that maximizers—people who always aim to make the best possible choice—are less happy compared to satisficers—people who aim to make a choice that is “good enough.” Paradoxically, maximizers achieve better outcomes and make objectively better decisions than satisficers, yet, they experience these outcomes as worse subjectively. As an example, Iyengar found graduating seniors with maximizing tendencies accepted job offers with average yearly salaries upwards of more than $7400 compared to graduating seniors with satisficing tendencies. Nevertheless, the maximizing seniors experienced greater negative affect concerning the jobs they accepted compared to their satisficing counterparts. Why? Regret, high expectations, and opportunity costs have been proffered as likely explanations; because maximizers strive toward the goal of deliberating every available alternative (e.g., applying to many jobs), they eventually become daunted as the number of alternatives increases. Overwhelmed by alternatives, maximizers anticipate regretting forgone opportunities and languish over unmet expectations; ultimately this leads maximizers to experience apprehension about choosing and less satisfaction after doing so.</p><p>In this paper, I propose there is something inherent in maximizers causing them to take little satisfaction in their decisions. Because of the effort maximizers exert in making a choice—by investigating and pursuing multiple alternatives—they maximize their chances for a positive outcome (e.g., obtaining a good job offer), but in doing so, they also maximize their chances for a negative outcome (e.g., experiencing a rejection in the process of searching for a job).</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g1": {
+   "html": "<p>During the early nineteenth century, the demand for ever-louder sound led to ever-increasing tension on piano strings, making evident the need for stronger framing. Sooner or later, someone would think of making metal frames. Although pianos were crafted by artisans long after factories had taken over the manufacture of other commodities, the Industrial Revolution nevertheless shaped the attitudes of those who decided whether to accept this innovation. To build pianos with steam-powered tools was one thing; to put a cast-iron frame at the center of the instrument, making the product itself a modern factory of sound rather than a fully handcrafted artwork in wood, was quite another. The resulting debate was vigorous, with many feeling certain that iron in the piano would ruin the tone.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>In 1825, emancipated slave Pierre Toussaint, who had become a successful New York hairdresser, commissioned miniature portraits of himself, his wife, Juliette, and his adopted niece. It was an unconventional choice. Judging by the extant evidence, those few antebellum African Americans who commissioned portraits chose bust-sized oil paintings, paintings that announced their status—their respectability, their prosperity, and their personhood—to the public at large. And, given the implicit publicity of these paintings, it is not surprising that so many represent men: African-descended ministers, activists, barbers, and men of affairs, men who were assuming positions of leadership within the North’s free black communities. It is not clear why Toussaint, a public-minded man who was deeply involved in a variety of philanthropic efforts, diverged from this pattern by choosing to represent himself, much less his entire family, in a genre so closely associated with domestic intimacy. Perhaps he associated miniatures with the gentility and refinement of his wealthy clientele. Perhaps he was attracted to the genre’s familial associations. Toussaint was, after all, a man who prized family, who expended great effort to preserve family ties against overwhelming odds; after moving to New York, he had tried repeatedly and unsuccessfully to recover family members who had been lost during the Haitian Revolution. Or perhaps miniatures recalled a pivotal moment in his own life, a moment that fused gentility, familial intimacy, and freedom, for when Toussaint’s former mistress was on her deathbed, she bequeathed him her miniature portrait along with his freedom papers.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>Fossil evidence shows that within a century after the arrival of the first settlers on the island of Corme 16,000 years ago, the one species of kangaroo that had been thriving on Corme became extinct. Archaeologists contend that the primary cause of the kangaroo’s extinction was land-clearing rather than hunting. Evidence shows that the settlers burned large tracts of vegetation to clear land for cultivation, which would have greatly reduced the food available for the kangaroo.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>The discovery of subsurface life on Earth, surviving independently from surface life, refuted the belief that biological processes require not only liquid water but sunlight as well, thus greatly enhancing the possibility of life beyond Earth. Take Jupiter’s moon Europa. Space probes show a body covered with a thick layer of ice. As Europa orbits its planet, however, it flexes due to the gravitational tug-of-war between it, its sister moons, and Jupiter. Through friction, this flexing produces heat in the moon’s interior capable of melting ice. Indeed, observations suggest liquid water exists beneath Europa’s icy crust. Photosynthetic life is impossible there because sunlight is completely absent, but life such as the microbes that flourish deep within Earth may still be possible.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g5": {
+   "html": "<p>The discovery of subsurface life on Earth, surviving independently from surface life, refuted the belief that biological processes require not only liquid water but sunlight as well, thus greatly enhancing the possibility of life beyond Earth. <span class=\"hl\">Take Jupiter’s moon Europa.</span> Space probes show a body covered with a thick layer of ice. As Europa orbits its planet, however, it flexes due to the gravitational tug-of-war between it, its sister moons, and Jupiter. Through friction, this flexing produces heat in the moon’s interior capable of melting ice. Indeed, observations suggest liquid water exists beneath Europa’s icy crust. Photosynthetic life is impossible there because sunlight is completely absent, but life such as the microbes that flourish deep within Earth may still be possible.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Even though the survey course was designated as interdisciplinary, it involved no real ______ of subject matter.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "distillation",
+     "fusion",
+     "explication",
+     "dilution",
+     "encapsulation"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "“Interdisciplinary” implies combining subjects, so the course involved no real fusion (blending) of subject matter. Distillation, explication, dilution, and encapsulation do not fit the idea of combining disciplines.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "The geographer held a (i)______ view of the succession of theoretical trends (environmental determinism, spatial determinism, and various types of critical theory) in her field, maintaining that theory can (ii)______ what is transpiring in a complex environment by focusing excessively on the favored schemes and variables of the moment.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "self-contradictory",
+      "sanguine",
+      "deprecatory"
+     ],
+     [
+      "exacerbate",
+      "obfuscate",
+      "magnify"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "She warns that theory focused on fashionable schemes can obscure what is really happening, so she holds a deprecatory (disparaging) view of the trends and says theory can obfuscate the environment.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Unlike those glossy <i>Architectural Digest</i> photographs that are deliberately (i)______ lest they distract from a focus on the building itself, Friedlander’s architectural photography is the product of his insistence that he is an individual looking at buildings and scenes as they actually exist. Friedlander reminds us that everyday objects (ii)______ or, more exactly, that the unimpeded visual scene of a building without cars or power lines or street signs is a highly (iii)______ photographic artifact.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "impersonal",
+      "offhand",
+      "evocative"
+     ],
+     [
+      "are largely inessential",
+      "resist interpretation",
+      "normally interfere"
+     ],
+     [
+      "intriguing",
+      "imprecise",
+      "contrived"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Magazine photos are deliberately impersonal so as not to distract from the building. Friedlander reminds us that everyday objects normally interfere with an unimpeded view, and that a clean view without cars or wires is a highly contrived artifact.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "The passage suggests that the “differences”",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "have been exaggerated by some commentators who pay inadequate attention to qualities shared by jazz musicians across racial lines",
+     "belied certain aspects of the 1950s social climate in which African American and White jazz musicians performed",
+     "were less aesthetically important to jazz than were the many qualities shared by African American and White musicians",
+     "may help to account for disparities in the professional success of African American and White jazz musicians in the 1950s",
+     "became important to African American jazz musicians who challenged a certain view of jazz that was evident in 1950s jazz periodicals"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The passage says the discourse of color blindness explains why many African American musicians began to emphasize differences, in response to an evasiveness about race that silenced their perspectives. The differences therefore became important to musicians who challenged the color-blind view found in 1950s periodicals.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Questions 4 and 5 are based on this passage.",
+    "stem": "The passage suggests that some authors writing in 1950s jazz periodicals",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "promoted a view of jazz that would remain influential well beyond the 1950s",
+     "failed to grasp the full extent of the similarities between Black and White jazz musicians",
+     "were sincere in their belief that race played no role in shaping the aesthetic aspects of jazz",
+     "criticized the general public’s obliviousness to the reality of racial boundaries within jazz",
+     "claimed that the differences between Black and White musicians had been underestimated"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 4,
+    "explanation": "The passage says color-blind sentiments were “not necessarily disingenuous,” which implies that some authors were sincere in believing that race played no role in shaping the aesthetics of jazz, even though the discourse ignored power relationships.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Critics of compost production often do not fully consider the potential environmental benefits of compost use—benefits that might ______ the energy consumption, gaseous emissions, and other negative environmental effects attributable to compost production.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "trigger",
+     "offset",
+     "intensify",
+     "exacerbate",
+     "eliminate",
+     "counterbalance"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "The benefits of compost use balance out the negative effects of production, so offset and counterbalance both fit and are alike in meaning. Trigger, intensify, and exacerbate point the wrong way, and eliminate is too strong.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Sokari Douglas Camp was ______ in the early 1990s by many of London’s commercially driven art dealers and galleries, some of whom apparently found her themes difficult to market.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "criticized",
+     "lionized",
+     "misrepresented",
+     "neglected",
+     "forsaken",
+     "eulogized"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "D",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "Dealers who found her themes hard to market would have neglected or forsaken her, which are close in meaning. Lionized and eulogized are praise and do not fit the negative context; criticized and misrepresented do not match each other.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Party leaders hoped to find a single compelling issue that would ______ party members across the country, prompting them to turn out in significant numbers on election day.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "satisfy",
+     "rouse",
+     "intrigue",
+     "animate",
+     "hamper",
+     "impede"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 2,
+    "explanation": "An issue that would prompt people to turn out would rouse or animate them. Hamper and impede are the opposite, and satisfy and intrigue do not imply prompting action.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Even the most skeptical readers could hardly deny that the novelist’s best books are remarkably ______: they thrum with energy, imagination, and something resembling white-hot inspiration.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "inventive",
+     "engaging",
+     "spirited",
+     "compassionate",
+     "vigorous",
+     "warmhearted"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "E"
+    ],
+    "difficulty": 2,
+    "explanation": "The colon explains the blank with “energy” and “white-hot inspiration,” so spirited and vigorous fit and are alike in meaning. Inventive covers only imagination, and engaging, compassionate, and warmhearted do not capture energy.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "compare two personality types",
+     "present the surprising results of a study",
+     "explain a counterintuitive phenomenon",
+     "provide a refutation for a particular theory",
+     "challenge a hypothesis about a common tendency"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The passage presents a paradox (maximizers make better decisions yet are less happy) and then proposes an explanation for it. Its purpose is to explain a counterintuitive phenomenon.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "According to the passage, compared to satisficers, maximizers are <u>less</u> likely to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "regret a decision once they have made a choice",
+     "make a poor decision as judged by objective criteria",
+     "have second thoughts about their decision-making process",
+     "become daunted when presented with a large number of alternatives",
+     "pursue multiple alternatives before making a decision"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The passage states that maximizers “make objectively better decisions than satisficers,” so they are less likely to make a poor decision as judged by objective criteria. The other choices describe things maximizers are more likely to do.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Questions 10 to 12 are based on this passage.",
+    "stem": "The author suggests which of the following about maximizers?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Their dissatisfaction is caused by a personality trait and not by the objective outcome of their decisions.",
+     "Their experiences are no more negative than are the experiences of satisficers.",
+     "They are likely to experience dissatisfaction even outside a decision-making context.",
+     "They consciously choose to accept the risk involved in investigating and pursuing multiple alternatives.",
+     "They are overwhelmed by the effort involved in investigating alternatives rather than by apprehension about making a decision."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 4,
+    "explanation": "The author proposes that “something inherent in maximizers” causes their low satisfaction, even though their objective outcomes are better. That is, a personality trait rather than the objective results of decisions drives the dissatisfaction.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The equation <i>y</i> = <i>x</i><sup>2</sup> + 3<i>x</i> + 1 is graphed in the <i>xy</i>-plane (not shown).",
+    "qa": "The number of points where the graph intersects the <i>x</i>-axis",
+    "qb": "1",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "The discriminant of <i>x</i><sup>2</sup> + 3<i>x</i> + 1 is 3<sup>2</sup> − 4(1)(1) = 5 &gt; 0, so the parabola crosses the <i>x</i>-axis at 2 points. Quantity A is 2, which is greater than 1.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "(0.001)<sup>−1</sup> + (0.999)<sup>−1</sup>",
+    "qb": "(0.002)<sup>−1</sup> + (0.998)<sup>−1</sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "Quantity A = 1/0.001 + 1/0.999 = 1000 + about 1.001 ≈ 1001. Quantity B = 1/0.002 + 1/0.998 = 500 + about 1.002 ≈ 501. Quantity A is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>r</i> = 2<i>t</i><br><i>r</i> ≠ 0",
+    "qa": "8<i>r</i> − <i>r</i><sup>2</sup>",
+    "qb": "8<i>t</i> − <i>t</i><sup>2</sup>",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Substitute <i>r</i> = 2<i>t</i>: Quantity A = 16<i>t</i> − 4<i>t</i><sup>2</sup>, so A − B = 8<i>t</i> − 3<i>t</i><sup>2</sup> = <i>t</i>(8 − 3<i>t</i>). This is positive for <i>t</i> = 1 and negative for <i>t</i> = 3, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The number of different groups of 2 kittens that can be chosen from a litter of 8 kittens",
+    "qb": "The number of different groups of 6 puppies that can be chosen from a litter of 8 puppies",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Choosing 2 of 8 gives C(8,2) = 28, and choosing 6 of 8 gives C(8,6) = C(8,2) = 28. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such numbers.",
+    "stem": "Evan, Irene, and Juanita collected glass bottles for recycling. Evan collected twice as many bottles as Irene, and Juanita collected more bottles than the total number of bottles collected by Evan and Irene. If Juanita collected 60 bottles, which of the following could be the number of bottles Evan collected?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "12",
+     "22",
+     "32",
+     "42",
+     "52"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "Let Irene collect <i>I</i> bottles, so Evan collected 2<i>I</i> and together they collected 3<i>I</i> &lt; 60, giving <i>I</i> &lt; 20 and Evan &lt; 40. Evan's number must be even and below 40, so 12, 22, and 32 work; 42 and 52 are too large.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "On a business trip in 1999, a salesperson stayed for 4 days in New York and for 2 days in Washington at the respective average daily costs shown in the graph. To the nearest dollar, what was the average daily cost of the trip?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "$373",
+     "$358",
+     "$336",
+     "$312"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The 1999 costs are $403 for New York and $269 for Washington. The average is (4 × 403 + 2 × 269) / 6 = 2150 / 6 ≈ $358.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "For how many of the nine cities was the average cost of a day’s stay in that city in 1999 greater than 1.5 times the corresponding cost in 1994?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "One",
+     "Two",
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Check 1.5 × the 1994 cost against 1999: Dallas 228 vs 197, St. Louis 241.5 vs 199, Phoenix 169.5 vs 200 (yes), Los Angeles 304.5 vs 220, Seattle 243 vs 232, Chicago 343.5 vs 262, Washington 390 vs 269, Boston 324 vs 313, New York 507 vs 403. Only Phoenix qualifies, so one city.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Questions 6 to 8 are based on the following data.",
+    "stem": "One of the nine cities shown will be randomly selected. What is the probability that the city selected will be a city in which the average cost of a day’s stay was between $200 and $300 in both 1994 and 1999?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>9</span></span>",
+     "<span class=\"fr\"><span>2</span><span>9</span></span>",
+     "<span class=\"fr\"><span>3</span><span>9</span></span>",
+     "<span class=\"fr\"><span>4</span><span>9</span></span>",
+     "<span class=\"fr\"><span>5</span><span>9</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Both costs must lie between $200 and $300: Los Angeles (203, 220), Chicago (229, 262), and Washington (260, 269). Dallas, St. Louis, Phoenix, and Seattle have 1994 costs below $200, and Boston and New York have 1999 costs above $300. So 3 of 9 cities qualify, giving 3/9.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "<span class=\"fr\"><span>4(10<sup>−1</sup>) + 3(10<sup>−2</sup>) + 6(10<sup>−3</sup>)</span><span>0.00436</span></span> =",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0.001",
+     "0.01",
+     "0.1",
+     "10",
+     "100"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "The numerator is 0.4 + 0.03 + 0.006 = 0.436. Dividing 0.436 by 0.00436 gives 100.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>M</i>, <i>N</i>, and <i>P</i> are positive numbers. If <i>N</i> is 20 percent less than <i>P</i>, and <i>M</i> is 15 percent greater than <i>N</i>, then <i>M</i> is what percent less than <i>P</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "5.0%",
+     "6.0%",
+     "7.5%",
+     "8.0%",
+     "8.5%"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "<i>N</i> = 0.8<i>P</i> and <i>M</i> = 1.15<i>N</i> = 1.15 × 0.8<i>P</i> = 0.92<i>P</i>. So <i>M</i> is 8% less than <i>P</i>.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The figure represents a 5-foot-wide circular walkway that is bounded by two concentric circles. The outer boundary of the walkway is approximately how many feet longer than the inner boundary of the walkway?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "10",
+     "15",
+     "20",
+     "30",
+     "40"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s06/Q1-11.png",
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "If the inner radius is <i>r</i>, the outer radius is <i>r</i> + 5. The difference in circumferences is 2π(<i>r</i> + 5) − 2π<i>r</i> = 10π ≈ 31.4, which is closest to 30.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In square <i>PRSU</i> shown, <i>Q</i> and <i>T</i> are the midpoints of sides <i>PR</i> and <i>SU</i>, respectively, and the length of <i>QS</i> is √<span class=\"ol\">5</span>. What is the area of quadrilateral <i>PQST</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s06/Q1-12.png",
+    "answer": "2",
+    "difficulty": 3,
+    "explanation": "Let the square have side <i>s</i>. Then <i>QS</i> is the hypotenuse of a right triangle with legs <i>s</i> and <i>s</i>/2, so <i>s</i><sup>2</sup> + <i>s</i><sup>2</sup>/4 = 5, giving <i>s</i> = 2. <i>PQST</i> is a parallelogram with base <i>PQ</i> = 1 and height 2, so its area is 2.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Identifying the age of a human cell is tricky because of frequent ______ its biological and chronological ages: a cell that has existed for a relatively short time could function erratically, as if elderly.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "disagreement over",
+     "correlation between",
+     "underestimation of",
+     "misalignment of",
+     "inattention to"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The colon explains the difficulty: a young cell can behave as if old, so its biological and chronological ages are often out of step. Misalignment of fits; correlation between would make the age easy to infer.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Parker’s model of human affairs reflects (i)______ outlook, in stark contrast to the generally (ii)______ analyses of her colleagues in the economics department.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "a sanguine",
+      "an introspective",
+      "a technical"
+     ],
+     [
+      "methodological",
+      "provisional",
+      "pessimistic"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 2,
+    "explanation": "“In stark contrast” requires opposite attitudes. A sanguine (optimistic) outlook contrasts with generally pessimistic analyses.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Although it is quite probable that many small asteroids in the solar system’s asteroid belt have (i)______, the total mass of these objects cannot be (ii)______, since the combined gravitational pull of all known asteroids is (iii)______ to fully account for the asteroid belt’s effect on the motion of nearby planets such as Mars.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "similar structures",
+      "formed by accretion",
+      "escaped detection"
+     ],
+     [
+      "diminishing",
+      "estimated",
+      "substantial"
+     ],
+     [
+      "sufficient",
+      "unlikely",
+      "required"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "C",
+     "A"
+    ],
+    "difficulty": 4,
+    "explanation": "Many small asteroids have probably escaped detection, but their total mass cannot be substantial, since the known asteroids’ pull is already sufficient to explain the belt’s effect on planets, leaving little unexplained mass.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The artist’s portraits of the social elite, with their luscious sensuality and insistent prettiness, have often been regarded with sly amusement, if not outright (i)______. One contemporary observed the (ii)______ of the painter to his social milieu: its meretricious taste was well served by his (iii)______.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "derision",
+      "clemency",
+      "envy"
+     ],
+     [
+      "antipathy",
+      "inconvenience",
+      "appositeness"
+     ],
+     [
+      "lack of guile",
+      "willingness to flatter",
+      "appreciation for candor"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "B"
+    ],
+    "difficulty": 4,
+    "explanation": "Amusement “if not outright” derision fits a scornful reaction. The painter’s appositeness (suitability) to his milieu is explained by its meretricious taste being served by his willingness to flatter.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rcm",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "Which of the following statements about the development of the piano can be inferred from the passage?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Pianos continued to be made by artisans well into the nineteenth century.",
+     "The use of steam-powered tools in piano making led to a decline in tone quality.",
+     "Prior to the Industrial Revolution, the framing in pianos was made entirely of wood."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The passage says pianos were crafted by artisans long after factories took over other goods, supporting the first statement. It calls the metal frame an innovation and a need for stronger framing, implying that earlier frames were not iron-based, so the third is supported. Nothing links steam-powered tools to a decline in tone, so the second is not supported.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g1",
+    "dir": "Questions 5 and 6 are based on this passage.",
+    "stem": "In the context in which it appears, “tone” most nearly means",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "interval",
+     "mood",
+     "timbre",
+     "pitch",
+     "shade"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "In the context of the sound of a piano and the effect of iron frames, “tone” refers to the quality of the sound, which is its timbre.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "explain the importance of a historical figure",
+     "evaluate the evidence used to support a claim",
+     "consider the implications of a particular choice",
+     "contrast the social meanings of two kinds of paintings",
+     "establish the historical context for an artistic trend"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "After noting an unconventional choice, the author weighs several possible reasons why Toussaint chose miniature portraits. The passage considers the implications of a particular choice.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "Which of the following is an assumption apparently underlying the author’s discussion of Toussaint?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Toussaint’s commissioning of miniature family portraits instead of bust-sized portraits was not significantly influenced by differences in the costs associated with the two genres.",
+     "Miniature portraits of family members were not often commissioned by the same patrons who commissioned larger, more ostentatious portraits in antebellum New York.",
+     "Successful antebellum African Americans in New York did not generally regard different genres of painting as reflective of different kinds of values.",
+     "The frequency with which African Americans commissioned family portraits increased significantly during Toussaint’s lifetime.",
+     "Toussaint harbored highly conflicted feelings about the former mistress who bequeathed him her miniature portrait when she was on her deathbed."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 4,
+    "explanation": "The author explores meanings such as gentility and family ties, but never mentions cost. This presumes that the choice of miniatures over bust-sized paintings was not significantly driven by cost differences between the genres.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Questions 7 to 9 are based on this passage.",
+    "stem": "It can be inferred that the “extant evidence”",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "gives the impression that a larger number of African Americans commissioned portraits during this period than was actually the case",
+     "indicates African Americans’ preference for family portraits over individual portraits during this period",
+     "reflects the popularity of large oil paintings of African American families during this period",
+     "includes few miniature portraits of influential African American men",
+     "suggests that African Americans’ portraits were generally painted by African American artists"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "The author says that, judging by the extant evidence, Toussaint’s miniatures were an unconventional choice because the few African Americans who commissioned portraits chose bust-sized oil paintings. So the evidence includes few miniature portraits of influential African American men.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "China has a long tradition of ______ the written word; whereas in Renaissance Europe, painting, sculpture, and architecture were viewed as the apex of artistic achievement, in China calligraphy was the preeminent art form.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "embellishing",
+     "venerating",
+     "preserving",
+     "studying",
+     "commodifying",
+     "exalting"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "F"
+    ],
+    "difficulty": 2,
+    "explanation": "Calligraphy being the preeminent art form implies the Chinese revered the written word, so venerating and exalting fit and are alike in meaning.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Since it is an incredible challenge to detect dark matter directly, scientists have ______ its existence from its gravitational effects on shaping galaxies and other large-scale structures.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "isolated",
+     "confirmed",
+     "inferred",
+     "surmised",
+     "documented",
+     "hypothesized"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Since dark matter cannot be detected directly, scientists have reasoned to its existence indirectly. Inferred and surmised both capture this conclusion from indirect evidence; confirmed and documented are too strong, and isolated does not fit.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Someone must have been ______ since by the time the conspirators were ready to act, knowledge of their plot was widespread.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "compromised",
+     "warned",
+     "indiscreet",
+     "injudicious",
+     "ignorant",
+     "unaware"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "Someone must have talked too freely, so indiscreet and injudicious both describe careless disclosure. Compromised and warned do not fit as well, and ignorant and unaware would not spread the plot.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following, if true, provides most support for the archaeologists’ contention?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The fossil record on Corme shows no evidence that any other mammals disappeared in the period following the arrival of settlers.",
+     "At the time settlers first arrived, Corme was in the midst of a period when its climate was becoming increasingly arid and its pattern of vegetation was consequently changing.",
+     "The earliest settlements on Corme were spread along the island’s coasts.",
+     "Archaeological excavation of the settlements on Corme has yielded large quantities of bones of many species of mammal and fish but very few kangaroo bones.",
+     "The earliest settlers on Corme cultivated food plants that they found growing wild on the island."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The archaeologists claim land-clearing, not hunting, drove the extinction. Finding few kangaroo bones in settlements that have many bones of other animals suggests the settlers did not hunt the kangaroo much, which supports their claim.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rcm",
+    "stim": "V2-g4",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "Life on Europa in the form suggested in the passage would be dependent on",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "the protection Europa’s icy crust gives against the harmful components of sunlight",
+     "the existence of water on Europa",
+     "the motion of Europa around Jupiter"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "The suggested life is non-photosynthetic microbial life, which would need liquid water. The water exists because Europa’s flexing as it orbits Jupiter produces heat that melts ice. The passage never says the crust protects life from sunlight, so the first choice is not supported.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rc1",
+    "stim": "V2-g5",
+    "dir": "Questions 14 and 15 are based on this passage.",
+    "stem": "The highlighted sentence serves to introduce",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an instance that allows a hypothesis to be tested",
+     "speculation grounded in empirical discovery",
+     "a deduction from a newly advanced hypothesis",
+     "a large-scale effect of an apparently insignificant contingency",
+     "the derivation of a contradiction to refute a claim"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The sentence introduces Europa as an example. The author then speculates, grounded in the empirical discovery of subsurface life on Earth, that Europa might harbor life.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The sequence <i>a</i><sub>1</sub>, <i>a</i><sub>2</sub>, <i>a</i><sub>3</sub>, …, <i>a<sub>n</sub></i>, … is defined by <i>a<sub>n</sub></i> = <span class=\"fr\"><span>5</span><span>2<sup><i>n</i></sup></span></span> for all positive integers <i>n</i>.",
+    "qa": "The sum of the first 15 terms of the sequence",
+    "qb": "5",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The sum of the first 15 terms is 5(1/2 + 1/4 + … + 1/2<sup>15</sup>) = 5(1 − 1/2<sup>15</sup>), which is slightly less than 5. Quantity B is greater.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The center of each of the five circles is point <i>O</i>. The radii of the five circles, from smallest to largest, are <i>r</i>, 2<i>r</i>, 3<i>r</i>, 4<i>r</i>, and 5<i>r</i>, respectively.",
+    "qa": "The area of the shaded region",
+    "qb": "The area of the striped region",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s06/Q2-02.png",
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The shaded region is the disk of radius 3<i>r</i>, with area 9π<i>r</i><sup>2</sup>. The striped region is the ring between radii 4<i>r</i> and 5<i>r</i>, with area 25π<i>r</i><sup>2</sup> − 16π<i>r</i><sup>2</sup> = 9π<i>r</i><sup>2</sup>. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<span class=\"fr\"><span>5<i>x</i> − 2<i>y</i></span><span>2<i>x</i> − 5<i>y</i></span></span> = 4<br><i>y</i> ≠ 0",
+    "qa": "<span class=\"fr\"><span><i>x</i></span><span><i>y</i></span></span>",
+    "qb": "6",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Cross-multiplying gives 5<i>x</i> − 2<i>y</i> = 8<i>x</i> − 20<i>y</i>, so 18<i>y</i> = 3<i>x</i> and <i>x</i>/<i>y</i> = 6. The quantities are equal.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The length of the fourth side of a quadrilateral if the length of each of the other three sides is 3",
+    "qb": "3",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 2,
+    "explanation": "A quadrilateral with three sides of length 3 can have a fourth side of almost any length below 9, such as 1, 3, or 5. Quantity A can be less than, equal to, or greater than 3, so the relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "Three people are in the process of reviewing 50 grant proposals. The numbers of proposals that each has reviewed so far are 32, 28, and 25, respectively.",
+    "qa": "The number of proposals that have been reviewed by at least 2 reviewers",
+    "qb": "32",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "The reviews total 85. The number of proposals with at least 2 reviewers could be as low as 18 (if 32 of the proposals have only one reviewer) and as high as about 42, so it can be less than, equal to, or greater than 32. The relationship cannot be determined.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The edges of the cube shown have length 1. What is the area of the rectangular region <i>BCEF</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "√<span class=\"ol\">2</span>",
+     "√<span class=\"ol\">3</span>",
+     "2√<span class=\"ol\">2</span>",
+     "2",
+     "3"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s06/Q2-06.png",
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Region <i>BCEF</i> has one side that is a cube edge (length 1) and another that is a face diagonal (length √<span class=\"ol\">2</span>). Its area is 1 × √<span class=\"ol\">2</span> = √<span class=\"ol\">2</span>.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Which of the following is a value of <i>x</i> for which <i>x</i><sup>12</sup> − <i>x</i><sup>10</sup> + <i>x</i><sup>8</sup> − <i>x</i><sup>6</sup> &gt; 0?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "−2",
+     "−1",
+     "−<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span>",
+     "1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Factor: <i>x</i><sup>6</sup>(<i>x</i><sup>6</sup> − <i>x</i><sup>4</sup> + <i>x</i><sup>2</sup> − 1) = <i>x</i><sup>6</sup>(<i>x</i><sup>2</sup> − 1)(<i>x</i><sup>4</sup> + 1). This is positive only when <i>x</i><sup>2</sup> &gt; 1, and of the choices only −2 satisfies that.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The figure shows the standard normal distribution, with mean 0 and standard deviation 1, including approximate probabilities of the distribution corresponding to the six intervals shown.<br><br>The distribution of the random variable <i>Y</i> is normal with mean 10 and standard deviation 0.5. Which of the following is closest to the value of <i>P</i>(9 &lt; <i>Y</i> &lt; 10.5)?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0.48",
+     "0.68",
+     "0.82",
+     "0.96",
+     "0.98"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s06/Q2-08.png",
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Convert to <i>z</i>-scores: 9 gives (9 − 10)/0.5 = −2 and 10.5 gives (10.5 − 10)/0.5 = 1. The probability from −2 to 1 is 0.14 + 0.34 + 0.34 = 0.82.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "A total of $108,000 was invested for one month in a new account that paid simple annual interest at the rate of <i>r</i> percent. If the investment earned $810 in interest for the month, what is the value of <i>r</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "7.0",
+     "7.5",
+     "8.0",
+     "8.5",
+     "9.0"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "One month is 1/12 of a year, so 108,000 × (<i>r</i>/100) × (1/12) = 810. That gives 90<i>r</i> = 810 and <i>r</i> = 9.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The width and the length of a rectangular piece of plywood are 4 feet and 8 feet, respectively. Along one edge of the plywood, a strip <i>x</i> inches wide and 8 feet long is removed. Then, along an edge perpendicular to the 8-foot edge, a strip <i>x</i> inches wide is removed. For what value of <i>x</i> will the remaining rectangular piece have width and length in the ratio of 2 to 5? (1 foot = 12 inches)",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "4",
+     "8",
+     "12",
+     "16",
+     "20"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "In inches the plywood is 48 by 96. After removing the strips the piece is (48 − <i>x</i>) by (96 − <i>x</i>), so (48 − <i>x</i>)/(96 − <i>x</i>) = 2/5. Then 240 − 5<i>x</i> = 192 − 2<i>x</i>, giving <i>x</i> = 16.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "<table class=\"dt\"><tr><th></th><th>Sunday</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th></tr><tr><th>Week 1</th><td>56</td><td>63</td><td>63</td><td>53</td><td>64</td><td>53</td><td>61</td></tr><tr><th>Week 2</th><td>57</td><td>58</td><td>58</td><td>59</td><td>57</td><td>56</td><td>58</td></tr></table><p>The table above shows the predicted high temperatures, in degrees Fahrenheit, for two weeks in City <i>X</i>. Based on the information given, which of the following changes to the temperatures would cause a change in the median of the temperatures for the two-week period?</p>",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Interchanging the temperatures for Wednesday of week 1 and Thursday of week 1",
+     "Interchanging the temperatures for Wednesday of week 1 and Wednesday of week 2",
+     "Changing the temperature for Wednesday of week 1 to be equal to the temperature for Wednesday of week 2",
+     "Changing the temperature for Sunday of week 1 to be equal to the temperature for Tuesday of week 2",
+     "Changing the temperature for Saturday of week 2 to be equal to the temperature for Friday of week 1"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "The 14 sorted temperatures are 53, 53, 56, 56, 57, 57, 58, 58, 58, 59, 61, 63, 63, 64, so the median is (58 + 58)/2 = 58. Interchanging values leaves the data unchanged, and the changes in the third and fourth choices still leave the 7th and 8th values at 58. Changing Saturday of week 2 from 58 to 53 makes the 7th value 57, so the median becomes 57.5.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "Urn <i>T</i> and urn <i>U</i> contain single-color balls that are either white or black. Urn <i>T</i> contains 20 white balls and 30 black balls. If one ball is to be selected at random from each urn, the probability that both balls will be white is 0.25. If one ball is to be selected at random from urn <i>U</i>, what is the probability that the ball will be black?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "0.375",
+    "difficulty": 3,
+    "explanation": "The probability of white from urn <i>T</i> is 20/50 = 0.4. If <i>w</i> is the probability of white from urn <i>U</i>, then 0.4<i>w</i> = 0.25, so <i>w</i> = 0.625 and the probability of black is 1 − 0.625 = 0.375.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "The integer <i>n</i> is greater than 1, and set <i>S</i> = {5 − <i>n</i>, 5 − <i>n</i><sup>2</sup>, 5 + <i>n</i><sup>2</sup>}. If the difference between the greatest number in <i>S</i> and the least number in <i>S</i> is 72, what is the value of <i>n</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "6",
+    "difficulty": 3,
+    "explanation": "Since <i>n</i> &gt; 1, <i>n</i><sup>2</sup> &gt; <i>n</i>, so the greatest number is 5 + <i>n</i><sup>2</sup> and the least is 5 − <i>n</i><sup>2</sup>. Their difference is 2<i>n</i><sup>2</sup> = 72, so <i>n</i><sup>2</sup> = 36 and <i>n</i> = 6.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such amounts.",
+    "stem": "<table class=\"dt\"><tr><th>Account Balance, <i>b</i> dollars</th><th>Minimum Monthly Payment</th></tr><tr><td>0 ≤ <i>b</i> ≤ 100</td><td><i>b</i> dollars</td></tr><tr><td><i>b</i> &gt; 100</td><td>$100 or 10% of <i>b</i> dollars, whichever is greater (or if they are equal)</td></tr></table><p>The table shows the minimum monthly payment for a credit card account based on the account balance of <i>b</i> dollars for the month. If the minimum monthly payment for a month is $100, which of the following amounts could be the account balance for the month?</p>",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "$10",
+     "$50",
+     "$100",
+     "$500",
+     "$1,000",
+     "$5,000"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C",
+     "D",
+     "E"
+    ],
+    "difficulty": 3,
+    "explanation": "A balance of $100 gives a payment of <i>b</i> = $100. For <i>b</i> &gt; 100 the payment is $100 only while 10% of <i>b</i> is at most $100, that is <i>b</i> ≤ $1,000. So $100, $500, and $1,000 work; $10 and $50 give payments of $10 and $50, and $5,000 gives $500.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The cube root of which of the following integers is equal to <sup>3</sup>√<span class=\"ol\">3</span> + <sup>3</sup>√<span class=\"ol\">192</span> + <sup>3</sup>√<span class=\"ol\">375</span>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "570",
+     "3,000",
+     "9,000",
+     "27,000",
+     "216,000"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "192 = 64 × 3 and 375 = 125 × 3, so the sum is <sup>3</sup>√<span class=\"ol\">3</span> + 4<sup>3</sup>√<span class=\"ol\">3</span> + 5<sup>3</sup>√<span class=\"ol\">3</span> = 10<sup>3</sup>√<span class=\"ol\">3</span>. Cubing gives 1000 × 3 = 3,000.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "AWA page is section 1; the PDF order is AWA, Q1 (section 2), V1 (section 3), Q2 (section 4), V2 (section 5).",
+  "Q1 question 6 shows only four choices on screen ($373, $358, $336, $312); transcribed as shown.",
+  "Q1 question 6-8 data graph is stored as a figure only (no HTML table); title and footnote are inside the image.",
+  "V1 q4 and V2 q15 show a highlighted phrase in the passage on screen; V2 q15 uses a separate stimulus (V2-g5) with span class hl for the highlighted sentence. V1 q4 highlights the word 'differences' in the passage; not marked in the stimulus text.",
+  "Q2 question 2 figure: shading is faint; solved as shaded = disk of radius 3r, striped = ring from 4r to 5r (equal areas), consistent with the key C.",
+  "All answer keys agree with independent solutions/reading; no keyNotes needed."
+ ]
+}

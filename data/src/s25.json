@@ -1,0 +1,1298 @@
+{
+ "set": 25,
+ "awa": {
+  "prompt": "It is no longer possible for a society to regard any living man or woman as a hero.",
+  "instruction": "Write a response in which you discuss the extent to which you agree or disagree with the claim. In developing and supporting your position be sure to address the most compelling reasons and/or examples that could be used to challenge your position."
+ },
+ "sectionOrder": [
+  "V1",
+  "Q1",
+  "V2",
+  "Q2"
+ ],
+ "stimuli": {
+  "V1-g1": {
+   "html": "<p>Ethel Waters was a musical pioneer and brilliant performer whose natural yet exacting phrasing sounds modern even today. Yet she never quite became an icon. The reason may lie in the nature of her art: she didn’t impose a signature style on her singing. She wasn’t enough of a jazz singer to find herself in the jazz pantheon, or enough of a blues artist to become an idol of later rock singers. Furthermore, her singing fame came primarily from the 1920s and early 1930s, before the LP record era, and later generations remembered her more as an actress than as a singer. Finally, her life story lacked the tragic denouement characteristic of such legendary singers as Bessie Smith and Billie Holiday.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V1-g2": {
+   "html": "<p>Nineteenth-century historian Jacob Burckhardt’s remarkable assertion that “women stood on a footing of perfect equality with men” in sixteenth-century Italy resulted from his close identification with the early humanists—a small, elite group in Renaissance Italy. Ironically, as Margaret King has shown, humanist texts actually reflect inequalities between men and women; one example is the programs of study recommended for girls. A pedagogic imperative like Leonardo Bruni’s—that women should study the liberal arts as men did with the exception of rhetoric, which “lies wholly outside the province of women”—went unnoticed by Burckhardt because he shared the humanist assumption that women’s province was the private sphere rather than the public sphere. The relegation of women to a “private” sphere was a complex historical phenomenon that should be analyzed in light of other social and economic changes occurring during the Renaissance. Historians desirous of understanding women’s experience cannot view the period, as Burckhardt did, through the lens provided by the humanists.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "Q1-g1": {
+   "html": "<p><b>Number of Workers in Service and Manufacturing Industries in Country X, 1980–2000</b></p>",
+   "sentences": null,
+   "figure": "data/fig/s25/Q1-g1.png"
+  },
+  "V2-g1": {
+   "html": "<p>When applied to written records, the word “preservation” is fraught with multiple meanings and connotations. For some archivists, preservation involves the attempt to save artifacts from physical deterioration and is synonymous with the conservation of original documents. For archivists with a contrary view, the overriding obligation is to save intellectual content through the use of surrogates. Thus the original carriers of information are seen as superfluous and consequently disposable. The practice of microfilming old newspapers and discarding the originals is one example of such preservation. On yet another level, preservation considers whether limited storage space should be allotted indefinitely to materials that are rarely consulted or whether certain items are so peripheral to current interests that they should be discarded altogether to ensure a home for more-pertinent materials.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g2": {
+   "html": "<p>When applied to written records, the word “preservation” is fraught with multiple meanings and connotations. For some archivists, preservation involves the attempt to save artifacts from physical deterioration and is synonymous with the conservation of original documents. For archivists with a contrary view, the overriding <mark>obligation</mark> is to save intellectual content through the use of surrogates. Thus the original carriers of information are seen as superfluous and consequently disposable. The practice of microfilming old newspapers and discarding the originals is one example of such preservation. On yet another level, preservation considers whether limited storage space should be allotted indefinitely to materials that are rarely consulted or whether certain items are so peripheral to current interests that they should be discarded altogether to ensure a home for more-pertinent materials.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g3": {
+   "html": "<p>The post-1850 economic boom in the United States had its greatest impact on eastern mill towns, such as Lowell, Massachusetts. Formerly peaceful villages became bustling towns whose factories rose to dominate their skylines. Their populations sometimes tripled in a decade, forcing propertyless workers into overcrowded, dilapidated housing. Their economies came under the domination of industrialists who competed unfairly with one another and were contemptuous of the old ways. These industrialists had economic power and the social and political power that accompanied it; town politicians catered to their interests. Other property owners, especially small-business entrepreneurs and professionals, identified with them and applauded their successes. The factory workers inevitably found themselves alienated from property owners and helpless before their employers. Thus, economic class, social status, and power were inextricably intertwined; control over property and machinery was readily transformed into complete authority.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g4": {
+   "html": "<p>The post-1850 economic boom in the United States had its greatest impact on eastern mill towns, such as Lowell, Massachusetts. Formerly peaceful villages became bustling towns whose factories rose to <mark>dominate</mark> their skylines. Their populations sometimes tripled in a decade, forcing propertyless workers into overcrowded, dilapidated housing. Their economies came under the domination of industrialists who competed unfairly with one another and were contemptuous of the old ways. These industrialists had economic power and the social and political power that accompanied it; town politicians catered to their interests. Other property owners, especially small-business entrepreneurs and professionals, identified with them and applauded their successes. The factory workers inevitably found themselves alienated from property owners and helpless before their employers. Thus, economic class, social status, and power were inextricably intertwined; control over property and machinery was readily transformed into complete authority.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g5": {
+   "html": "<p>To ensure the quality of Carverville’s municipal water supply, the city government proposes building a filtration plant that will purify water drawn from the city’s reservoir. Yet after leaving the filtration plant and before reaching consumers, the water would still have to pass through old, deteriorating pipes that contain numerous contaminants that leach into the water. For this reason, it is unlikely that ______.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g6": {
+   "html": "<p>Scientists have long debated the exact timing of the lunar cataclysm, a period approximately 4 billion years ago when Earth and the Moon were pummeled with asteroids. A clue to this puzzle may come from spherules, millimeter-sized droplets of molten rock formed after an asteroid collides explosively with a planet. Upon impact, the asteroid vaporizes both itself and the target rock, producing a vapor plume that condenses into spherules. These form a layer preserved in rock, whose age can be estimated using radiometric dating. Scientists know of fourteen of these spherule layers scattered across Earth, but none dates to the theorized lunar cataclysm time period. Four layers, however, are from between 3.47 and 3.24 billion years ago, indicating perhaps a slow decline in collisions.</p>",
+   "sentences": null,
+   "figure": null
+  },
+  "V2-g7": {
+   "html": "<p>Scientists have long debated the exact timing of the lunar cataclysm, a period approximately 4 billion years ago when Earth and the Moon were pummeled with asteroids. A clue to this puzzle may come from spherules, millimeter-sized droplets of molten rock formed after an asteroid collides explosively with a planet. Upon impact, the asteroid vaporizes both itself and the target rock, producing a vapor plume that condenses into spherules. These form a layer preserved in rock, whose age can be estimated using radiometric dating. <mark>Scientists know of fourteen of these spherule layers scattered across Earth, but none dates to the theorized lunar cataclysm time period.</mark> Four layers, however, are from between 3.47 and 3.24 billion years ago, indicating perhaps a slow decline in collisions.</p>",
+   "sentences": null,
+   "figure": null
+  }
+ },
+ "sections": {
+  "V1": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The company’s steering committee, reluctant to be held to any specific commitments, released a strategic plan that was deliberately ______.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "unpopular",
+     "repetitive",
+     "stringent",
+     "inflexible",
+     "nebulous"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "Reluctance to be held to specific commitments means the plan was kept vague, so “nebulous” fits; “inflexible” and “stringent” would imply firm commitments.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "The Cassini spacecraft initially found the bodies of liquid methane on Saturn’s moon Titan to be very (i)______, a surprising result since the reduced surface tension and viscosity of liquid methane, as compared to water on Earth, should make it (ii)______ waves.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "calm",
+      "deep",
+      "dense"
+     ],
+     [
+      "easier to excite",
+      "more difficult to measure",
+      "more likely to distort"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "Lower surface tension and viscosity should make methane easier to excite into waves, so finding it very calm is the surprise.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "Perhaps the best one can say of this new book of criticism is that it is scintillatingly (i)______. The author is adept at dealing with trivial details in the poets he studies, but he is quite (ii)______ when it comes to illuminating the overall vision. The verbal intricacy and panache of his writing contrast with its conceptual (iii)______. If there are very few authentic ideas in the poems under consideration, there is also a shortage of them in the author’s commentary.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "perceptive",
+      "risqué",
+      "shallow"
+     ],
+     [
+      "indifferent",
+      "accomplished",
+      "argumentative"
+     ],
+     [
+      "complexity",
+      "rigor",
+      "poverty"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "C",
+     "A",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The review is dismissive: brilliant on the surface, “shallow” in substance; he is “indifferent” to the overall vision; and his writing has a conceptual “poverty” that contrasts with its verbal flair.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Question 4 and 5 are based on this passage.",
+    "stem": "Which of the following statements best describes the purpose of the first sentence of the passage?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "It makes an assertion that the author will go on to defend.",
+     "It acknowledges an omission that the author finds difficult to explain.",
+     "It presents information that makes a claim in the subsequent sentence somewhat unexpected.",
+     "It introduces a critical consensus that the author challenges in the rest of the passage.",
+     "It points out an apparent contradiction that the author intends to resolve later in the passage."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The first sentence praises Waters as a pioneer and brilliant performer, which makes the next sentence (“Yet she never quite became an icon”) somewhat unexpected.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "rc1",
+    "stim": "V1-g1",
+    "dir": "Question 4 and 5 are based on this passage.",
+    "stem": "The author of the passage would be most likely to agree with which of the following claims about Ethel Waters?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Her personal biography may have something to do with her failure to achieve iconic status.",
+     "Her musical style had more influence in the realm of jazz than in the realm of blues.",
+     "Her phrasing may sound more natural to modern ears than it did to her contemporaries.",
+     "She lacked a single distinctive sound because of changes in singing style after the advent of LPs.",
+     "She would likely not have embarked on a career as an actress if she had achieved more fame as a singer."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "The last sentence says her life story lacked the tragic denouement of legendary singers, supporting the claim that her biography may relate to her lack of iconic status.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Because movie studios, under pressure to generate international sales, have favored big-budget pictures with fantasy plots, the representation of everyday domestic life has largely been ______ other media, such as television and literature.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "left to",
+     "ceded to",
+     "ascribed to",
+     "attributed to",
+     "substituted for",
+     "replaced with"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "“Left to” and “ceded to” both mean the portrayal of domestic life was handed over to other media.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "In noting that critical and popular opinions about Li’s art coincided, Chang ______ the existence of an exception to her general theory of art criticism, which posits that critics’ views do not intersect with those of the general public.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "asserted",
+     "conceded",
+     "acknowledged",
+     "doubted",
+     "pondered",
+     "questioned"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Noting an exception to her own theory means admitting it: “conceded” and “acknowledged.”",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Several environmental organizations have found themselves in the ______ position of endorsing a legislature that they have long criticized as being too quick to approve development projects.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "uncharacteristic",
+     "unsurprising",
+     "unenviable",
+     "untenable",
+     "predictable",
+     "novel"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Endorsing a body they have long criticized is out of the ordinary for them: “uncharacteristic” and “novel.”",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The scientific study of laughter faces a frustrating paradox: ideal experiments take place in rigidly controlled environments with all but the most salient variables eliminated, but such sterile settings are often ______ laughter.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "inimical to",
+     "devoid of",
+     "subverted by",
+     "adverse to",
+     "replete with",
+     "rife with"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "D"
+    ],
+    "difficulty": 4,
+    "explanation": "The paradox is that sterile settings work against laughter: “inimical to” and “adverse to” both mean harmful or hostile to.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 10 to 12 are based on this passage.",
+    "stem": "It can be inferred from the passage that Leonardo Bruni most likely believed which of the following?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The private sphere is superior to the public sphere.",
+     "Formal education was unnecessary for women in Renaissance Italy.",
+     "Rhetoric is useful primarily in the public sphere rather than in the private sphere.",
+     "Women in Renaissance Italy had less desire to study rhetoric than did men.",
+     "Most liberal arts are of little utility in the public sphere."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Bruni excluded rhetoric because it “lies wholly outside the province of women,” whose province was the private sphere, implying rhetoric is useful mainly in the public sphere.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 10 to 12 are based on this passage.",
+    "stem": "Which of the following is a criticism the author of the passage makes of Burckhardt’s work?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Burckhardt’s discussion of women’s roles overemphasizes certain social and economic factors at the expense of other factors.",
+     "Burckhardt failed to conduct a detailed study of all of the works of Bruni.",
+     "Burckhardt was overly influenced by nineteenth-century assumptions about women’s roles.",
+     "Burckhardt relied heavily on sixteenth-century Italian pedagogic works; thus his work was narrowly focused.",
+     "Burckhardt overlooked important evidence because he shared an assumption contained in that evidence."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "The author says Burckhardt overlooked Bruni’s imperative because he shared the humanist assumption about women’s private province.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "rc1",
+    "stim": "V1-g2",
+    "dir": "Question 10 to 12 are based on this passage.",
+    "stem": "Which of the following, if true, would cast the most serious doubt on the position taken by the author of the passage regarding Burckhardt’s evaluation of historical evidence?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Burckhardt’s scholarly works focus almost exclusively on sixteenth-century European humanists.",
+     "Burckhardt had read Bruni’s pedagogic works and had admired them.",
+     "Margaret King’s work has received considerable scholarly acclaim.",
+     "Many of Bruni’s colleagues felt that women should be excluded from instruction in all of the liberal arts.",
+     "Margaret King’s evidence is based largely on Bruni’s work, which was not representative of humanist texts."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "The author relies on King’s evidence about Bruni’s imperative; if that evidence rests on Bruni, who was unrepresentative of humanist texts, the author’s position is undermined.",
+    "keyNote": null
+   }
+  ],
+  "Q1": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>r</i> + <i>s</i> + <i>t</i> = 0 and <i>r</i> ≠ 0",
+    "qa": "<i>s</i><sup>2</sup> + <i>t</i><sup>2</sup>",
+    "qb": "0",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 2,
+    "explanation": "If <i>s</i> and <i>t</i> were both 0, then <i>r</i> = 0, contradicting <i>r</i> ≠ 0. So <i>s</i> and <i>t</i> are not both 0, and <i>s</i><sup>2</sup> + <i>t</i><sup>2</sup> &gt; 0.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "<i>x</i>",
+    "qb": "2",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s25/Q1-02.png",
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "The triangles are similar with scale factor 2 (legs <i>k</i> and 2<i>k</i>). The first hypotenuse is 1, so <i>x</i> = 2.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The manufacturing cost of a certain car model in 1995 was 10 percent greater than its manufacturing cost in 1990 and 10 percent less than its manufacturing cost in 2000.",
+    "qa": "The manufacturing cost of the car model in 2000 as a percent of its manufacturing cost in 1990",
+    "qb": "120%",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Let the 1990 cost be 100. 1995 = 110 and 110 = 0.9 × (2000 cost), so 2000 = 122.2, about 122%, which is more than 120%.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A list consists of 25 different positive integers that are ordered from least to greatest. The average (arithmetic mean) of the integers in the list is 75, and the average of the first 12 integers in the list is 50.",
+    "qa": "The average of the last 12 integers in the list",
+    "qb": "100",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "Total = 1,875; first 12 sum to 600, so the last 12 sum to 1,275 minus the middle integer <i>M</i>. If <i>M</i> = 60 the last-12 average is about 101 (&gt; 100); if <i>M</i> = 100 it is about 98 (&lt; 100). Both are possible.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The figure shows a set of four revolving rectangular doors, each of which is 4 feet wide and 10 feet high. The doors revolve 360 degrees around the fixed axis that is formed where the four doors connect. Which of the following is closest to the minimum number of cubic feet of space that is required for the set of doors to revolve?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "200π",
+     "160π",
+     "120π",
+     "80π",
+     "40π"
+    ],
+    "blanks": null,
+    "figure": "data/fig/s25/Q1-05.png",
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "The doors sweep a cylinder of radius 4 ft and height 10 ft: π(4)<sup>2</sup>(10) = 160π.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Question 6 to 8 are based on the following data.",
+    "stem": "In 1996 the number of workers in the manufacturing industry was approximately what fraction of the number of workers in the service industry?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<span class=\"fr\"><span>1</span><span>40</span></span>",
+     "<span class=\"fr\"><span>1</span><span>20</span></span>",
+     "<span class=\"fr\"><span>1</span><span>10</span></span>",
+     "<span class=\"fr\"><span>1</span><span>5</span></span>",
+     "<span class=\"fr\"><span>1</span><span>2</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "In 1996, manufacturing is about 19 to 20 million and service about 37 to 38 million, roughly 1/2.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Question 6 to 8 are based on the following data.",
+    "stem": "From 1980 to 2000, the increase in the number of workers in the service industry was approximately how many times the increase in the number of workers in the manufacturing industry?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "Service rose from about 25 to 50 million (+25); manufacturing from about 20 to 25 million (+5). 25 / 5 = 5.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": "Q1-g1",
+    "dir": "Question 6 to 8 are based on the following data.",
+    "stem": "For the years shown, which of the following is closest to the range, in millions, of the numbers of workers in the manufacturing industry?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2",
+     "5",
+     "9",
+     "12",
+     "20"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The manufacturing maximum is about 25.5 million (2000) and the minimum about 16.5 million (1982), a range of about 9 million.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "In the figure, <i>ABCE</i> is a square. What is the area of quadrilateral <i>ABCD</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s25/Q1-09.png",
+    "answer": "124",
+    "difficulty": 3,
+    "explanation": "The square has side 8. In right triangle <i>CED</i>, <i>CE</i> = 8 and <i>CD</i> = 17, so <i>ED</i> = 15. Area = 8<sup>2</sup> + ½(8)(15) = 64 + 60 = 124.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "When the positive integer <i>m</i> is divided by 42, the remainder is 13. What is the remainder when <i>m</i> is divided by 6?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "<i>m</i> = 42<i>k</i> + 13 and 42<i>k</i> is divisible by 6, so the remainder is that of 13 divided by 6, which is 1.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The functions <i>f</i> and <i>g</i> are defined by <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> and <i>g</i>(<i>x</i>) = 2<i>x</i> − 4 for all numbers <i>x</i>. For how many values of <i>x</i> is <i>f</i>(<i>x</i>) = <i>g</i>(2<i>x</i>)?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "None",
+     "One",
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "<i>g</i>(2<i>x</i>) = 4<i>x</i> − 4, so <i>x</i><sup>2</sup> = 4<i>x</i> − 4, i.e. (<i>x</i> − 2)<sup>2</sup> = 0. Only <i>x</i> = 2.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "Eugene and Penny started a job in sales on the same day. Eugene’s sales for the first month were <i>r</i> dollars, and each month after the first his sales for that month were twice his sales for the preceding month. Penny’s sales for the first month were 10<i>r</i> dollars, and each month after the first her sales for that month were 10<i>r</i> dollars more than her sales for the preceding month. Which of the following statements are true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The dollar amount of Penny’s sales for the second month was 10 times that of Eugene’s sales for that month.",
+     "The dollar amount of Penny’s sales for the fourth month was 5 times that of Eugene’s sales for that month.",
+     "The dollar amount of Eugene’s sales for the eighth month was greater than that of Penny’s sales for that month."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Eugene’s month <i>n</i> is <i>r</i>·2<sup><i>n</i>−1</sup>; Penny’s is 10<i>rn</i>. Month 2: 20<i>r</i> vs 2<i>r</i> (10 times). Month 4: 40<i>r</i> vs 8<i>r</i> (5 times). Month 8: Eugene 128<i>r</i> &gt; Penny 80<i>r</i>. All three are true.",
+    "keyNote": null
+   }
+  ],
+  "V2": [
+   {
+    "n": 1,
+    "type": "tc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Historians of medicine are resigned to doctors’ ______ medical history: physicians offer hagiographic biographies of obscure nineteenth-century medical figures, triumphalist narratives of medical progress, and retrospective diagnoses of ailments afflicting historical characters.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "clarifications of",
+     "disaffection with",
+     "condescension toward",
+     "incursions into",
+     "indifference to"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The colon lists what physicians offer in the historians’ field, so the blank means entering a field that is not theirs: “incursions into.”",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "tc2",
+    "stim": null,
+    "dir": null,
+    "stem": "Much of the recent literature on the emergence of the United States postal system has (i)______ ways in which the mails divided the democracy, documenting how women and African Americans were particularly marginalized. Henkins writes (ii)______ much of this recent historiography, highlighting commonalities across lines of region, race, and gender.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "emphasized",
+      "obscured",
+      "disregarded"
+     ],
+     [
+      "against the grain of",
+      "in order to endorse",
+      "with due regard for"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "A"
+    ],
+    "difficulty": 3,
+    "explanation": "The literature “emphasized” divisions, documenting marginalization; Henkins highlights commonalities, so she writes “against the grain of” it.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "The most famous point of the supposedly iconoclastic speech made by the American writer Ralph Waldo Emerson was actually quite (i)______. For at least a quarter century before Emerson, American intellectuals had issued ritual warnings about listening too much to the muses of Europe and insisted that the American day of intellectual dependence was drawing to a close. What is remarkable is that in his speech Emerson (ii)______, considering that he was himself so (iii)______ European thought and literature.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "redundant",
+      "unoriginal",
+      "unwarranted"
+     ],
+     [
+      "went along with the trend",
+      "disclaimed allegiance to such speakers",
+      "was unacquainted with this ritual"
+     ],
+     [
+      "unimpressed by",
+      "influential for",
+      "indebted to"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "B",
+     "A",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "The point was “unoriginal” since others had said it for decades. Emerson “went along with the trend,” which is remarkable given he was so “indebted to” European thought.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "tc3",
+    "stim": null,
+    "dir": null,
+    "stem": "If telecommuting ever did reduce traffic congestion noticeably, the excess capacity on the highways would almost certainly be quickly (i)______ by changes in current travel patterns. For example, more people might decide to drive alone instead of using public transportation. Historically, transportation and communications have been (ii)______ to each other—both of them increasing concurrently—rather than (iii)______ for each other.",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": [
+     [
+      "absorbed",
+      "augmented",
+      "obscured"
+     ],
+     [
+      "barriers",
+      "spurs",
+      "foils"
+     ],
+     [
+      "backups",
+      "incentives",
+      "substitutes"
+     ]
+    ],
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Excess capacity would be “absorbed.” Two things increasing together are “spurs” to each other, rather than “substitutes” for each other.",
+    "keyNote": "Key lists A,C,C, but the second blank as keyed (“foils”) does not fit: things that increase concurrently are “spurs” to each other, not “foils.” Corrected to A,B,C (likely key typo)."
+   },
+   {
+    "n": 5,
+    "type": "rcm",
+    "stim": "V2-g1",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "It can be inferred that which of the following approaches to preservation would be unacceptable to “some archivists” but acceptable to the “archivists with a contrary view” as the two groups’ positions are described in the passage?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Displaying a historical document in a glass case in order to allow the public to view the document without damaging it",
+     "Scanning a governor’s handwritten commentary on political correspondence into a computer file and disposing of the originals in order to save physical space",
+     "Destroying videotapes containing eyewitness accounts of news events if the files have not been viewed by anyone in the previous five years"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B"
+    ],
+    "difficulty": 3,
+    "explanation": "Only scanning and discarding originals matches the contrary view (content saved via surrogates, carriers disposable) while conflicting with the first group. The glass case suits both groups; destroying unviewed videotapes saves no content at all.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "rc1",
+    "stim": "V2-g2",
+    "dir": "Question 5 and 6 are based on this passage.",
+    "stem": "In the context in which it appears, “obligation” most nearly means",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "prerequisite",
+     "compulsion",
+     "imposition",
+     "liability",
+     "responsibility"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 2,
+    "explanation": "“Overriding obligation” means a duty, so “responsibility.”",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "rc1",
+    "stim": "V2-g3",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "The author of the passage suggests that industrialists who had economic power in mill towns after 1850 were also very likely to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "collude with each other to increase their economic prosperity",
+     "possess political and social power",
+     "increase significantly the prosperity of eastern mill town residents",
+     "find their power resisted by propertyless workers",
+     "compete with the interests of the propertied business and professional classes"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 2,
+    "explanation": "The passage states they had economic power and “the social and political power that accompanied it.”",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "rcm",
+    "stim": "V2-g3",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "According to the passage, which of the following is true regarding factory workers in eastern mill towns after the economic boom?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "They strongly identified with small-business entrepreneurs and professionals.",
+     "Their numbers tripled because of the competition for their labor among various industrialists.",
+     "They had little if any control over their own working conditions."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Workers were “helpless before their employers,” supporting only the third statement. Small-business owners identified with industrialists, not workers, and populations tripled for unstated reasons.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "rc1",
+    "stim": "V2-g4",
+    "dir": "Question 7 to 9 are based on this passage.",
+    "stem": "In the context in which it appears, “dominate” most nearly means",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "dictate",
+     "tyrannize",
+     "control",
+     "command",
+     "oversee"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "Factories rising to “dominate” the skylines means to control or tower over them; “control” fits best.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "Like the detective, the biographer applies his or her powers of deduction and analysis to uncover new facts and to ______ known ones.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "renounce",
+     "reconstrue",
+     "regiment",
+     "reinterpret",
+     "reject",
+     "repudiate"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "“Reconstrue” and “reinterpret” both mean to interpret again, matching analysis of known facts.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The fact that most hypotheses turn out to be wrong does not mean that hypothesizing is ______; in fact, most hypotheses include useful ideas that survive to become part of the next model or scenario.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "futile",
+     "reckless",
+     "fruitless",
+     "frustrating",
+     "exasperating",
+     "unnecessary"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C"
+    ],
+    "difficulty": 3,
+    "explanation": "Since wrong hypotheses still yield useful ideas, hypothesizing is not “futile” or “fruitless.”",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "se",
+    "stim": null,
+    "dir": null,
+    "stem": "The photocopier, widely adopted in the 1960s, became not merely a vehicle for copying but one for publishing in ______ manner, so that ideas could be circulated without interference from potential censors.",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "an incendiary",
+     "a clandestine",
+     "an expeditious",
+     "a collaborative",
+     "a cooperative",
+     "a surreptitious"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "B",
+     "F"
+    ],
+    "difficulty": 3,
+    "explanation": "Avoiding censors means doing it secretly: “a clandestine” and “a surreptitious.”",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "rc1",
+    "stim": "V2-g5",
+    "dir": "Question 13 is based on this passage.",
+    "stem": "Which of the following most logically completes the argument?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "all of the contaminants present in the water in Carverville’s reservoir could be removed by the proposed filtration plant",
+     "there would be any improvement at all in the quality of Carverville’s water if the proposed filtration plant were built",
+     "a filtration plant would eliminate the need for water filtration systems in the homes and offices of people who want water that is free of contaminants",
+     "the level of contaminants in the water the Carverville residents drink could be reduced by replacing the city’s old, deteriorating water pipes",
+     "the contaminants in Carverville’s old, deteriorating water pipes will ultimately prove harmful to the health of the people who habitually drink water that has passed through these pipes"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 4,
+    "explanation": "Contaminants leach in from the pipes after filtration, so water quality would still be compromised; it is unlikely a plant would remove the need for home filtration systems.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "rc1",
+    "stim": "V2-g6",
+    "dir": "Question 14 and 15 are based on this passage.",
+    "stem": "The primary purpose of the passage is to",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "challenge a basic assumption underlying a theory",
+     "analyze a flaw in a novel approach to a problem",
+     "describe different processes that could have produced the same phenomenon",
+     "explain how a class of data might be useful for answering a question",
+     "outline a theory that may reconcile conflicting interpretations of a phenomenon"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "The passage presents spherules as a possible clue to the timing of the lunar cataclysm, i.e. explains how a class of data could help answer a question.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "rcm",
+    "stim": "V2-g7",
+    "dir": "Consider each of the choices separately and select all that apply.",
+    "stem": "Which of the following might plausibly account for the findings in the highlighted sentence?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "Spherule layers older than 3.47 billion years exist, but they have not been discovered yet.",
+     "Spherule layers older than 3.47 billion years once existed, but they have since been destroyed.",
+     "Fewer asteroids collided with Earth than with the Moon during the lunar cataclysm."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Each option could explain why no known layer dates to the cataclysm: layers may be undiscovered, destroyed over time, or fewer asteroids hit Earth than the Moon.",
+    "keyNote": null
+   }
+  ],
+  "Q2": [
+   {
+    "n": 1,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "The number of different positive odd factors of 10",
+    "qb": "The number of different positive even factors of 10",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 2,
+    "explanation": "10 = 2 × 5 has factors 1, 2, 5, 10. Odd factors: 1, 5 (two). Even factors: 2, 10 (two). Equal.",
+    "keyNote": null
+   },
+   {
+    "n": 2,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "",
+    "qa": "In the <i>xy</i>-plane, the <i>x</i>-intercept of the line determined by the equation <i>y</i> = <i>x</i> + 1",
+    "qb": "0",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 1,
+    "explanation": "Setting <i>y</i> = 0 gives <i>x</i> = −1, which is less than 0.",
+    "keyNote": null
+   },
+   {
+    "n": 3,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "A large number of samples of water were tested for the presence of two different minerals, <i>X</i> and <i>Y</i>. Of all the samples tested, 52 percent showed the presence of <i>X</i>, 18 percent showed the presence of <i>Y</i>, and 10 percent showed the presence of both <i>X</i> and <i>Y</i>.",
+    "qa": "The percent of all the samples tested that showed the presence of neither <i>X</i> nor <i>Y</i>",
+    "qb": "34%",
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Either mineral present = 52 + 18 − 10 = 60%, so neither = 40%, which is greater than 34%.",
+    "keyNote": null
+   },
+   {
+    "n": 4,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "<i>E</i>, <i>F</i>, and <i>G</i> are midpoints of three of the sides of square <i>ABCD</i>, respectively.",
+    "qa": "The ratio of the area of triangular region <i>ECG</i> to the area of triangular region <i>AFD</i>.",
+    "qb": "<span class=\"fr\"><span>3</span><span>5</span></span>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s25/Q2-04.png",
+    "answer": "A",
+    "difficulty": 4,
+    "explanation": "Let the side be 2. Area of △<i>ECG</i> = 3/2 (with <i>E</i>(0,1), <i>C</i>(2,2), <i>G</i>(1,0)); area of △<i>AFD</i> = ½(2)(2) = 2. Ratio = 3/4 = 0.75, greater than 3/5.",
+    "keyNote": null
+   },
+   {
+    "n": 5,
+    "type": "qc",
+    "stim": null,
+    "dir": null,
+    "stem": "The circle with center <i>B</i> has radius <i>r</i>.<br><i>DC</i> = <span class=\"fr\"><span><i>r</i></span><span>√<span class=\"ol\">2</span></span></span>",
+    "qa": "The perimeter of △<i>BCD</i>",
+    "qb": "<i>r</i> + <i>r</i>√<span class=\"ol\">2</span>",
+    "choices": null,
+    "blanks": null,
+    "figure": "data/fig/s25/Q2-05.png",
+    "answer": "C",
+    "difficulty": 4,
+    "explanation": "<i>ABC</i> is an isosceles right triangle with legs <i>r</i>, and <i>D</i> is the midpoint of hypotenuse <i>AC</i>, so <i>BD</i> = <i>DC</i> = <i>r</i>/√2. Perimeter = <i>r</i> + 2<i>r</i>/√2 = <i>r</i> + <i>r</i>√2, equal to Quantity B.",
+    "keyNote": null
+   },
+   {
+    "n": 6,
+    "type": "ne",
+    "stim": null,
+    "dir": null,
+    "stem": "Four friends had a meal at a restaurant, and the total cost of their meal was <i>p</i> dollars. After adding a gratuity of 20 percent of the total cost of the meal, the friends divided the total amount, including gratuity, equally among themselves. If each of them paid $18.00, what is the value of <i>p</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": null,
+    "blanks": null,
+    "figure": null,
+    "answer": "60",
+    "difficulty": 2,
+    "explanation": "Total paid = 4 × 18 = 72 = 1.2<i>p</i>, so <i>p</i> = 60.",
+    "keyNote": null
+   },
+   {
+    "n": 7,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "For all positive integers <i>a</i> and <i>b</i>, the operation ⊗ is defined by <i>a</i> ⊗ <i>b</i> = 2<sup><i>a</i></sup> + 2<sup><i>b</i></sup>. If <i>x</i>, <i>y</i>, and <i>w</i> are positive integers, which of the following is equal to (<i>x</i> ⊗ <i>y</i>) ⊗ <i>w</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "2<sup><i>x</i></sup> + 2<sup><i>y</i></sup> + 2<sup><i>w</i></sup>",
+     "(2<sup><i>x</i></sup> + 2<sup><i>y</i></sup>)(2<sup><i>w</i></sup>)",
+     "4<sup><i>x</i></sup> + 4<sup><i>y</i></sup> + 4<sup><i>w</i></sup>",
+     "2<sup>2<sup><i>x</i></sup></sup> + 2<sup>2<sup><i>y</i></sup></sup> + 2<sup><i>w</i></sup>",
+     "2<sup>(2<sup><i>x</i></sup> + 2<sup><i>y</i></sup>)</sup> + 2<sup><i>w</i></sup>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 4,
+    "explanation": "<i>x</i> ⊗ <i>y</i> = 2<sup><i>x</i></sup> + 2<sup><i>y</i></sup>; then that result ⊗ <i>w</i> = 2<sup>(2<sup><i>x</i></sup> + 2<sup><i>y</i></sup>)</sup> + 2<sup><i>w</i></sup>.",
+    "keyNote": null
+   },
+   {
+    "n": 8,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "What is the units digit of the product (11)<sup>10</sup>(12)<sup>5</sup>(13)<sup>3</sup>(15)?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "0",
+     "1",
+     "3",
+     "4",
+     "5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "A",
+    "difficulty": 3,
+    "explanation": "Units digits: 11<sup>10</sup> ends in 1; 12<sup>5</sup> ends in 2; 13<sup>3</sup> ends in 7; 15 ends in 5. 1·2·7·5 = 70, so the units digit is 0.",
+    "keyNote": null
+   },
+   {
+    "n": 9,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "The average (arithmetic mean) of 6 different positive integers is 12, and <i>x</i> is the greatest of these integers. What is the greatest possible value of <i>x</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "51",
+     "55",
+     "57",
+     "62",
+     "67"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "C",
+    "difficulty": 3,
+    "explanation": "The sum is 72. Minimize the other five: 1 + 2 + 3 + 4 + 5 = 15, so <i>x</i> = 72 − 15 = 57.",
+    "keyNote": null
+   },
+   {
+    "n": 10,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In △<i>ABC</i>, point <i>D</i> lies between <i>A</i> and <i>C</i>, and <i>BD</i> is an altitude. The degree measure of which of the angles of △<i>ABC</i>, if any, could be greater than 90?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>A</i> only",
+     "<i>B</i> only",
+     "<i>C</i> only",
+     "None of the three angles",
+     "Any of the three angles"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "B",
+    "difficulty": 3,
+    "explanation": "Since the foot of the altitude lies between <i>A</i> and <i>C</i>, angles <i>A</i> and <i>C</i> each lie in a right triangle with the altitude, so both are acute. Angle <i>B</i> could be obtuse.",
+    "keyNote": null
+   },
+   {
+    "n": 11,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "As a result of a chemical reaction between compounds <i>A</i> and <i>B</i>, <span class=\"fr\"><span>1</span><span>4</span></span> of each compound was transformed into an equal amount of the other compound, while the remaining <span class=\"fr\"><span>3</span><span>4</span></span> of each compound was not transformed. If the amount of <i>B</i> was initially 4 times the amount of <i>A</i>, what was the ratio of the amount of <i>A</i> to the amount of <i>B</i> after the reaction?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "1 to 3",
+     "3 to 4",
+     "4 to 7",
+     "7 to 13",
+     "7 to 16"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 3,
+    "explanation": "Let <i>A</i> = 4, <i>B</i> = 16. Afterward <i>A</i> = 3 + 4 = 7 and <i>B</i> = 12 + 1 = 13, so the ratio is 7 to 13.",
+    "keyNote": null
+   },
+   {
+    "n": 12,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such statements.",
+    "stem": "<table class=\"dt\"><tr><th><i>x</i></th><th>Frequency</th></tr><tr><td>5–9</td><td>14</td></tr><tr><td>10–14</td><td>27</td></tr><tr><td>15–19</td><td>23</td></tr><tr><td>20–24</td><td>8</td></tr><tr><td>25–29</td><td>4</td></tr><tr><td>30–34</td><td>2</td></tr><tr><td>35–39</td><td>1</td></tr><tr><td><b>Total</b></td><td><b>79</b></td></tr></table>The observed values of the variable <i>x</i> were recorded during an experiment and summarized in the frequency distribution shown. Which of the following statements are true?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "The range of the observed values of <i>x</i> is less than 35.",
+     "The mean of the observed values of <i>x</i> is less than 20.",
+     "The median of the observed values of <i>x</i> is less than 15."
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "B",
+     "C"
+    ],
+    "difficulty": 4,
+    "explanation": "Range is at most 39 − 5 = 34 &lt; 35. Mean is about 15.2 (using midpoints), under 20. The 40th of 79 values falls in 10–14 (cumulative 14, then 41), so the median is below 15.",
+    "keyNote": null
+   },
+   {
+    "n": 13,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "In a certain corporation, an employee council will consist of 3 employees who will be selected from 20 eligible employees. If each of the 3 positions on the council has a different role on the council, then there are 6,840 possible 3-employee selections from the 20 eligible employees. How many possible 3-employee selections are there if the 3 positions all have the same role?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "(3)(6,840)",
+     "(6)(6,840)",
+     "(20)(6,840)",
+     "<span class=\"fr\"><span>6,840</span><span>3</span></span>",
+     "<span class=\"fr\"><span>6,840</span><span>6</span></span>"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "E",
+    "difficulty": 3,
+    "explanation": "With distinct roles, each group of 3 is counted 3! = 6 times, so the number of groups is 6,840 / 6 = 1,140.",
+    "keyNote": null
+   },
+   {
+    "n": 14,
+    "type": "mcm",
+    "stim": null,
+    "dir": "Indicate all such expressions.",
+    "stem": "<i>a</i> = <i>b</i> + 5 and <i>c</i> = <i>a</i> + <i>b</i>. Which of the following expressions must be equal to <i>b</i>?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "<i>a</i> − 5",
+     "<i>a</i> + <i>c</i>",
+     "<i>c</i> − <i>a</i>",
+     "<span class=\"fr\"><span><i>c</i> − 5</span><span>2</span></span>",
+     "<i>c</i> + 5"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": [
+     "A",
+     "C",
+     "D"
+    ],
+    "difficulty": 3,
+    "explanation": "<i>a</i> − 5 = <i>b</i>; <i>c</i> − <i>a</i> = <i>b</i>; and <i>c</i> − 5 = 2<i>b</i>, so (<i>c</i> − 5)/2 = <i>b</i>. <i>a</i> + <i>c</i> and <i>c</i> + 5 do not equal <i>b</i> in general.",
+    "keyNote": null
+   },
+   {
+    "n": 15,
+    "type": "mc1",
+    "stim": null,
+    "dir": null,
+    "stem": "Working simultaneously at their respective constant rates, pump <i>P</i> and pump <i>S</i> together pumped out <span class=\"fr\"><span>2</span><span>3</span></span> of the water in a full tank in 1 hour 20 minutes. Pump <i>P</i> then stopped working, and pump <i>S</i>, working alone at its constant rate, pumped out the rest of the water in the tank in 50 minutes. How many hours would it have taken pump <i>P</i>, working alone at its constant rate, to pump out all the water in the full tank?",
+    "qa": null,
+    "qb": null,
+    "choices": [
+     "4",
+     "6",
+     "8",
+     "10",
+     "12"
+    ],
+    "blanks": null,
+    "figure": null,
+    "answer": "D",
+    "difficulty": 4,
+    "explanation": "Combined rate = (2/3)/(4/3 h) = 1/2 tank per hour. <i>S</i> alone: (1/3)/(5/6 h) = 2/5 per hour. <i>P</i> = 1/2 − 2/5 = 1/10 per hour, so 10 hours.",
+    "keyNote": null
+   }
+  ]
+ },
+ "issues": [
+  "Quant 1 Q8 (range of manufacturing workers) read from the graph: max about 25.5 (2000), min about 16.5 (1982), range about 9, matching the key.",
+  "V2 Q4: key lists A,C,C but second blank 'foils' does not fit; corrected to A,B,C (see keyNote).",
+  "Highlighted word/sentence (V2 Q6 'obligation', V2 Q9 'dominate', V2 Q15 sentence) marked with <mark> in separate stimulus copies."
+ ]
+}
