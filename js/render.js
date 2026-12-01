@@ -261,12 +261,14 @@
         else if (isSel()) li.classList.add("rev-wrong");
       } else {
         li.addEventListener("click", () => {
-          if (single) set(ans === letter ? null : letter);
+          // keep this list's own copy of the answer in step with what is saved
+          if (single) ans = ans === letter ? null : letter;
           else {
             const a = (ans || []).slice(); const k = a.indexOf(letter);
             if (k >= 0) a.splice(k, 1); else a.push(letter);
-            set(a);
+            ans = a;
           }
+          set(ans);
           ul.querySelectorAll("li").forEach((x, xi) => x.classList.toggle("sel", single ? ans === L[xi] : ans.includes(L[xi])));
         });
       }
@@ -288,7 +290,8 @@
           if (q.answer === i) sp.classList.add("rev-key");
         } else {
           sp.addEventListener("click", () => {
-            set(ans === i ? null : i);
+            ans = ans === i ? null : i;
+            set(ans);
             wrap.querySelectorAll(".snt").forEach((x, xi) => x.classList.toggle("sel", ans === xi));
           });
         }
