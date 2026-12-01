@@ -165,7 +165,7 @@
     const runCard = ud.run ? `<div class="panel" style="border-color:#3f74b8"><h2>Test in progress</h2>
         <p>${esc(ud.run.title)} · started ${fmtDate(ud.run.created)} · now in ${esc(planLabel(ud.run))}</p>
         <div class="row" style="display:flex;gap:10px"><button class="btn primary" id="resume">Resume test</button><button class="btn" id="abandon">Abandon test</button></div>
-        <p class="small">Sections you have already opened stay marked as used, even if you abandon the test.</p></div>` : "";
+        <p class="small">Abandoning deletes this unfinished test and puts its questions back into your pool.</p></div>` : "";
     body.innerHTML = `
       ${runCard}
       <div class="panel"><h2>Start a new adaptive test</h2>
@@ -201,7 +201,7 @@
     ["#o-pause", "#o-skip", "#o-route"].forEach(s => $(s).onchange = saveOpts);
     $("#newtest").onclick = () => { saveOpts(); startNew(); };
     if ($("#resume")) $("#resume").onclick = () => resumeRun();
-    if ($("#abandon")) $("#abandon").onclick = () => { if (confirm("Abandon this test? It will not be scored. Sections already opened stay used.")) { const d = Users.data(user.id); d.run = null; Users.put(user.id, d); showHome("dash"); } };
+    if ($("#abandon")) $("#abandon").onclick = () => { if (confirm("Abandon this test? It is deleted without a score, and its questions go back into your pool.")) { const d = Users.data(user.id); const r = d.run; d.run = null; releaseSections(d, r); Users.put(user.id, d); showHome("dash"); } };
     if ($("#tohist")) $("#tohist").onclick = () => showHome("history");
   }
 
@@ -213,12 +213,35 @@
       const sc = m => a.canceled ? "canceled" : (r[m].scaled || "NS");
       return `<tr class="click" data-att="${a.id}"><td>${esc(a.title)}</td><td>${fmtDate(a.finished)}</td>
         <td>${sc("V")}</td><td>${sc("Q")}</td><td>${a.awaSelf != null ? a.awaSelf : "—"}</td>
-        <td>${r.V.raw}/27 · ${SC.TIER_NAME[r.V.tier] || "—"}</td><td>${r.Q.raw}/27 · ${SC.TIER_NAME[r.Q.tier] || "—"}</td></tr>`;
+        <td>${r.V.raw}/27 · ${SC.TIER_NAME[r.V.tier] || "—"}</td><td>${r.Q.raw}/27 · ${SC.TIER_NAME[r.Q.tier] || "—"}</td>
+        <td><button class="btn" data-del="${a.id}" style="padding:3px 10px;color:#b3261e">Delete</button></td></tr>`;
     }).join("");
     body.innerHTML = `<div class="panel"><h2>History (${ud.attempts.length})</h2>
       <p class="small">Every attempt keeps your answers, time per question, routing and scores. Click a row to open its full report and question review.</p>
-      <div style="overflow:auto"><table class="qlist"><tr><th>Test</th><th>Finished</th><th>Verbal</th><th>Quant</th><th>AWA (self)</th><th>Verbal raw · S2</th><th>Quant raw · S2</th></tr>${rows}</table></div></div>`;
+      <div style="overflow:auto"><table class="qlist"><tr><th>Test</th><th>Finished</th><th>Verbal</th><th>Quant</th><th>AWA (self)</th><th>Verbal raw · S2</th><th>Quant raw · S2</th><th></th></tr>${rows}</table></div></div>`;
     body.querySelectorAll("[data-att]").forEach(tr => tr.onclick = () => showResults(tr.dataset.att));
+    body.querySelectorAll("[data-del]").forEach(b => b.onclick = e => { e.stopPropagation(); deleteAttempt(b.dataset.del, () => showHome("history")); });
+  }
+
+  // Return a test's sections and essay prompt to the user's pool, unless another record still uses them.
+  function releaseSections(d, rec) {
+    if (!rec || !rec.secs) return;
+    const stillUsed = new Set(), awaUsed = new Set();
+    for (const o of d.attempts.concat(d.run ? [d.run] : [])) {
+      if (o === rec || !o.secs) continue;
+      for (const k of ["V1", "Q1", "V2", "Q2"]) if (o.secs[k] && o.secs[k].sid) stillUsed.add(o.secs[k].sid);
+      if (o.secs.AWA) awaUsed.add(o.secs.AWA.awa);
+    }
+    for (const k of ["V1", "Q1", "V2", "Q2"]) { const s = rec.secs[k]; if (s && s.sid && !stillUsed.has(s.sid)) delete d.used[s.sid]; }
+    if (rec.secs.AWA && !awaUsed.has(rec.secs.AWA.awa)) delete d.usedAwa[rec.secs.AWA.awa];
+  }
+  function deleteAttempt(id, after) {
+    const d = Users.data(user.id);
+    const a = d.attempts.find(x => x.id === id); if (!a) return after();
+    if (!confirm(`Delete "${a.title}" (${fmtDate(a.finished)}) permanently?\n\nIts answers and scores are removed, and its questions go back into your pool so you can take them again.`)) return;
+    d.attempts = d.attempts.filter(x => x.id !== id);
+    releaseSections(d, a);
+    Users.put(user.id, d); after();
   }
 
   function settingsTab(body) {
@@ -684,7 +707,7 @@
     const awa = a.secs.AWA ? awaById(a.secs.AWA.awa) : null;
     const essay = a.secs.AWA ? a.secs.AWA.essay || "" : "";
     const words = (essay.match(/\b[\w'’-]+\b/g) || []).length;
-    home.innerHTML = `<div class="hero"><div class="w"><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><h1 style="margin-right:auto">${esc(a.title)}: Score Report</h1><button class="btn" id="back">Back to history</button></div>
+    home.innerHTML = `<div class="hero"><div class="w"><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><h1 style="margin-right:auto">${esc(a.title)}: Score Report</h1><button class="btn" id="back">Back to history</button><button class="btn" id="delatt" style="color:#b3261e">Delete this record</button></div>
       <p>${esc(user.name)} · finished ${fmtDate(a.finished)}${a.canceled ? " · scores canceled" : ""}</p></div></div>
       <div class="wrap">
       ${hidden ? `<div class="panel"><h2>Scores canceled</h2><p>You canceled this test's scores. For practice you can still reinstate them to see your results.</p><button class="btn primary" id="reinst">Reinstate scores</button></div>` : ""}
@@ -708,6 +731,7 @@
           `<label><input type="radio" name="awa" value="${v}" ${a.awaSelf === v ? "checked" : ""}> <b>${v}</b> ${t}</label>` + (v > 0 ? `<label><input type="radio" name="awa" value="${v - 0.5}" ${a.awaSelf === v - 0.5 ? "checked" : ""}> <b>${v - 0.5}</b> (between ${v - 1} and ${v})</label>` : "")).join("")}</div></div>` : ""}
       </div>`;
     $("#back").onclick = () => showHome("history");
+    $("#delatt").onclick = () => deleteAttempt(a.id, () => showHome("history"));
     if ($("#reinst")) $("#reinst").onclick = () => { const d = Users.data(user.id); d.attempts.find(x => x.id === a.id).reinstated = true; Users.put(user.id, d); showResults(a.id); };
     home.querySelectorAll('input[name="awa"]').forEach(inp => inp.onchange = () => { const d = Users.data(user.id); d.attempts.find(x => x.id === a.id).awaSelf = parseFloat(inp.value); Users.put(user.id, d); showResults(a.id); });
     home.querySelectorAll("tr[data-k]").forEach(tr => tr.onclick = () => reviewQ(a, secs, tr.dataset.k, +tr.dataset.i));

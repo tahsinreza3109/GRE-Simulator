@@ -114,6 +114,8 @@ Some questions show an **answer-key note**. The original key looked wrong there,
 ## 8. History and settings
 
 - **History:** every test you have taken. Click one to open its full report.
+- **Delete a test record:** click **Delete** on its row in History (or **Delete this record** on its report). Its scores are removed and its questions go back into your pool.
+- **Abandon test** (Dashboard) deletes an unfinished test and also returns its questions.
 - **Settings → Export profile:** saves your profile to a file. Keep it as a backup or move it to another computer.
 - **Settings → Import profile:** loads that file.
 - **Settings → Reset my used-section pool:** lets questions repeat (your scores stay).
