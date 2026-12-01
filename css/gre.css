@@ -44,6 +44,12 @@ button { font-family: inherit; }
 .tb.gap { margin-left: 10px; }
 .subbar { background: var(--sub); border-bottom: 1px solid var(--sub-border); height: 38px; display: flex; align-items: center; padding: 0 18px; font-size: 16px; flex: none; }
 .subbar b { font-weight: 700; }
+.qflag { margin-left: 14px; background: #fff; border: 1px solid #b99aab; border-radius: 3px; padding: 2px 10px; font-size: 13.5px; cursor: pointer; color: var(--ink); }
+.qflag:hover { background: #fdf3f8; }
+.qflag.on { background: #fff1c2; border-color: #c9a227; font-weight: 600; }
+.rv-table td.mk { text-align: center; width: 70px; }
+.rv-table td.mk:hover { background: #fff1c2; }
+.mk0 { color: #aaa; }
 .subbar .timer { margin-left: auto; display: flex; align-items: center; gap: 10px; font-variant-numeric: tabular-nums; }
 .subbar .timer .t { font-weight: 600; min-width: 64px; text-align: right; }
 .subbar .timer .t.low { color: var(--bad); }

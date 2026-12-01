@@ -366,6 +366,13 @@
       tb("back", "Back", "⬅", "nav gap") + tb("next", "Next", "➡", "nav"));
     const it = items[s.qi];
     s.seen[s.qi] = true;
+    // one-click flag right beside "Question N of M"
+    const flag = document.createElement("button");
+    flag.className = "qflag" + (s.marked[s.qi] ? " on" : ""); flag.id = "qflag";
+    flag.title = "Mark this question for review (same as the Mark button)";
+    flag.textContent = s.marked[s.qi] ? "⚑ Marked" : "⚐ Mark for review";
+    flag.onclick = () => $("#mark").click();
+    test.querySelector(".subbar > span").appendChild(flag);
     const ctx = R.render(stage, { q: it.q, stim: it.stim, ans: s.answers[s.qi], onChange: v => { s.answers[s.qi] = v; save(); } });
     GRECalc.setTransfer(isQ && it.q.type === "ne" ? (val => ctx.transferTarget && ctx.transferTarget(val)) : null);
     $("#back").disabled = s.qi === 0;
@@ -473,7 +480,7 @@
     const rows = items.map((it, i) => {
       const st = !s.seen[i] ? "Not Seen" : R.status(it.q, s.answers[i]);
       const cls = st === "Not Answered" ? "na" : st === "Incomplete" ? "inc" : st === "Not Seen" ? "na" : "";
-      return `<tr data-i="${i}" class="${i === sel ? "cur" : ""}"><td>${i + 1}</td><td class="${cls}">${st}</td><td>${s.marked[i] ? "✔" : ""}</td></tr>`;
+      return `<tr data-i="${i}" class="${i === sel ? "cur" : ""}"><td>${i + 1}</td><td class="${cls}">${st}</td><td class="mk" data-m="${i}" title="Click to mark or unmark">${s.marked[i] ? "✔" : "<span class='mk0'>☐</span>"}</td></tr>`;
     });
     const half = Math.ceil(rows.length / 2);
     const tbl = r => `<table class="rv-table"><tr><th>Question Number</th><th>Status</th><th>Marked</th></tr>${r.join("")}</table>`;
@@ -484,6 +491,10 @@
       tr.onclick = () => { sel = +tr.dataset.i; stage.querySelectorAll("tr[data-i]").forEach(x => x.classList.toggle("cur", +x.dataset.i === sel)); };
       tr.ondblclick = () => go(+tr.dataset.i);
     });
+    stage.querySelectorAll("td[data-m]").forEach(td => td.addEventListener("click", e => {
+      e.stopPropagation(); const i = +td.dataset.m; s.marked[i] = !s.marked[i]; s.qi = s.qi; save();
+      td.innerHTML = s.marked[i] ? "✔" : "<span class='mk0'>☐</span>";
+    }));
     $("#goto").onclick = () => go(sel);
     $("#ret").onclick = () => { run.phase = "q"; save(); draw(); };
     $("#exit").onclick = exitPrompt;

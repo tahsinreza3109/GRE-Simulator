@@ -58,7 +58,7 @@ About 1 hour 58 minutes, no break.
 | Button | Use it to |
 |---|---|
 | **Next / Back** | Move between questions. You can skip and come back. |
-| **Mark** | Flag a question to revisit. |
+| **Mark** | Flag a question to revisit. You don't need it to answer: just click your choice. You can also click **Mark for review** next to the question number, or tick the **Marked** box on the Review screen. |
 | **Review** | See all questions: Answered, Not Answered, Incomplete, Not Seen. Click one, then **Go To Question**. |
 | **Calc** | Open the calculator (Quant only). Drag it by its title bar. |
 | **Help** | Read the directions. The clock keeps running. |
